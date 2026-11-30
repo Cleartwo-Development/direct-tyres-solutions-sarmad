@@ -32,6 +32,9 @@ const defaultDescription =
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
+  verification: {
+    google: "APRz9BfebtJGaPkxyHQPbPrcetfwD3GW24qrmoASNyc",
+  },
   title: defaultTitle,
   description: defaultDescription,
   icons: {
