@@ -7,7 +7,7 @@ import { cmsMetadata, PageJsonLd } from "@/lib/cms";
 const fallbackMetadata: Metadata = {
   title: "Mobile Tyre Fitting in Cheetham Hill | Direct Tyre Solutions",
   description:
-    "24/7 mobile tyre fitting in Cheetham Hill, Manchester. Emergency roadside and driveway tyre fitting within 20–35 minutes.",
+    "24/7 mobile tyre fitting in Cheetham Hill, Manchester. Emergency roadside and driveway tyre fitting within 20–30 minutes.",
   alternates: {
     canonical: `${SITE_URL}/mobile-tyre-fitting-cheetham-hill`,
   },

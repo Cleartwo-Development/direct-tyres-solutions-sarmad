@@ -1,5 +1,8 @@
+import DispatchBadge from "@/components/conversion/DispatchBadge";
+import WhatsAppLink from "@/components/conversion/WhatsAppLink";
+import HeroCaptions from "@/components/conversion/HeroCaptions";
 import Image from "next/image";
-import { ArrowRight, Award, CreditCard, Gavel, HelpCircle, History, PhoneCall, Receipt, Route, ShieldCheck, Star, Timer, Truck } from "lucide-react";
+import { ArrowRight, CreditCard, Gavel, HelpCircle, History, PhoneCall, Receipt, Route, ShieldCheck, Star, Timer, Truck } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
 import HeroTeaserCard from "@/components/HeroTeaserCard";
 
@@ -7,18 +10,19 @@ export default function BirchwoodPage() {
   return (
     <main className="w-full pt-20 bg-primary-dark">
       {/* 1. HERO SECTION: Full-width real photo with flat bottom gradient */}
-      <section className="relative w-full min-h-[580px] lg:min-h-[640px] flex items-end justify-center overflow-hidden bg-primary-dark">
+      <section className="relative w-full md:min-h-[580px] lg:min-h-[640px] flex items-end justify-center overflow-hidden bg-primary-dark">
       <div className="absolute inset-0 w-full h-full bg-cover bg-center" style={{ backgroundImage: "url('/hero-section-images-936x527.webp')" }}>
       </div>
       {/* Flat bottom gradient overlay for readability */}
       <div className="absolute inset-0 bg-gradient-to-t from-primary-dark via-primary-dark/80 to-transparent"></div>
-      <div className="relative w-full max-w-[1280px] px-margin-mobile lg:px-margin pt-24 pb-space-xl z-10">
+      <div className="relative w-full max-w-[1280px] px-margin-mobile lg:px-margin pt-8 md:pt-24 pb-space-xl z-10">
       <div className="max-w-3xl flex flex-col gap-space-md">
       {/* Emergency Dispatch Chip */}
       <div className="inline-flex items-center gap-2 self-start bg-accent text-white px-3 py-1 rounded-full text-[14px] leading-[18px] tracking-[0.02em] font-semibold shadow-md">
       <span className="w-2 h-2 rounded-full bg-secondary animate-ping"></span>
       <span>Birchwood Logistics Response Hub • 24/7 Active</span>
       </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Birchwood</DispatchBadge></div>
       <h1 className="font-heading lg:font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold lg:text-[56px] lg:leading-[64px] lg:tracking-[-0.02em] lg:font-black text-white uppercase">
                 24/7 Mobile Tyre Fitting in <span className="text-secondary">Birchwood</span>
               </h1>
@@ -27,15 +31,17 @@ export default function BirchwoodPage() {
               </p>
       {/* CTA Cluster */}
       <div className="flex flex-wrap items-center gap-space-md pt-space-xs">
-      <a className="inline-flex items-center gap-3 bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase px-8 py-3.5 rounded-full hover:bg-secondary-hover active:scale-95 transition-all shadow-xl" href="tel:07955266077">
+      <a className="inline-flex items-center gap-3 bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase px-6 sm:px-8 py-3 sm:py-3.5 rounded-full hover:bg-secondary-hover active:scale-95 transition-all shadow-xl" href="tel:07955266077">
       <PhoneCall className="text-[20px] leading-[26px] font-bold h-5 w-5" fill="currentColor" strokeWidth={0} />
       <span>Call 07955 266 077</span>
       </a>
-      <a className="inline-flex items-center gap-2 bg-primary/80 text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold px-6 py-3.5 rounded-full hover:bg-primary-light active:scale-95 transition-all shadow-md" href="#services">
+<WhatsAppLink className="inline-flex items-center gap-3 font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase px-6 sm:px-8 py-3 sm:py-3.5 rounded-full active:scale-95 transition-all shadow-xl bg-[#25D366] text-white hover:brightness-95" />
+      <a className="inline-flex items-center gap-2 bg-primary/80 text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold px-6 py-3 sm:py-3.5 rounded-full hover:bg-primary-light active:scale-95 transition-all shadow-md" href="#services">
       <span>Book Commercial Fleet Visit</span>
       <ArrowRight className="text-[15px] leading-[24px] h-5 w-5" />
       </a>
       </div>
+      <HeroCaptions />
       </div>
       </div>
       </section>
@@ -47,7 +53,7 @@ export default function BirchwoodPage() {
       <div className="bg-primary-dark p-space-md rounded-2xl shadow-sm flex items-start gap-space-sm">
       <Timer className="text-secondary text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold h-5 w-5" />
       <div>
-      <span className="font-heading text-[30px] leading-[38px] font-bold text-white block">20-35 Min</span>
+      <span className="font-heading text-[30px] leading-[38px] font-bold text-white block">20–30 Min</span>
       <span className="text-[13px] leading-[18px] text-gray-400">Average Rapid Response</span>
       </div>
       </div>
@@ -378,29 +384,7 @@ export default function BirchwoodPage() {
       </div>
       </div>
       </section>
-      {/* 10. FINAL CTA: Plain Solid-Gold Full-Width Bar */}
-      <section className="w-full bg-secondary text-primary py-space-xl">
-      <div className="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin flex flex-col md:flex-row items-center justify-between gap-space-lg">
-      <div className="text-center md:text-left">
-      <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-primary font-black uppercase">
-                Stranded in Birchwood Right Now?
-              </h2>
-      <p className="text-[18px] leading-[28px] text-primary/80 mt-1 max-w-xl">
-                Call our priority dispatch unit directly. Mobile technician en route with correct specification tyres immediately.
-              </p>
-      </div>
-      <div className="flex flex-wrap items-center justify-center gap-space-md flex-shrink-0">
-      <a className="inline-flex items-center gap-3 bg-primary-dark text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase px-8 py-4 rounded-full hover:bg-primary/60 active:scale-95 transition-all shadow-xl" href="tel:07955266077">
-      <PhoneCall className="text-secondary h-5 w-5" fill="currentColor" strokeWidth={0} />
-      <span>Call 07955 266 077</span>
-      </a>
-      <a className="inline-flex items-center gap-2 bg-primary-dark/20 text-primary text-[14px] leading-[18px] tracking-[0.02em] font-semibold px-6 py-4 rounded-full hover:bg-primary-dark/30 active:scale-95 transition-all shadow-sm" href="#services">
-      <span>Fleet Account Enquiry</span>
-      <Award className="h-5 w-5" />
-      </a>
-      </div>
-      </div>
-      </section>
+
       <LocationMap areaLabel="Birchwood" />
     </main>
   );

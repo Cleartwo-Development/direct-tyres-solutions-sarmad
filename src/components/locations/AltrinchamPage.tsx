@@ -1,5 +1,7 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
-import { AlertTriangle, ChevronDown, Clock, Headphones, HelpCircle, KeyRound, MessageCircle, Navigation, PhoneCall, Route, ShieldCheck, Wrench } from "lucide-react";
+import { AlertTriangle, ChevronDown, Clock, HelpCircle, KeyRound, MessageCircle, Navigation, PhoneCall, Route, ShieldCheck, Wrench } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
 import HeroTeaserCard from "@/components/HeroTeaserCard";
 
@@ -12,9 +14,10 @@ export default function AltrinchamPage() {
       {/* Left Column (Text & Actions) */}
       <div className="lg:col-span-6 flex flex-col items-start space-y-6">
       <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-accent/15 border border-accent/30 text-accent">
-      <span className="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+      <span className="w-2 h-2 rounded-full bg-secondary"></span>
       <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider text-white">Emergency Breakdown &amp; Driveway Service</span>
       </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Altrincham</DispatchBadge></div>
       <h1 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold lg:text-[56px] lg:leading-[64px] lg:tracking-[-0.02em] lg:font-black text-white leading-[1.08]">
                 24/7 Mobile Tyre Fitting in <span className="text-secondary">Altrincham</span>
               </h1>
@@ -23,15 +26,16 @@ export default function AltrinchamPage() {
               </p>
       {/* CTA Action Group */}
       <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 w-full sm:w-auto pt-2">
-      <a className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-secondary text-primary-dark font-bold text-base hover:bg-secondary-hover transition-all transform active:scale-95 shadow-lg shadow-[#ffd700]/10" href="tel:07955266077">
+      <a className="inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary text-primary-dark font-bold text-base hover:bg-secondary-hover transition-all transform active:scale-95 shadow-lg shadow-[#ffd700]/10" href="tel:07955266077">
       <PhoneCall className="h-[20px] w-[20px]" />
       <span>Call 07955 266 077</span>
       </a>
-      <a className="inline-flex items-center justify-center gap-3 px-7 py-4 rounded-full bg-white/5 border border-white/20 text-white font-semibold text-base hover:bg-white/10 transition-all" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
+      <a className="inline-flex items-center justify-center gap-3 px-6 sm:px-7 py-3 sm:py-4 rounded-full bg-white/5 border border-white/20 text-white font-semibold text-base hover:bg-white/10 transition-all" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
       <MessageCircle className="h-[20px] w-[20px] text-green-500" />
       <span>WhatsApp Dispatch</span>
       </a>
       </div>
+      <HeroCaptions />
       {/* Meta Assurance Strip */}
       <div className="pt-4 flex flex-wrap items-center gap-6 text-gray-400 text-[13px] leading-[18px]">
       <div className="flex items-center gap-2">
@@ -63,7 +67,7 @@ export default function AltrinchamPage() {
       </div>
       </div>
       <span className="px-3 py-1 rounded-full bg-secondary/20 border border-secondary/40 text-secondary text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider">
-                    25-35 Min ETA
+                    20–30 Min ETA
                   </span>
       </div>
       </div>
@@ -281,7 +285,7 @@ export default function AltrinchamPage() {
       <div>
       <span className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-secondary block mb-3 font-extrabold opacity-90">03</span>
       <h3 className="font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-white mb-2">Van Dispatched</h3>
-      <p className="text-[13px] leading-[18px] text-gray-400">Mobile workshop en route to your driveway, motorway refuge, or car park in 25-35 minutes.</p>
+      <p className="text-[13px] leading-[18px] text-gray-400">Mobile workshop en route to your driveway, motorway refuge, or car park in 20–30 minutes.</p>
       </div>
       <div className="mt-4 pt-4 border-t border-white/5">
       <span className="text-xs text-white/50 uppercase tracking-wider">Live ETA Updates</span>
@@ -425,29 +429,7 @@ export default function AltrinchamPage() {
       </div>
       </div>
       </section>
-      {/* SECTION 9: FINAL CTA (Dark Navy #0b1e3d) */}
-      <section className="w-full bg-primary py-20 px-6 md:px-12 lg:px-16 text-center border-t border-white/10 relative overflow-hidden">
-      <div className="max-w-[760px] mx-auto flex flex-col items-center space-y-6 relative z-10">
-      <div className="w-12 h-12 rounded-full bg-secondary/10 border border-secondary/30 flex items-center justify-center text-secondary">
-      <Headphones className="h-[26px] w-[26px]" />
-      </div>
-      <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white">
-              Stranded in Altrincham or Hale?
-            </h2>
-      <p className="text-[18px] leading-[28px] text-gray-400 max-w-lg">
-              Our local mobile fitting van is on standby right now. Direct dispatch with full tyre stocks for all passenger cars, 4x4s, and commercial vans.
-            </p>
-      <div className="pt-4 flex flex-col sm:flex-row items-center gap-4">
-      <a className="inline-flex items-center justify-center gap-3 px-10 py-5 rounded-full bg-secondary text-primary-dark font-bold text-lg hover:bg-secondary-hover transition-all transform active:scale-95 shadow-xl shadow-[#ffd700]/15" href="tel:07955266077">
-      <PhoneCall className="h-[24px] w-[24px]" />
-      <span>Call 07955 266 077</span>
-      </a>
-      </div>
-      <p className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-gray-400 uppercase tracking-widest pt-2">
-              24 Hours • 7 Days A Week • Fast Response Anywhere in Altrincham
-            </p>
-      </div>
-      </section>
+
       <LocationMap areaLabel="Altrincham" />
     </main>
   );

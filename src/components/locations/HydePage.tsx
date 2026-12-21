@@ -1,5 +1,7 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
-import { AlertTriangle, ArrowRight, CheckCircle2, Disc, Gauge, HelpCircle, Home, Lock, MapPin, MessageCircle, PhoneCall, ShieldCheck, Truck, Zap } from "lucide-react";
+import { AlertTriangle, ArrowRight, Disc, Gauge, HelpCircle, Home, Lock, MapPin, MessageCircle, PhoneCall, ShieldCheck, Truck, Zap } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
 import HeroTeaserCard from "@/components/HeroTeaserCard";
 
@@ -20,6 +22,7 @@ export default function HydePage() {
       <span className="w-2 h-2 rounded-full bg-secondary -ml-4"></span>
       <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-secondary uppercase tracking-wider font-bold">Hyde Response Unit On Call</span>
       </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Hyde</DispatchBadge></div>
       <h1 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white uppercase mb-4">
                     24/7 Mobile Tyre Fitting in <span className="text-secondary">Hyde</span>
                   </h1>
@@ -32,7 +35,7 @@ export default function HydePage() {
       <span className="w-6 h-6 rounded-full bg-accent flex items-center justify-center text-white shrink-0 text-xs">
       <Zap className="h-[14px] w-[14px]" />
       </span>
-      <span className="text-[13px] leading-[18px] text-gray-200">Average response time: 25-45 mins</span>
+      <span className="text-[13px] leading-[18px] text-gray-200">Average response time: 20–30 mins</span>
       </div>
       <div className="flex items-center gap-3">
       <span className="w-6 h-6 rounded-full bg-accent flex items-center justify-center text-white shrink-0 text-xs">
@@ -50,15 +53,16 @@ export default function HydePage() {
       </div>
       {/* CTAs */}
       <div className="flex flex-col sm:flex-row gap-3 pt-4">
-      <a className="flex-1 inline-flex items-center justify-center gap-2 bg-secondary hover:bg-secondary-hover text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase px-6 py-4 rounded-full shadow-lg transition-transform active:scale-95 text-center" href="tel:07955266077">
+      <a className="flex-1 inline-flex items-center justify-center gap-2 bg-secondary hover:bg-secondary-hover text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase px-6 py-3 sm:py-4 rounded-full shadow-lg transition-transform active:scale-95 text-center" href="tel:07955266077">
       <PhoneCall className="h-[20px] w-[20px]" fill="currentColor" strokeWidth={0} />
       <span>Call 07955 266 077</span>
       </a>
-      <a className="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold px-5 py-4 rounded-full backdrop-blur-md transition-colors text-center" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
+      <a className="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold px-5 py-3 sm:py-4 rounded-full backdrop-blur-md transition-colors text-center" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
       <MessageCircle className="h-[20px] w-[20px] text-green-400" />
       <span>WhatsApp</span>
       </a>
       </div>
+      <HeroCaptions />
       </div>
       {/* Right Column: Edge-to-Edge Hero Image (2/3 approx -> 7 cols) */}
       <div className="lg:col-span-7 rounded-2xl overflow-hidden relative min-h-[380px] lg:min-h-full shadow-2xl flex flex-col justify-end">
@@ -362,7 +366,7 @@ export default function HydePage() {
                     High-congestion single lane freight route connecting Hyde, Hattersley, and the Snake Pass approaches into Derbyshire.
                   </p>
       </div>
-      <span className="text-xs font-semibold text-secondary uppercase tracking-wider mt-4 block">Average ETA: 25-35 Mins</span>
+      <span className="text-xs font-semibold text-secondary uppercase tracking-wider mt-4 block">Average ETA: 20–30 Mins</span>
       </div>
       <div className="bg-primary-dark p-6 rounded-2xl flex flex-col justify-between shadow-lg">
       <div>
@@ -462,51 +466,7 @@ export default function HydePage() {
       </div>
       </div>
       </section>
-      {/* FINAL CTA: Compact Centered Panel with Solid Gold Button */}
-      <section className="w-full bg-primary text-white py-16">
-      <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
-      <div className="bg-primary-dark rounded-2xl p-8 sm:p-12 text-center max-w-3xl mx-auto shadow-2xl relative overflow-hidden">
-      <div className="absolute -top-12 -left-12 w-48 h-48 bg-secondary/10 rounded-full blur-3xl pointer-events-none"></div>
-      <div className="absolute -bottom-12 -right-12 w-48 h-48 bg-accent/15 rounded-full blur-3xl pointer-events-none"></div>
-      <div className="relative z-10">
-      <div className="inline-flex items-center gap-2 bg-primary px-4 py-1.5 rounded-full mb-6">
-      <span className="w-2.5 h-2.5 rounded-full bg-green-400"></span>
-      <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-gray-300 uppercase tracking-wider font-semibold">Tameside Dispatcher Live</span>
-      </div>
-      <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white uppercase mb-4">
-                  Stranded with a Flat Tyre in Hyde?
-                </h2>
-      <p className="text-[18px] leading-[28px] text-gray-300 mb-8 max-w-xl mx-auto">
-                  Our fully equipped response units are on standby 24 hours a day, 7 days a week across Hyde, the M67 corridor, and A57 Mottram bypass.
-                </p>
-      <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-secondary hover:bg-secondary-hover text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase px-8 py-4 rounded-full shadow-xl transition-transform active:scale-95 text-center" href="tel:07955266077">
-      <PhoneCall className="h-[22px] w-[22px]" fill="currentColor" strokeWidth={0} />
-      <span>Call 07955 266 077</span>
-      </a>
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-white/10 hover:bg-white/20 text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold px-6 py-4 rounded-full backdrop-blur-md transition-colors text-center" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
-      <MessageCircle className="h-[22px] w-[22px] text-green-400" />
-      <span>Message on WhatsApp</span>
-      </a>
-      </div>
-      <div className="mt-8 flex flex-wrap items-center justify-center gap-6 text-gray-400 text-xs uppercase tracking-widest font-semibold">
-      <span className="flex items-center gap-1.5">
-      <CheckCircle2 className="h-[16px] w-[16px] text-secondary" />
-                    No Call-Out Fee With Tyre
-                  </span>
-      <span className="flex items-center gap-1.5">
-      <CheckCircle2 className="h-[16px] w-[16px] text-secondary" />
-                    All Major Cards Taken
-                  </span>
-      <span className="flex items-center gap-1.5">
-      <CheckCircle2 className="h-[16px] w-[16px] text-secondary" />
-                    24/7 Guaranteed Response
-                  </span>
-      </div>
-      </div>
-      </div>
-      </div>
-      </section>
+
       <LocationMap areaLabel="Hyde" />
     </main>
   );

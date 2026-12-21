@@ -1,3 +1,5 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
 import { CheckCircle2, ChevronDown, Disc, MessageCircle, PhoneCall, Truck, Unlock, Wrench } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
@@ -12,9 +14,10 @@ export default function IrlamPage() {
       <div className="absolute inset-0 bg-primary-dark/85"></div>
       <div className="relative z-10 max-w-5xl mx-auto flex flex-col items-center text-center">
       <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold mb-6 uppercase">
-      <span className="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+      <span className="w-2 h-2 rounded-full bg-secondary"></span>
               24/7 Rapid Response Unit • Irlam &amp; M60 Corridor
             </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Irlam</DispatchBadge></div>
       <h1 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold md:font-heading md:text-[56px] md:leading-[64px] md:tracking-[-0.02em] md:font-black text-white uppercase text-balance mb-6">
               24/7 Mobile Tyre Fitting in <span className="text-secondary">Irlam</span>
             </h1>
@@ -22,17 +25,18 @@ export default function IrlamPage() {
               Heavy commercial van and passenger tyre replacement across Northbank Industrial Estate, Cadishead Way (A57), and Irlam residential estates. Fast roadside and on-site fitting with zero downtime.
             </p>
       <div className="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider transition-transform active:scale-95" href="tel:07955266077">
+      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider transition-transform active:scale-95" href="tel:07955266077">
       <PhoneCall className="h-5 w-5" fill="currentColor" strokeWidth={0} />
                 Call 07955 266 077
               </a>
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-primary/80 text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold uppercase tracking-wider transition-colors" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
+      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-primary/80 text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold uppercase tracking-wider transition-colors" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
       <MessageCircle className="text-accent h-5 w-5" />
                 WhatsApp Dispatch
               </a>
       </div>
+      <HeroCaptions />
       <div className="mt-8 flex items-center gap-6 text-gray-400 text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-widest">
-      <span>Average Response: 30-45 Mins</span>
+      <span>Average Response: 20–30 Mins</span>
       <span>•</span>
       <span>Commercial &amp; Passenger Ready</span>
       </div>
@@ -245,7 +249,7 @@ export default function IrlamPage() {
       <span>How fast can a mobile tyre van reach Northbank or Cadishead Way?</span>
       <ChevronDown className="transition-transform duration-200 group-open:rotate-180 h-5 w-5" />
       </summary><div className="px-5 pb-5 text-[13px] leading-[18px] text-gray-400">
-                  We operate emergency response vans directly across the M60 / A57 corridor. Under typical conditions, our ETA to Northbank Industrial Park, Cadishead, and central Irlam is 30 to 45 minutes from your dispatch confirmation.
+                  We operate emergency response vans directly across the M60 / A57 corridor. Under typical conditions, our ETA to Northbank Industrial Park, Cadishead, and central Irlam is 20 to 30 minutes from your dispatch confirmation.
                 </div></details>
       {/* FAQ 2 */}
       <details className="rounded-xl bg-primary/60 overflow-hidden group"><summary className="w-full p-5 text-left flex items-center justify-between font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-white cursor-pointer list-none">
@@ -271,26 +275,7 @@ export default function IrlamPage() {
       </div>
       </div>
       </section>
-      {/* BAND 8: FINAL CTA (Solid Flat Gold Band) */}
-      <section className="w-full py-16 md:py-20 px-4 md:px-8 bg-secondary text-primary">
-      <div className="max-w-4xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left">
-      <div>
-      <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-widest text-primary/80 block mb-1">Immediate Assistance Available</span>
-      <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold uppercase text-primary">
-                Need Rapid Tyre Fitting in Irlam or Cadishead?
-              </h2>
-      <p className="text-[15px] leading-[24px] text-primary/90 mt-2 max-w-xl">
-                Don&apos;t wait by the roadside. Call our emergency response team now for rapid on-site replacement and puncture repair.
-              </p>
-      </div>
-      <div className="flex flex-col sm:flex-row items-center gap-4 flex-shrink-0">
-      <a className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-primary-dark text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider transition-transform active:scale-95 shadow-md" href="tel:07955266077">
-      <PhoneCall className="text-secondary h-5 w-5" fill="currentColor" strokeWidth={0} />
-                07955 266 077
-              </a>
-      </div>
-      </div>
-      </section>
+
       </div>
       <LocationMap areaLabel="Irlam" />
     </main>

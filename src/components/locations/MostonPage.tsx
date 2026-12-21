@@ -1,5 +1,7 @@
+import DispatchBadge from "@/components/conversion/DispatchBadge";
+import WhatsAppLink from "@/components/conversion/WhatsAppLink";
+import HeroCaptions from "@/components/conversion/HeroCaptions";
 import Image from "next/image";
-import Link from "next/link";
 import {
   Star,
   PhoneCall,
@@ -29,7 +31,7 @@ export default function MostonPage() {
             <span className="text-secondary-hover hidden sm:inline">&bull; Operating Lightbowne Rd &bull; St Mary&rsquo;s Road &bull; Kenyon Lane</span>
           </div>
           <div className="flex items-center gap-4 text-secondary-hover">
-            <span className="flex items-center gap-1.5">Live Dispatch SLA: 20–35 Mins</span>
+            <span className="flex items-center gap-1.5">Live Dispatch SLA: 20–30 Mins</span>
             <span className="hidden md:flex items-center gap-1.5">BS AU 159 Certified</span>
           </div>
         </div>
@@ -46,30 +48,30 @@ export default function MostonPage() {
                     <Star key={i} className="h-[18px] w-[18px]" fill="currentColor" strokeWidth={0} />
                   ))}
                 </div>
-                <span className="text-[18px] leading-[24px] font-bold text-white">4.9</span>
-                <span className="text-sm text-gray-300">500+ Verified Reviews</span>
+                <span className="text-[18px] leading-[24px] font-bold text-white">4.8</span>
+                <span className="text-sm text-gray-300">244 Google Reviews</span>
               </div>
               <div className="space-y-3">
                 <span className="text-secondary-hover text-[11px] font-bold uppercase tracking-widest">Direct Tyre Solutions &bull; Greater Manchester</span>
+                <div className="mb-4 flex"><DispatchBadge>Fitters on call now in Moston</DispatchBadge></div>
                 <h1 className="font-heading uppercase text-[36px] leading-[44px] md:text-[56px] md:leading-[64px] text-white tracking-tight font-extrabold">
                   24/7 Mobile Tyre Fitting in <span className="text-secondary-hover">Moston</span>
                 </h1>
                 <p className="text-lg text-gray-300 max-w-2xl leading-relaxed">
-                  Rapid on-demand mobile tyre fitting to your driveway, workplace, or roadside in Moston within 20–35 minutes. Heavy-duty Mercedes Sprinter workshops loaded with all leading brand sizes.
+                  Rapid on-demand mobile tyre fitting to your driveway, workplace, or roadside in Moston within 20–30 minutes. Heavy-duty Mercedes Sprinter workshops loaded with all leading brand sizes.
                 </p>
               </div>
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 w-full sm:w-auto pt-2">
-                <a className="inline-flex items-center justify-center gap-3 px-6 py-4 rounded-xl bg-secondary hover:bg-secondary-hover text-primary font-bold shadow-lg transition-all hover:scale-105 active:scale-98" href="tel:07955266077">
-                  <PhoneCall className="h-[22px] w-[22px] text-secondary" />
+                <a className="inline-flex items-center justify-center gap-3 px-6 py-3 sm:py-4 rounded-xl bg-secondary hover:bg-secondary-hover text-primary font-bold shadow-lg transition-all hover:scale-105 active:scale-98" href="tel:07955266077">
+                  <PhoneCall className="h-[22px] w-[22px] text-primary" />
                   Call Now: 07955 266 077
                 </a>
-                <Link className="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl bg-white hover:bg-white/10 text-primary-dark font-semibold shadow-sm transition-all" href="/#contact">
-                  Get a Quote
-                </Link>
+                <WhatsAppLink className="inline-flex items-center justify-center gap-2 px-6 py-3 sm:py-4 rounded-xl bg-white hover:bg-white/10 text-primary-dark font-semibold shadow-sm transition-all" />
               </div>
+              <HeroCaptions />
               <div className="grid grid-cols-3 gap-3 pt-4 w-full max-w-xl">
                 {[
-                  ["20-35m", "Average Arrival"],
+                  ["20–30m", "Average Arrival"],
                   ["365 Days", "Day & Night Shifts"],
                   ["£0 Callout", "Fixed Price Quotes"],
                 ].map(([v, l]) => (
@@ -93,7 +95,7 @@ export default function MostonPage() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-primary/70 via-transparent to-transparent" />
                   <div className="absolute top-4 left-4 inline-flex items-center gap-2.5 px-3 py-1.5 rounded-full bg-primary/90 backdrop-blur-md shadow-lg text-white">
-                    <span className="w-2.5 h-2.5 rounded-full bg-secondary animate-pulse" />
+                    <span className="w-2.5 h-2.5 rounded-full bg-secondary" />
                     <span className="text-[11px] tracking-wide uppercase font-bold text-secondary">Moston Patrol Active</span>
                   </div>
                   <div className="absolute bottom-4 left-4 right-4 p-3 rounded-xl bg-white/95 backdrop-blur-md shadow-lg flex items-center justify-between text-primary-dark">
@@ -229,8 +231,8 @@ export default function MostonPage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
               { n: "01", bg: "bg-secondary/15 text-secondary-hover", title: "Call or Send Reg", body: "Share your vehicle registration or tyre dimensions and your exact Moston location — driveway, roadside, or workplace." },
-              { n: "02", bg: "bg-secondary text-white", title: "Van Dispatched (20–35m)", body: "Our nearest mobile unit heads directly to you via Lightbowne Road or Moston Lane with your tyre specification loaded." },
-              { n: "03", bg: "bg-primary text-white", title: "Fitted & Balanced", body: "We mount, digitally balance, torque to spec, and dispose of the old casing responsibly. Pay by contactless card on completion." },
+              { n: "02", bg: "bg-secondary text-white", title: "Van Dispatched (20–30m)", body: "Our nearest mobile unit heads directly to you via Lightbowne Road or Moston Lane with your tyre specification loaded." },
+              { n: "03", bg: "bg-secondary-hover text-white", title: "Fitted & Balanced", body: "We mount, digitally balance, torque to spec, and dispose of the old casing responsibly. Pay by contactless card on completion." },
             ].map((s) => (
               <div key={s.n} className="bg-primary/60 border border-white/10 p-6 rounded-2xl shadow-md flex flex-col">
                 <div className={`w-12 h-12 rounded-xl ${s.bg} flex items-center justify-center font-bold mb-3`}>{s.n}</div>
@@ -326,7 +328,7 @@ export default function MostonPage() {
           </div>
           <div className="flex flex-col gap-3">
             {[
-              { q: "How quickly can you reach me in Moston?", a: "Our typical response window across Moston is 20 to 35 minutes. With vans positioned near Lightbowne Road and Moston Lane, we prioritize urgent roadside and driveway callouts immediately." },
+              { q: "How quickly can you reach me in Moston?", a: "Our typical response window across Moston is 20 to 30 minutes. With vans positioned near Lightbowne Road and Moston Lane, we prioritize urgent roadside and driveway callouts immediately." },
               { q: "Can you fit tyres on residential driveways off Kenyon Lane?", a: "Yes. Our compact Mercedes Sprinter workshops are built for tight residential driveways and terraced streets, and carry low-profile jacks to work safely without damaging your drive." },
               { q: "Do you stock tyres for both cars and light commercial vans?", a: "Yes. Alongside standard passenger tyres, our vans carry reinforced commercial-spec rubber suitable for delivery vans and light commercial vehicles common around Moston's industrial links." },
               { q: "What if I need my old tyre disposed of responsibly?", a: "Every fitting includes environmentally certified disposal of your old tyre casing at no extra charge, sent to registered UK recycling facilities." },
@@ -355,42 +357,6 @@ export default function MostonPage() {
               </div>
             </div>
             <LocationMapEmbed areaLabel="Moston" />
-          </div>
-        </div>
-      </section>
-
-      {/* 10. CLOSING CTA */}
-      <section className="w-full bg-secondary py-16 md:py-20 relative overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 md:px-6 lg:px-8 relative z-10 text-center">
-          <div className="bg-primary text-white rounded-3xl p-8 md:p-12 shadow-2xl">
-            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary/30 text-secondary-hover text-[11px] font-bold uppercase tracking-wider mb-4">
-              <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75" />
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-secondary" />
-              </span>
-              On-Call Dispatchers Ready
-            </span>
-            <h2 className="font-heading text-[28px] leading-[36px] sm:text-[40px] sm:leading-[48px] font-bold text-white max-w-3xl mx-auto">
-              Stuck with a flat tyre in Moston? We&rsquo;re on our way.
-            </h2>
-            <p className="text-lg text-white max-w-2xl mx-auto mt-2 mb-8 leading-relaxed">
-              Don&rsquo;t wait for a recovery truck. Call our rapid roadside squad now for immediate dispatch to your home, driveway, or roadside.
-            </p>
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <a
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-12 py-4 rounded-lg bg-secondary text-primary hover:bg-secondary-hover text-lg font-semibold shadow-2xl transition-all"
-                href="tel:07955266077"
-              >
-                <PhoneCall className="h-6 w-6" />
-                <span>Call 07955 266 077</span>
-              </a>
-              <Link
-                className="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-lg bg-white/10 hover:bg-white/20 text-white text-lg font-semibold transition-colors"
-                href="/#contact"
-              >
-                Request Online Callback
-              </Link>
-            </div>
           </div>
         </div>
       </section>

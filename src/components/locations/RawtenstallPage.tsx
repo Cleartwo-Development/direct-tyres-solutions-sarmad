@@ -1,5 +1,7 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
-import { Check, Clock, MapPin, MessageCircle, Navigation, PhoneCall, ShieldCheck, Siren, Truck, Zap } from "lucide-react";
+import { Check, Clock, MapPin, MessageCircle, Navigation, PhoneCall, ShieldCheck, Truck, Zap } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
 import HeroTeaserCard from "@/components/HeroTeaserCard";
 
@@ -7,15 +9,16 @@ export default function RawtenstallPage() {
   return (
     <main className="w-full pt-20 bg-primary-dark">
       {/* 1. HERO SECTION: Full-Bleed Rural Photo Hero */}
-      <section className="relative w-full min-h-[620px] md:min-h-[700px] flex items-end justify-center overflow-hidden bg-primary-dark" data-alt="A brightly lit emergency mobile tyre fitting van stationed at dusk on a wet rural bypass verge in the rolling hills of Rossendale Valley Lancashire with reflective chevrons and service lighting under deep twilight navy storm clouds" style={{ backgroundImage: "url('/gallery-precision-care.webp')", backgroundSize: "cover", backgroundPosition: "center" }}>
+      <section className="relative w-full md:min-h-[620px] md:min-h-[700px] flex items-end justify-center overflow-hidden bg-primary-dark" data-alt="A brightly lit emergency mobile tyre fitting van stationed at dusk on a wet rural bypass verge in the rolling hills of Rossendale Valley Lancashire with reflective chevrons and service lighting under deep twilight navy storm clouds" style={{ backgroundImage: "url('/gallery-precision-care.webp')", backgroundSize: "cover", backgroundPosition: "center" }}>
       {/* Clean flat bottom-third gradient scrim */}
       <div className="absolute inset-0 bg-gradient-to-t from-primary-dark via-primary-dark/85 to-transparent"></div>
-      <div className="relative z-10 w-full max-w-5xl px-space-md md:px-margin pb-16 pt-32 text-center flex flex-col items-center">
+      <div className="relative z-10 w-full max-w-5xl px-space-md md:px-margin pb-16 pt-8 md:pt-32 text-center flex flex-col items-center">
       {/* Location & Service Chip */}
       <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/80 text-white text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider mb-4 shadow-sm backdrop-blur-sm">
-      <span className="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+      <span className="w-2 h-2 rounded-full bg-secondary"></span>
               Rossendale Valley • 24/7 Mobile Response
             </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Rawtenstall</DispatchBadge></div>
       <h1 className="font-heading text-[36px] leading-[42px] tracking-[-0.01em] font-black md:text-[56px] md:leading-[64px] md:tracking-[-0.02em] md:font-black text-white max-w-4xl leading-none mb-6">
               24/7 Mobile Tyre Fitting in <span className="text-secondary">Rawtenstall</span>
             </h1>
@@ -24,20 +27,21 @@ export default function RawtenstallPage() {
             </p>
       {/* Action Buttons */}
       <div className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto">
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-secondary text-primary-dark font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider hover:bg-secondary-hover transition-transform active:scale-95 shadow-lg" href="tel:07955266077">
+      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary text-primary-dark font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider hover:bg-secondary-hover transition-transform active:scale-95 shadow-lg" href="tel:07955266077">
       <PhoneCall className="h-5 w-5" />
                 Call 07955 266 077
               </a>
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-primary/80 backdrop-blur-md text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold hover:bg-primary-light transition-colors shadow-sm" href="https://wa.me/447955266077">
+      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-primary/80 backdrop-blur-md text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold hover:bg-primary-light transition-colors shadow-sm" href="https://wa.me/447955266077">
       <MessageCircle className="h-5 w-5 text-secondary" />
                 WhatsApp Dispatch
               </a>
       </div>
+      <HeroCaptions className="text-center" />
       {/* Quick Status Badges */}
       <div className="mt-8 flex flex-wrap items-center justify-center gap-6 text-gray-400 text-[14px] leading-[18px] tracking-[0.02em] font-semibold">
       <span className="inline-flex items-center gap-1.5">
       <Zap className="h-4 w-4 text-secondary" />
-                Avg. 25–40 min on-site
+                Avg. 20–30 min on-site
               </span>
       <span className="inline-flex items-center gap-1.5">
       <ShieldCheck className="h-4 w-4 text-secondary" />
@@ -428,28 +432,7 @@ export default function RawtenstallPage() {
       </div>
       </div>
       </section>
-      {/* 8. FINAL CTA: Prominent Gold Pill & Availability Assurance */}
-      <section className="w-full bg-primary-dark py-space-xl px-space-md md:px-margin text-center">
-      <div className="max-w-3xl mx-auto flex flex-col items-center">
-      <div className="w-16 h-16 rounded-full bg-secondary/20 flex items-center justify-center text-secondary mb-6 shadow-sm">
-      <Siren className="h-[30px] w-[30px]" />
-      </div>
-      <h2 className="font-heading text-[28px] leading-[34px] tracking-[-0.01em] font-extrabold md:text-[40px] md:leading-[48px] md:tracking-[-0.02em] md:font-extrabold text-white mb-4">
-              Need Emergency Tyre Fitting in Rawtenstall Right Now?
-            </h2>
-      <p className="text-[15px] leading-[24px] md:text-[18px] md:leading-[28px] text-gray-400 mb-8 max-w-xl">
-              Speak directly with our local Rossendale dispatch controller. We will confirm tyre availability and provide an immediate fixed arrival time.
-            </p>
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-10 py-5 rounded-full bg-secondary text-primary-dark font-heading text-[20px] leading-[26px] font-bold uppercase tracking-wider hover:bg-secondary-hover transition-transform active:scale-95 shadow-2xl" href="tel:07955266077">
-      <PhoneCall className="h-6 w-6" />
-              Call 07955 266 077 Now
-            </a>
-      <div className="mt-6 flex items-center gap-2 text-gray-400 text-[14px] leading-[18px] tracking-[0.02em] font-semibold">
-      <span className="w-2.5 h-2.5 rounded-full bg-secondary animate-ping"></span>
-      <span>24/7 Rapid Response Active Across Rossendale &amp; Lancashire</span>
-      </div>
-      </div>
-      </section>
+
       <LocationMap areaLabel="Rawtenstall" />
     </main>
   );

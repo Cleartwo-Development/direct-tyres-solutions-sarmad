@@ -1,5 +1,7 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
-import { ArrowRight, Bus, CheckCircle2, ChevronDown, ClipboardList, Compass, MapPin, MessageCircle, PhoneCall, ShieldCheck, Siren, Timer, Truck } from "lucide-react";
+import { ArrowRight, Bus, ChevronDown, ClipboardList, Compass, MapPin, MessageCircle, PhoneCall, ShieldCheck, Siren, Timer, Truck } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
 import HeroTeaserCard from "@/components/HeroTeaserCard";
 
@@ -25,6 +27,7 @@ export default function TyldesleyPage() {
       <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-gray-400 uppercase">Greater Manchester Fleet</span>
       </div>
       {/* Main Headline */}
+      <div className="mb-4 flex"><DispatchBadge>Fitters on call now in Tyldesley</DispatchBadge></div>
       <h1 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold lg:text-[56px] lg:leading-[64px] lg:tracking-[-0.02em] lg:font-black text-white max-w-5xl">
               24/7 Mobile Tyre Fitting in <span className="text-secondary inline-block">Tyldesley</span>
       </h1>
@@ -34,15 +37,16 @@ export default function TyldesleyPage() {
             </p>
       {/* CTA Stack */}
       <div className="mt-10 flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold hover:brightness-105 active:scale-95 transition-all shadow-xl shadow-primary-container/20" href="tel:07955266077">
+      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold hover:brightness-105 active:scale-95 transition-all shadow-xl shadow-primary-container/20" href="tel:07955266077">
       <PhoneCall className="h-[22px] w-[22px]" fill="currentColor" strokeWidth={0} />
                 Call 07955 266 077
               </a>
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-primary/80 hover:bg-primary text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold transition-all shadow-md" href="https://wa.me/447955266077">
+      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-primary/80 hover:bg-primary text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold transition-all shadow-md" href="https://wa.me/447955266077">
       <MessageCircle className="h-[20px] w-[20px] text-accent" />
                 WhatsApp Rapid Quote
               </a>
       </div>
+      <HeroCaptions />
       {/* Quick Metrics Strip */}
       <div className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-4 w-full max-w-4xl pt-8">
       <div className="flex flex-col items-center p-3 rounded-xl bg-primary-dark/60 backdrop-blur-sm">
@@ -299,7 +303,7 @@ export default function TyldesleyPage() {
       <td className="py-4 px-4 text-white">Tyldesley Town Centre, Atherton border, Shakerley estate</td>
       <td className="py-4 px-4 text-gray-400">Congested residential streets, pinching kerbs, screw punctures</td>
       <td className="py-4 px-4 text-right">
-      <span className="font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-secondary font-semibold">25–35 mins</span>
+      <span className="font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-secondary font-semibold">20–30 mins</span>
       </td>
       </tr>
       <tr className="hover:bg-primary/80 transition-colors">
@@ -310,7 +314,7 @@ export default function TyldesleyPage() {
       <td className="py-4 px-4 text-white">Mort Lane Railway Bridge, Walkden connector, Little Hulton</td>
       <td className="py-4 px-4 text-gray-400">Narrow rail-bridge impact, deep rainwater gully potholes</td>
       <td className="py-4 px-4 text-right">
-      <span className="font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-secondary font-semibold">20–35 mins</span>
+      <span className="font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-secondary font-semibold">20–30 mins</span>
       </td>
       </tr>
       <tr className="hover:bg-primary/80 transition-colors">
@@ -321,7 +325,7 @@ export default function TyldesleyPage() {
       <td className="py-4 px-4 text-white">Ellenbrook border, Worsley fringe, guided busway crossing</td>
       <td className="py-4 px-4 text-gray-400">Slow deflation, early morning residential battery/rim flats</td>
       <td className="py-4 px-4 text-right">
-      <span className="font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-secondary font-semibold">30–40 mins</span>
+      <span className="font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-secondary font-semibold">20–30 mins</span>
       </td>
       </tr>
       </tbody>
@@ -495,54 +499,7 @@ export default function TyldesleyPage() {
       </div>
       </div>
       </section>
-      {/* FINAL CTA: TWO-COLUMN FULL-WIDTH BANNER */}
-      <section className="w-full bg-primary-dark relative overflow-hidden py-16 lg:py-20">
-      <div className="absolute inset-0 bg-gradient-to-r from-primary/60 to-primary/80 pointer-events-none"></div>
-      <div className="absolute -bottom-24 -right-24 w-96 h-96 bg-secondary/10 rounded-full blur-3xl pointer-events-none"></div>
-      <div className="relative max-w-7xl mx-auto px-6">
-      <div className="p-8 lg:p-12 rounded-3xl bg-primary/80 backdrop-blur-xl shadow-2xl flex flex-col lg:flex-row items-center justify-between gap-10">
-      {/* Left: Guarantees & Text */}
-      <div className="flex-1 space-y-4">
-      <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary/15 text-secondary text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider">
-      <ShieldCheck className="h-[16px] w-[16px]" />
-                  Direct Roadside Dispatch Guarantee
-                </div>
-      <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold lg:text-[56px] lg:leading-[64px] lg:tracking-[-0.02em] lg:font-black text-white">
-                  Stranded in Tyldesley? <br className="hidden sm:inline"/>Get a Van to You Now.
-                </h2>
-      <p className="text-[18px] leading-[28px] text-gray-400 max-w-xl">
-                  Never wait hours for breakdown recovery. Our mobile tyre workshops carry your exact size and get you back moving quickly on the road today.
-                </p>
-      {/* Badges */}
-      <div className="pt-2 flex flex-wrap items-center gap-4 text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold">
-      <span className="flex items-center gap-1.5">
-      <CheckCircle2 className="text-secondary h-[18px] w-[18px]" />
-                    24/7 All-Weather Dispatch
-                  </span>
-      <span className="flex items-center gap-1.5">
-      <CheckCircle2 className="text-secondary h-[18px] w-[18px]" />
-                    No Garage Queue
-                  </span>
-      <span className="flex items-center gap-1.5">
-      <CheckCircle2 className="text-secondary h-[18px] w-[18px]" />
-                    Transparent Callout Rates
-                  </span>
-      </div>
-      </div>
-      {/* Right: Click to Call Action Block */}
-      <div className="w-full lg:w-auto flex flex-col items-center sm:items-end gap-3 flex-shrink-0">
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-4 px-10 py-5 rounded-full bg-secondary text-primary font-heading text-[30px] leading-[38px] font-bold hover:brightness-105 active:scale-95 transition-all shadow-2xl shadow-primary-container/30" href="tel:07955266077">
-      <PhoneCall className="h-[30px] w-[30px]" fill="currentColor" strokeWidth={0} />
-                  Call 07955 266 077
-                </a>
-      <div className="flex items-center gap-2 text-gray-400 text-[13px] leading-[18px]">
-      <span className="inline-block w-2 h-2 rounded-full bg-accent-hover animate-pulse"></span>
-                  Typical Tyldesley dispatch time: under 30 minutes
-                </div>
-      </div>
-      </div>
-      </div>
-      </section>
+
       <LocationMap areaLabel="Tyldesley" />
     </main>
   );

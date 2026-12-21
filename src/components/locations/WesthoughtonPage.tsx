@@ -1,3 +1,5 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
 import { AlertTriangle, ChevronDown, Clock, KeyRound, MapPin, MessageCircle, PhoneCall, ShieldCheck, Wrench, Zap } from "lucide-react";
 import LocationMapEmbed from "@/components/LocationMapEmbed";
@@ -13,28 +15,30 @@ export default function WesthoughtonPage() {
       {/* Left Editorial Copy (7 Cols) */}
       <div className="lg:col-span-7 flex flex-col items-start z-10">
       <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/20 text-white mb-space-md">
-      <span className="inline-block w-2.5 h-2.5 rounded-full bg-secondary animate-pulse"></span>
+      <span className="inline-block w-2.5 h-2.5 rounded-full bg-secondary"></span>
       <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider text-secondary">Greater Manchester • Westhoughton Rapid Unit</span>
       </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Westhoughton</DispatchBadge></div>
       <h1 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold lg:text-[56px] lg:leading-[64px] lg:tracking-[-0.02em] lg:font-black text-white leading-none mb-space-sm">
                   24/7 Mobile Tyre Fitting in <span className="text-secondary">Westhoughton</span>
                 </h1>
       {/* Thin Gold Rule */}
       <div className="w-24 h-1 bg-secondary rounded-full mb-space-md"></div>
       <p className="text-[18px] leading-[28px] text-gray-400 max-w-xl mb-space-lg">
-                  Rapid roadside emergency dispatch and precision driveway tyre replacement across Westhoughton, the M61 East Lancs corridor, and surrounding Greater Manchester districts. Average arrival time 25–40 mins.
+                  Rapid roadside emergency dispatch and precision driveway tyre replacement across Westhoughton, the M61 East Lancs corridor, and surrounding Greater Manchester districts. Average arrival time 20–30 mins.
                 </p>
       {/* Direct CTAs Inline */}
       <div className="flex flex-wrap items-center gap-space-sm w-full sm:w-auto">
-      <a className="inline-flex items-center justify-center gap-3 px-8 py-3.5 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider hover:bg-secondary-hover transition-transform active:scale-95 shadow-xl" href="tel:07955266077">
+      <a className="inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-3.5 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider hover:bg-secondary-hover transition-transform active:scale-95 shadow-xl" href="tel:07955266077">
       <PhoneCall className="text-[20px] leading-[26px] font-bold h-5 w-5" fill="currentColor" strokeWidth={0} />
       <span>Call 07955 266 077</span>
       </a>
-      <a className="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-full bg-primary/80 text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold hover:bg-primary transition-colors" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
+      <a className="inline-flex items-center justify-center gap-2.5 px-6 py-3 sm:py-3.5 rounded-full bg-primary/80 text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold hover:bg-primary transition-colors" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
       <MessageCircle className="text-accent h-5 w-5" />
       <span>WhatsApp Dispatch</span>
       </a>
       </div>
+      <HeroCaptions />
       {/* Trust Badges Under Hero CTA */}
       <div className="flex flex-wrap items-center gap-y-2 gap-x-6 mt-space-lg text-gray-400 text-[11px] leading-[14px] tracking-[0.06em] font-bold">
       <div className="flex items-center gap-1.5">
@@ -383,30 +387,6 @@ export default function WesthoughtonPage() {
       <a className="hover:text-secondary transition-colors" href="#">Atherton</a>
       <span className="text-gray-400/40">•</span>
       <a className="hover:text-secondary transition-colors" href="#">Mobile Tyre Fitting UK</a>
-      </div>
-      </div>
-      </section>
-      {/* SECTION 8: FINAL CTA */}
-      <section className="w-full bg-primary-dark py-space-xl">
-      <div className="max-w-[960px] mx-auto px-margin-mobile md:px-margin">
-      <div className="rounded-2xl p-space-lg md:p-space-xl bg-primary/60 text-center flex flex-col items-center shadow-2xl relative overflow-hidden">
-      <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary/10 text-secondary text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider mb-space-sm">
-      <MapPin className="h-4 w-4" />
-      <span>Westhoughton Local Unit Standing By</span>
-      </div>
-      <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold md:text-[56px] md:leading-[64px] md:tracking-[-0.02em] md:font-black text-white mb-space-sm max-w-xl">
-                Stranded in Westhoughton with a Punctured Tyre?
-              </h2>
-      <p className="text-[18px] leading-[28px] text-gray-400 max-w-lg mb-space-lg">
-                Don&apos;t wait hours for a recovery lorry. Our specialized mobile fitting van is stocked and ready to reach your Westhoughton location now.
-              </p>
-      <a className="inline-flex items-center justify-center gap-3 px-10 py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider hover:bg-secondary-hover transition-transform active:scale-95 shadow-2xl mb-space-sm" href="tel:07955266077">
-      <PhoneCall className="text-[20px] leading-[26px] font-bold h-5 w-5" fill="currentColor" strokeWidth={0} />
-      <span>Call 07955 266 077</span>
-      </a>
-      <p className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-gray-400">
-                24/7 Guaranteed Response • No Callout Surcharge During Daylight Hours • Transparent UK Quotations
-              </p>
       </div>
       </div>
       </section>

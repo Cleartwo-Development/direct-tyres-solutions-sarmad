@@ -1,3 +1,5 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import { ArrowRight, Building2, Car, CreditCard, Gauge, MessageCircle, Navigation, PhoneCall, Search, TrafficCone, Wrench } from "lucide-react";
 import LocationMapEmbed from "@/components/LocationMapEmbed";
 import HeroTeaserCard from "@/components/HeroTeaserCard";
@@ -6,7 +8,7 @@ export default function BradfordPage() {
   return (
     <main className="w-full pt-20 bg-primary-dark">
       {/* HERO SECTION */}
-      <section className="relative w-full min-h-[92vh] flex items-center overflow-hidden bg-primary-dark">
+      <section className="relative w-full md:min-h-[92vh] flex items-center overflow-hidden bg-primary-dark">
       {/* Atmospheric Ambient Visual */}
       <div className="absolute inset-0 z-0 bg-cover bg-center mix-blend-luminosity opacity-40 scale-105 transform" style={{ backgroundImage: "url('/hero-section-images-936x527.webp')" }}></div>
       <div className="absolute inset-0 bg-gradient-to-r from-primary-dark via-primary-dark/80 to-transparent z-10"></div>
@@ -20,6 +22,7 @@ export default function BradfordPage() {
       <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold tracking-widest uppercase">West Yorkshire Response Unit • Active</span>
       </div>
       <div className="flex flex-col gap-3">
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Bradford</DispatchBadge></div>
       <h1 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white font-black leading-none uppercase">
                   24/7 Mobile Tyre Fitting in <span className="text-secondary">Bradford</span>
                 </h1>
@@ -30,7 +33,7 @@ export default function BradfordPage() {
       {/* Key Metrics Ribbon */}
       <div className="grid grid-cols-3 gap-3 py-3">
       <div className="flex flex-col bg-primary/60 p-3 rounded-xl">
-      <span className="font-heading text-[20px] leading-[26px] font-bold text-secondary">25-45m</span>
+      <span className="font-heading text-[20px] leading-[26px] font-bold text-secondary">20–30m</span>
       <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-gray-400 uppercase tracking-wider">Avg Arrival</span>
       </div>
       <div className="flex flex-col bg-primary/60 p-3 rounded-xl">
@@ -44,15 +47,16 @@ export default function BradfordPage() {
       </div>
       {/* Emergency Action Trigger Group */}
       <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
-      <a className="flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider hover:brightness-110 active:scale-95 transition-all shadow-xl" href="tel:07955266077">
+      <a className="flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider hover:brightness-110 active:scale-95 transition-all shadow-xl" href="tel:07955266077">
       <PhoneCall className="font-bold text-primary h-5 w-5" fill="currentColor" strokeWidth={0} />
       <span>07955 266 077</span>
       </a>
-      <a className="flex items-center justify-center gap-3 px-7 py-4 rounded-full bg-primary/80 text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold hover:bg-primary-light transition-all shadow-md" href="https://wa.me/447955266077">
+      <a className="flex items-center justify-center gap-3 px-6 sm:px-7 py-3 sm:py-4 rounded-full bg-primary/80 text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold hover:bg-primary-light transition-all shadow-md" href="https://wa.me/447955266077">
       <MessageCircle className="text-secondary h-5 w-5" />
       <span>WhatsApp Dispatch</span>
       </a>
       </div>
+      <HeroCaptions />
       </div>
       </div>
       </section>
@@ -367,35 +371,6 @@ export default function BradfordPage() {
       <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-gray-400">County-wide Fleet</span>
       </a>
       </div>
-      </div>
-      </section>
-      {/* FINAL EMERGENCY CALL TO ACTION */}
-      <section className="relative w-full py-28 px-6 bg-primary-dark overflow-hidden flex items-center justify-center">
-      {/* Atmospheric Backdrop */}
-      <div className="absolute inset-0 bg-cover bg-center opacity-30 mix-blend-luminosity scale-105" style={{ backgroundImage: "url('/gallery-precision-care.webp')" }}></div>
-      <div className="absolute inset-0 bg-gradient-to-t from-primary-dark via-primary-dark/80 to-primary-dark"></div>
-      <div className="relative z-10 max-w-4xl w-full p-8 md:p-14 rounded-3xl bg-primary-dark/80 backdrop-blur-xl shadow-2xl flex flex-col items-center text-center gap-8">
-      <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent text-white">
-      <span className="w-2.5 h-2.5 rounded-full bg-secondary animate-pulse"></span>
-      <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold tracking-widest uppercase">Immediate Bradford Dispatch Available</span>
-      </div>
-      <div className="flex flex-col gap-3 max-w-2xl">
-      <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white font-black uppercase">
-                Stranded In Bradford Right Now?
-              </h2>
-      <p className="text-[18px] leading-[28px] text-gray-400">
-                Do not stay trapped at the roadside or stuck on your driveway. Our nearest mobile fitting van is equipped and ready to roll.
-              </p>
-      </div>
-      <div className="flex flex-col sm:flex-row items-center gap-5 w-full justify-center max-w-md">
-      <a className="w-full flex items-center justify-center gap-3 px-8 py-5 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider hover:brightness-110 active:scale-95 transition-all shadow-xl" href="tel:07955266077">
-      <PhoneCall className="font-bold text-primary h-5 w-5" fill="currentColor" strokeWidth={0} />
-      <span>07955 266 077</span>
-      </a>
-      </div>
-      <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-gray-400 uppercase tracking-widest">
-              Rapid Response • Card &amp; Contactless Accepted • 24/7 Guaranteed
-            </span>
       </div>
       </section>
     </main>

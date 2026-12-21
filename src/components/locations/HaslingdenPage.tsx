@@ -1,5 +1,7 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
-import { AlertTriangle, ArrowRight, CheckCircle2, ChevronDown, Gauge, MessageCircle, Mountain, PhoneCall, Radar, ShieldCheck, Timer, Truck, Unlock, Wrench } from "lucide-react";
+import { AlertTriangle, ArrowRight, ChevronDown, Gauge, MessageCircle, Mountain, PhoneCall, Radar, ShieldCheck, Timer, Truck, Unlock, Wrench } from "lucide-react";
 import LocationMapEmbed from "@/components/LocationMapEmbed";
 import HeroTeaserCard from "@/components/HeroTeaserCard";
 
@@ -7,7 +9,7 @@ export default function HaslingdenPage() {
   return (
     <main className="w-full pt-20 bg-primary-dark">
       {/* HERO SECTION: Layered Depth Hero */}
-      <section className="relative w-full overflow-hidden bg-primary-dark min-h-[92vh] flex flex-col justify-end">
+      <section className="relative w-full overflow-hidden bg-primary-dark md:min-h-[92vh] flex flex-col justify-end">
       {/* Full-bleed Background Scene */}
       <div className="absolute inset-0 z-0">
       <div aria-label="Mobile tyre roadside emergency scene on UK road with support van beacons at twilight" className="w-full h-full bg-cover bg-center scale-105 transition-transform duration-1000 ease-out" role="img" style={{ backgroundImage: "url('/hero-section-images-936x527.webp')" }}>
@@ -22,7 +24,7 @@ export default function HaslingdenPage() {
             </span>
       </div>
       {/* Content & Glassmorphic Floating Panel */}
-      <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16 pt-24 sm:pt-32">
+      <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16 pt-8 md:pt-24 sm:pt-32">
       {/* Fast Diagnostic Ticker Bar */}
       <div className="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-primary/60 backdrop-blur-md mb-6 shadow-lg">
       <span className="inline-flex items-center justify-center w-2.5 h-2.5 rounded-full bg-secondary animate-ping"></span>
@@ -40,6 +42,7 @@ export default function HaslingdenPage() {
       <Radar className="h-[14px] w-[14px]" />
       <span>A56 • A680 • A676 • Moorland &amp; Valley Response</span>
       </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Haslingden</DispatchBadge></div>
       <h1 className="font-heading text-3xl sm:text-5xl lg:text-6xl text-white font-extrabold tracking-tight leading-none">
                     24/7 Mobile Tyre Fitting in <span className="text-secondary underline decoration-secondary/40 decoration-4 underline-offset-8">Haslingden</span>
       </h1>
@@ -49,19 +52,20 @@ export default function HaslingdenPage() {
       </div>
       {/* Dual Conversion Pillar */}
       <div className="lg:col-span-4 flex flex-col gap-3.5">
-      <a className="group relative flex items-center justify-center gap-3 w-full py-4 px-6 rounded-full bg-secondary text-primary font-heading uppercase tracking-wider transition-all duration-300 hover:brightness-110 active:scale-95 shadow-xl shadow-primary-container/20" href="tel:07955266077">
+      <a className="group relative flex items-center justify-center gap-3 w-full py-3 sm:py-4 px-6 rounded-full bg-secondary text-primary font-heading uppercase tracking-wider transition-all duration-300 hover:brightness-110 active:scale-95 shadow-xl shadow-primary-container/20" href="tel:07955266077">
       <PhoneCall className="font-black h-5 w-5 transition-transform group-hover:rotate-12" />
       <span className="font-extrabold text-lg">07955 266 077</span>
       </a>
-      <a className="flex items-center justify-center gap-2.5 w-full py-3.5 px-6 rounded-full bg-primary-light/70 text-white hover:bg-primary-light transition-colors duration-200 font-semibold" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
+      <a className="flex items-center justify-center gap-2.5 w-full py-3 sm:py-3.5 px-6 rounded-full bg-primary-light/70 text-white hover:bg-primary-light transition-colors duration-200 font-semibold" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
       <MessageCircle className="text-secondary h-5 w-5" />
       <span>WhatsApp Live Location</span>
       </a>
       <div className="flex items-center justify-between text-xs text-accent px-2 pt-1">
-      <span className="flex items-center gap-1"><Timer className="h-3 w-3 text-secondary" /> Avg 25–45m Arrival</span>
+      <span className="flex items-center gap-1"><Timer className="h-3 w-3 text-secondary" /> Avg 20–30m Arrival</span>
       <span className="flex items-center gap-1"><ShieldCheck className="h-3 w-3 text-accent" /> Zero Tow Cost</span>
       </div>
       </div>
+      <HeroCaptions />
       </div>
       </div>
       </div>
@@ -474,46 +478,6 @@ export default function HaslingdenPage() {
                   Mobile Tyre Fitting Lancashire Network →
                 </a>
       </div>
-      </div>
-      </div>
-      </section>
-      {/* FINAL CTA: Full-Bleed Dramatic Hero with Angled Pill Button */}
-      <section className="relative w-full overflow-hidden bg-primary-dark py-24 sm:py-32 flex items-center justify-center">
-      {/* Atmospheric Photo Background */}
-      <div className="absolute inset-0 z-0 opacity-40">
-      <div aria-label="Emergency response van ready for dispatch on wet highway" className="w-full h-full bg-cover bg-center" role="img" style={{ backgroundImage: "url('/gallery-evening-home-visit.webp')" }}>
-      </div>
-      <div className="absolute inset-0 bg-gradient-to-r from-primary-dark via-primary-dark/90 to-primary-dark"></div>
-      </div>
-      <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-8">
-      <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary-light/80 backdrop-blur-md">
-      <span className="w-2 h-2 rounded-full bg-secondary"></span>
-      <span className="text-white uppercase tracking-widest">Available 24 Hours • 365 Days</span>
-      </div>
-      <h2 className="font-heading text-4xl sm:text-6xl lg:text-7xl font-black text-white tracking-tight leading-tight">
-              Stranded with a flat tyre in Haslingden?
-            </h2>
-      <p className="text-gray-400 text-lg sm:text-xl max-w-2xl mx-auto">
-              Speak directly with our local Rossendale dispatcher. We locate your exact breakdown coordinates and deploy our closest mobile tyre fitting unit right now.
-            </p>
-      {/* Offset / Angled Gold Action Button */}
-      <div className="pt-6 flex flex-col sm:flex-row justify-center items-center gap-5">
-      <a className="group transform -rotate-1 hover:rotate-0 transition-transform duration-300 inline-flex items-center justify-center gap-4 py-5 px-10 rounded-full bg-secondary text-primary shadow-2xl shadow-primary-container/30 hover:brightness-110 active:scale-95" href="tel:07955266077">
-      <PhoneCall className="h-[30px] w-[30px] font-black transition-transform group-hover:scale-110" />
-      <div className="text-left">
-      <span className="block text-[11px] font-bold tracking-widest uppercase text-primary">24/7 Fast Response Dispatch</span>
-      <span className="block font-heading text-2xl sm:text-3xl font-black leading-none">07955 266 077</span>
-      </div>
-      </a>
-      <a className="inline-flex items-center justify-center gap-3 py-4 px-8 rounded-full bg-primary/80 text-white font-bold hover:bg-primary-light transition-colors shadow-lg" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
-      <MessageCircle className="text-secondary h-5 w-5" />
-      <span>Send Location via WhatsApp</span>
-      </a>
-      </div>
-      <div className="flex flex-wrap justify-center items-center gap-6 pt-4 text-xs text-gray-400 uppercase tracking-wider">
-      <span className="flex items-center gap-1.5"><CheckCircle2 className="h-[14px] w-[14px] text-secondary" /> No Memberships Needed</span>
-      <span className="flex items-center gap-1.5"><CheckCircle2 className="h-[14px] w-[14px] text-secondary" /> New Tyres in Van Stock</span>
-      <span className="flex items-center gap-1.5"><CheckCircle2 className="h-[14px] w-[14px] text-secondary" /> All Weather Roadside &amp; Home</span>
       </div>
       </div>
       </section>

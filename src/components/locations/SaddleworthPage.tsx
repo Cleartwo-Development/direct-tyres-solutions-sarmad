@@ -1,3 +1,6 @@
+import DispatchBadge from "@/components/conversion/DispatchBadge";
+import WhatsAppLink from "@/components/conversion/WhatsAppLink";
+import HeroCaptions from "@/components/conversion/HeroCaptions";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -54,35 +57,38 @@ export default function SaddleworthPage() {
                     <Star key={i} className="h-4 w-4" fill="currentColor" strokeWidth={0} />
                   ))}
                 </div>
-                <span className="text-sm font-bold">4.9 / 5.0</span>
+                <span className="text-sm font-bold">4.8 / 5.0</span>
                 <span className="text-sm text-secondary-hover">(Saddleworth Rescue Verified)</span>
               </div>
             </div>
+            <div className="mb-4 flex"><DispatchBadge>Fitters on call now in Saddleworth</DispatchBadge></div>
             <h1 className="font-heading uppercase text-[40px] leading-tight md:text-[56px] tracking-tight font-extrabold text-white">
               24/7 Mobile Tyre Fitting in <span className="text-secondary-hover">Saddleworth</span>
             </h1>
             <p className="text-lg text-white max-w-2xl leading-relaxed">
-              Specialist mobile tyre support reaching remote moorland roads, high-altitude passes, secluded villages, and residential driveways across Saddleworth in <strong className="text-white font-semibold">25–40 minutes</strong>.
+              Specialist mobile tyre support reaching remote moorland roads, high-altitude passes, secluded villages, and residential driveways across Saddleworth in <strong className="text-white font-semibold">20–30 minutes</strong>.
             </p>
             <div className="pt-1 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
               <a
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-lg bg-secondary text-primary hover:bg-secondary-hover transition-all text-lg font-semibold shadow-lg"
+                className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 rounded-lg bg-secondary text-primary hover:bg-secondary-hover transition-all text-base sm:text-lg font-semibold shadow-lg"
                 href="tel:07955266077"
               >
-                <PhoneCall className="h-5 w-5 text-secondary" />
+                <PhoneCall className="h-5 w-5 text-primary" />
                 <span>Emergency Call: 07955 266 077</span>
               </a>
+<WhatsAppLink className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 rounded-lg transition-all text-base sm:text-lg font-semibold shadow-lg bg-[#25D366] text-white hover:brightness-95" />
               <Link
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-lg bg-white text-primary text-sm font-semibold shadow-md hover:bg-white/10 transition-all"
-                href="/#contact"
+                className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 rounded-lg bg-white text-primary text-sm font-semibold shadow-md hover:bg-white/10 transition-all"
+                href="#contact"
               >
                 <span>Get Instant Quote</span>
                 <ChevronRight className="h-[18px] w-[18px]" />
               </Link>
             </div>
+            <HeroCaptions />
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-4 border-t border-white/10">
               {[
-                ["25-40 min", "Avg. Village Arrival"],
+                ["20–30 min", "Avg. Village Arrival"],
                 ["All-Terrain & 4x4", "In-Van Inventory"],
                 ["100% Self-Powered", "No Mains Needed"],
               ].map(([n, l], i) => (
@@ -197,13 +203,13 @@ export default function SaddleworthPage() {
               From Breakdown to Rolling in Minutes
             </h2>
             <p className="text-base text-gray-300">
-              Emergency response window: <strong className="text-secondary-hover">25–40 mins</strong> in Saddleworth villages and mountain passes.
+              Emergency response window: <strong className="text-secondary-hover">20–30 mins</strong> in Saddleworth villages and mountain passes.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
               { n: "01", icon: Phone, title: "Call or Send Reg & Location", body: "Dial our direct 24/7 hotline with your vehicle registration and approximate location, What3Words code, or landmark along the A62, A670, or local village road.", note: "Step 1: Immediate Verification" },
-              { n: "02", icon: Navigation, title: "Rapid Van Dispatch", body: "Our nearest fully loaded mobile fitting van sets off immediately. We navigate directly to your coordinates with live phone contact to update our exact ETA.", note: "Step 2: 25-40 Minute Response" },
+              { n: "02", icon: Navigation, title: "Rapid Van Dispatch", body: "Our nearest fully loaded mobile fitting van sets off immediately. We navigate directly to your coordinates with live phone contact to update our exact ETA.", note: "Step 2: 20–30 Minute Response" },
               { n: "03", icon: ShieldCheck, title: "Fitted, Balanced & Safe", body: "Your technician performs precision mounting, new valve replacement, wheel balancing, and torque check. Pay via mobile card terminal and proceed safely.", note: "Step 3: Complete Road-Readiness" },
             ].map((step) => (
               <div key={step.n} className="rounded-xl bg-primary p-6 flex flex-col justify-between">
@@ -250,10 +256,10 @@ export default function SaddleworthPage() {
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
             {[
               ["Uppermill", "OL3 Village Core & High St", "20-30 Mins"],
-              ["Greenfield", "Chew Valley & Station Rd", "20-35 Mins"],
-              ["Delph", "Denshaw Rd & Castleshaw", "25-35 Mins"],
+              ["Greenfield", "Chew Valley & Station Rd", "20–30 Mins"],
+              ["Delph", "Denshaw Rd & Castleshaw", "20–30 Mins"],
               ["Dobcross", "The Square & Hill Lanes", "20-30 Mins"],
-              ["Diggle", "Standedge Tunnel Base", "25-40 Mins"],
+              ["Diggle", "Standedge Tunnel Base", "20–30 Mins"],
               ["Oldham Link", "A669 Lees & Grotton", "15-25 Mins"],
             ].map(([name, sub, time]) => (
               <div key={name} className="p-4 rounded-xl bg-white/5 backdrop-blur-sm flex flex-col justify-between space-y-1">
@@ -406,7 +412,7 @@ export default function SaddleworthPage() {
                 <span className="text-[11px] uppercase">Live Response Radius</span>
               </div>
               <h3 className="font-heading text-[30px] leading-[38px] font-bold text-white">
-                25–40 Minute Service Perimeter Across the Moors
+                20–30 Minute Service Perimeter Across the Moors
               </h3>
               <p className="text-base text-gray-300">
                 Stationed to reach every village along the A62, A670, and A635 corridors, with heavy-duty vans built for steep gradients and exposed terrain.
@@ -414,39 +420,6 @@ export default function SaddleworthPage() {
             </div>
             <div className="lg:col-span-7">
               <LocationMapEmbed areaLabel="Saddleworth" />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 10. CLOSING CTA */}
-      <section className="w-full bg-secondary py-16 relative overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 md:px-6 lg:px-8 relative z-10 text-center">
-          <div className="bg-primary text-white rounded-3xl p-8 md:p-12 shadow-2xl">
-            <span className="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-secondary/20 text-secondary-hover text-[11px] font-bold uppercase tracking-[0.06em] mb-4">
-              <span className="h-2 w-2 rounded-full bg-secondary animate-pulse" />
-              Pennine Dispatchers On Standby
-            </span>
-            <h2 className="font-heading text-[40px] leading-[48px] md:text-[56px] md:leading-[64px] tracking-[-0.02em] md:tracking-[-0.03em] font-bold text-white max-w-3xl mx-auto">
-              Stuck with a tyre on the moors in Saddleworth? We&rsquo;re on our way.
-            </h2>
-            <p className="text-lg text-white max-w-2xl mx-auto mt-2 leading-relaxed">
-              Isolated lane, farm track, or high pass — our all-terrain vans reach where standard recovery can&rsquo;t.
-            </p>
-            <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
-              <a
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-12 py-4 rounded-lg bg-secondary text-primary hover:bg-secondary-hover text-lg font-semibold shadow-2xl transition-all"
-                href="tel:07955266077"
-              >
-                <PhoneCall className="h-6 w-6" />
-                <span>Call 07955 266 077</span>
-              </a>
-              <Link
-                className="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-lg bg-white/10 hover:bg-white/20 text-white text-lg font-semibold transition-colors"
-                href="/#contact"
-              >
-                Request Online Callback
-              </Link>
             </div>
           </div>
         </div>

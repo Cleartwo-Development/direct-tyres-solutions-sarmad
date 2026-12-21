@@ -1,3 +1,5 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
 import { Clock, CreditCard, HelpCircle, MessageCircle, PhoneCall, Route, ShieldCheck, Star, Timer, Truck } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
@@ -12,28 +14,30 @@ export default function BurnleyPage() {
       </div>
       {/* Flat bottom gradient area for ultra-high legibility */}
       <div className="absolute inset-0 bg-gradient-to-t from-primary-dark via-primary-dark/80 to-transparent"></div>
-      <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12 pt-24">
+      <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12 pt-8 md:pt-24">
       <div className="max-w-4xl flex flex-col gap-6">
       <div className="inline-flex items-center gap-2 self-start rounded-full bg-accent px-3.5 py-1 text-white shadow-lg">
-      <span className="inline-block w-2.5 h-2.5 rounded-full bg-secondary animate-pulse"></span>
+      <span className="inline-block w-2.5 h-2.5 rounded-full bg-secondary"></span>
       <span className="text-[14px] leading-[18px] tracking-[0.02em] font-semibold tracking-wider uppercase font-bold text-white">Lancashire Rapid Dispatch Active</span>
       </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Burnley</DispatchBadge></div>
       <h1 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold lg:text-[56px] lg:leading-[64px] lg:tracking-[-0.02em] lg:font-black text-white leading-none drop-shadow-md">
                 24/7 Mobile Tyre Fitting in <span className="text-secondary">Burnley</span>
               </h1>
       <p className="text-[18px] leading-[28px] text-white max-w-3xl">
-                Rapid roadside puncture replacement and workplace fleet tyre fitting across Burnley, Turf Moor, M65 Junctions 10 &amp; 11, and the A682 corridor. Mobile workshop vans on-site within 25–35 minutes.
+                Rapid roadside puncture replacement and workplace fleet tyre fitting across Burnley, Turf Moor, M65 Junctions 10 &amp; 11, and the A682 corridor. Mobile workshop vans on-site within 20–30 minutes.
               </p>
       <div className="flex flex-wrap items-center gap-4 pt-2">
-      <a className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider font-extrabold shadow-xl hover:brightness-105 active:scale-95 transition-all" href="tel:07955266077">
+      <a className="inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider font-extrabold shadow-xl hover:brightness-105 active:scale-95 transition-all" href="tel:07955266077">
       <PhoneCall className="h-6 w-6" fill="currentColor" strokeWidth={0} />
                   Call 07955 266 077
                 </a>
-      <a className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-primary/90 text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider font-semibold shadow-md hover:bg-primary-light active:scale-95 transition-all" href="https://wa.me/447955266077?text=I%20need%20emergency%20tyre%20fitting%20in%20Burnley">
+      <a className="inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-primary/90 text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider font-semibold shadow-md hover:bg-primary-light active:scale-95 transition-all" href="https://wa.me/447955266077?text=I%20need%20emergency%20tyre%20fitting%20in%20Burnley">
       <MessageCircle className="h-6 w-6 text-accent" />
                   WhatsApp Dispatch
                 </a>
       </div>
+      <HeroCaptions />
       </div>
       </div>
       </section>
@@ -47,7 +51,7 @@ export default function BurnleyPage() {
       <Timer className="h-5 w-5" />
       </div>
       <div className="flex flex-col">
-      <span className="font-heading text-[30px] leading-[38px] font-bold text-secondary font-black">25–35 Mins</span>
+      <span className="font-heading text-[30px] leading-[38px] font-bold text-secondary font-black">20–30 Mins</span>
       <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-gray-400 uppercase tracking-wider">Average Burnley Arrival</span>
       </div>
       </div>
@@ -74,7 +78,7 @@ export default function BurnleyPage() {
       <Star className="h-5 w-5" fill="currentColor" strokeWidth={0} />
       </div>
       <div className="flex flex-col">
-      <span className="font-heading text-[30px] leading-[38px] font-bold text-white font-black">4.9 / 5.0</span>
+      <span className="font-heading text-[30px] leading-[38px] font-bold text-white font-black">4.8 / 5.0</span>
       <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-gray-400 uppercase tracking-wider">1,400+ Verified Motorists</span>
       </div>
       </div>
@@ -274,7 +278,7 @@ export default function BurnleyPage() {
       <div className="p-8 flex flex-col gap-4">
       <div className="flex items-center justify-between">
       <span className="font-heading text-[30px] leading-[38px] font-bold font-black text-accent text-white">02</span>
-      <span className="px-3 py-1 rounded-full bg-primary text-white text-[11px] leading-[14px] tracking-[0.06em] font-bold font-bold">25-35 Mins</span>
+      <span className="px-3 py-1 rounded-full bg-primary text-white text-[11px] leading-[14px] tracking-[0.06em] font-bold font-bold">20–30 Mins</span>
       </div>
       <h3 className="font-heading text-[20px] leading-[26px] font-bold text-white font-bold">Priority Van Mobilised</h3>
       <p className="text-[15px] leading-[24px] text-gray-400">
@@ -424,29 +428,7 @@ export default function BurnleyPage() {
       </div>
       </div>
       </section>
-      {/* SECTION 9: FINAL CTA (SOLID-GOLD FULL-WIDTH BAR) */}
-      <section className="w-full bg-secondary py-12 px-4 sm:px-6 lg:px-8 shadow-2xl">
-      <div className="max-w-7xl mx-auto flex flex-col lg:flex-row items-center justify-between gap-8 text-center lg:text-left">
-      <div className="flex flex-col gap-2">
-      <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-primary font-black">
-                Stranded in Burnley or on the M65 Right Now?
-              </h2>
-      <p className="text-[18px] leading-[28px] text-primary/90 max-w-2xl font-medium">
-                Our mobile fitting van is on standby in Lancashire with full tyre stocks. Guaranteed on-site ETA under 35 minutes.
-              </p>
-      </div>
-      <div className="flex flex-wrap items-center justify-center gap-4">
-      <a className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-primary-dark text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider font-extrabold shadow-2xl hover:bg-primary-light active:scale-95 transition-all" href="tel:07955266077">
-      <PhoneCall className="text-secondary h-6 w-6" fill="currentColor" strokeWidth={0} />
-                Call 07955 266 077
-              </a>
-      <a className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-accent text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider font-bold shadow-xl hover:brightness-110 active:scale-95 transition-all" href="https://wa.me/447955266077?text=Emergency%20tyre%20fitting%20in%20Burnley">
-      <MessageCircle className="text-white h-6 w-6" />
-                WhatsApp Dispatch
-              </a>
-      </div>
-      </div>
-      </section>
+
       <LocationMap areaLabel="Burnley" />
     </main>
   );

@@ -1,5 +1,7 @@
+import DispatchBadge from "@/components/conversion/DispatchBadge";
+import WhatsAppLink from "@/components/conversion/WhatsAppLink";
+import HeroCaptions from "@/components/conversion/HeroCaptions";
 import Image from "next/image";
-import Link from "next/link";
 import {
   Star,
   PhoneCall,
@@ -35,24 +37,25 @@ export default function DidsburyPage() {
                       <Star key={i} className="h-[18px] w-[18px]" fill="currentColor" strokeWidth={0} />
                     ))}
                   </div>
-                  <span className="text-sm font-bold text-white">4.9 / 5.0</span>
+                  <span className="text-sm font-bold text-white">4.8 / 5.0</span>
                   <span className="w-1 h-1 rounded-full bg-white/30" />
-                  <span className="text-sm text-gray-300">500+ Verified Reviews</span>
+                  <span className="text-sm text-gray-300">244 Google Reviews</span>
                 </div>
                 <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-hover/10 text-secondary-hover text-[11px] font-bold uppercase tracking-wider">
-                  <span className="w-2 h-2 rounded-full bg-secondary-hover animate-pulse" />
+                  <span className="w-2 h-2 rounded-full bg-secondary-hover" />
                   Didsbury Sector Unit Live
                 </div>
               </div>
+              <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Didsbury</DispatchBadge></div>
               <h1 className="font-heading uppercase text-[36px] leading-[44px] lg:text-[56px] lg:leading-[64px] text-white font-extrabold tracking-tight">
                 24/7 Mobile Tyre Fitting in <span className="text-secondary">Didsbury</span>
               </h1>
               <p className="text-lg text-gray-300 max-w-2xl leading-relaxed">
-                Premium on-driveway &amp; roadside mobile tyre fitting across East &amp; West Didsbury — <span className="text-white font-semibold">20–35 min arrival</span>. Emergency roadside repair or quiet driveway replacements before your morning commute.
+                Premium on-driveway &amp; roadside mobile tyre fitting across East &amp; West Didsbury — <span className="text-white font-semibold">20–30 min arrival</span>. Emergency roadside repair or quiet driveway replacements before your morning commute.
               </p>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-1">
                 {[
-                  [Bolt, "20–35 Min Response"],
+                  [Bolt, "20–30 Min Response"],
                   [HomeIcon, "On-Driveway Service"],
                   [CheckCircle2, "OEM & Run-Flat Ready"],
                 ].map(([Icon, label], i) => {
@@ -67,19 +70,15 @@ export default function DidsburyPage() {
               </div>
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2">
                 <a
-                  className="inline-flex items-center justify-center gap-3 px-6 py-3.5 rounded-xl bg-secondary hover:bg-secondary-hover text-primary font-bold transition-all shadow-[0_4px_16px_rgba(27,97,255,0.35)] hover:scale-[1.02] active:scale-[0.98]"
+                  className="inline-flex items-center justify-center gap-3 px-6 py-3 sm:py-3.5 rounded-xl bg-secondary hover:bg-secondary-hover text-primary font-bold transition-all shadow-[0_4px_16px_rgba(27,97,255,0.35)] hover:scale-[1.02] active:scale-[0.98]"
                   href="tel:07955266077"
                 >
-                  <PhoneCall className="h-6 w-6 text-secondary" />
+                  <PhoneCall className="h-6 w-6 text-primary" />
                   <span>Call Now: 07955 266 077</span>
                 </a>
-                <Link
-                  className="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/10 text-white font-semibold transition-all"
-                  href="/#contact"
-                >
-                  Get a Quote
-                </Link>
+                <WhatsAppLink className="inline-flex items-center justify-center px-6 py-3 sm:py-3.5 rounded-xl bg-white/10 hover:bg-white/10 text-white font-semibold transition-all" />
               </div>
+              <HeroCaptions />
               <div className="flex items-center gap-2 pt-1 text-gray-300 text-sm">
                 <span className="w-2 h-2 rounded-full bg-emerald-500" />
                 <span>Mobile Sprinter Unit patrolling M56 / Kingsway corridor right now</span>
@@ -209,7 +208,7 @@ export default function DidsburyPage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
               { n: "01", title: "Call or Request Quote", body: "Provide your vehicle registration or tyre dimensions along with your Didsbury location (home driveway, business car park, or roadside)." },
-              { n: "02", title: "Van Dispatched Rapidly", body: "A fully equipped Mercedes Sprinter mobilizes immediately. Expected arrival time is 20–35 minutes in Didsbury with real-time phone updates." },
+              { n: "02", title: "Van Dispatched Rapidly", body: "A fully equipped Mercedes Sprinter mobilizes immediately. Expected arrival time is 20–30 minutes in Didsbury with real-time phone updates." },
               { n: "03", title: "Fitted & Balanced On-Site", body: "Our certified technician completes fitting, precision electronic balancing, and torque checks on your premises. Card payment accepted on completion." },
             ].map((s) => (
               <div key={s.n} className="p-6 rounded-2xl bg-primary/60 border border-white/10 shadow-md flex flex-col gap-3">
@@ -228,7 +227,7 @@ export default function DidsburyPage() {
             <div className="flex items-center gap-3">
               <Timer className="h-7 w-7 text-secondary-hover" />
               <div>
-                <span className="text-[18px] leading-[24px] font-bold text-white block">Standard Arrival Window: 20–35 Minutes in Didsbury</span>
+                <span className="text-[18px] leading-[24px] font-bold text-white block">Standard Arrival Window: 20–30 Minutes in Didsbury</span>
                 <span className="text-sm text-gray-300">Continuous coverage across Kingsway, Princess Road, and surrounding M20 roads.</span>
               </div>
             </div>
@@ -325,7 +324,7 @@ export default function DidsburyPage() {
                   Instant Quote: 07955 266 077
                 </a>
                 <div className="text-center text-[11px] text-secondary-hover uppercase">
-                  Average response time: 20-35 mins across M20
+                  Average response time: 20–30 mins across M20
                 </div>
               </div>
             </div>
@@ -344,7 +343,7 @@ export default function DidsburyPage() {
             {[
               { q: "Can you fit tyres on the leafy avenues off Palatine Road and Lapwing Lane?", a: "Yes. These quiet residential avenues are exactly the kind of low-disruption locations our whisper-quiet pneumatic tools were designed for. We fit tyres directly on your driveway without leaving marks on gravel or block paving." },
               { q: "Do you stock run-flat and premium tyres for luxury SUVs and executive saloons?", a: "Yes, our vans carry a wide range of run-flat and premium branded tyres (Michelin, Continental, Pirelli) suitable for luxury SUVs and executive saloons common across Didsbury Village and West Didsbury." },
-              { q: "How fast can you reach me near East Didsbury Metrolink station?", a: "East Didsbury Metrolink sits well within our standard 20–35 minute Didsbury response window, with our nearest Sprinter unit routed via the Kingsway (A34) or Parrs Wood corridor." },
+              { q: "How fast can you reach me near East Didsbury Metrolink station?", a: "East Didsbury Metrolink sits well within our standard 20–30 minute Didsbury response window, with our nearest Sprinter unit routed via the Kingsway (A34) or Parrs Wood corridor." },
               { q: "What if I need my old tyre disposed of responsibly?", a: "Every fitting includes environmentally certified disposal of your old tyre casing at no extra charge, sent to registered UK recycling facilities." },
             ].map((faq) => (
               <details key={faq.q} className="group bg-primary/60 border border-white/10 rounded-xl p-4 shadow-sm [&_summary::-webkit-details-marker]:hidden">
@@ -374,38 +373,6 @@ export default function DidsburyPage() {
               </div>
             </div>
             <LocationMapEmbed areaLabel="Didsbury" />
-          </div>
-        </div>
-      </section>
-
-      {/* 10. CLOSING CTA */}
-      <section className="w-full bg-secondary py-16 md:py-20 relative overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 md:px-6 lg:px-8 relative z-10 text-center">
-          <div className="bg-primary-dark text-white rounded-3xl p-8 md:p-12 shadow-2xl">
-            <span className="text-secondary text-[11px] font-bold uppercase tracking-[0.06em] flex items-center justify-center gap-2 mb-2">
-              <Bolt className="h-4 w-4" /> Rapid Mobilisation Guaranteed
-            </span>
-            <h2 className="font-heading text-[40px] leading-[48px] md:text-[56px] md:leading-[64px] font-bold tracking-tight text-white max-w-3xl mx-auto">
-              Stuck with a tyre in Didsbury? <span className="text-secondary">We&rsquo;re on our way.</span>
-            </h2>
-            <p className="text-lg text-white max-w-2xl mx-auto mt-4 mb-8">
-              Roadside blowout, puncture, or driveway replacement — call our 24/7 dispatch desk right now.
-            </p>
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <a
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-12 py-4 rounded-lg bg-secondary text-primary hover:bg-secondary-hover text-lg font-bold shadow-lg transition-all"
-                href="tel:07955266077"
-              >
-                <PhoneCall className="h-6 w-6 text-secondary" />
-                <span>Call 07955 266 077 Now</span>
-              </a>
-              <Link
-                className="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-lg bg-white/10 hover:bg-white/20 text-white font-semibold transition-colors"
-                href="/#contact"
-              >
-                Request Online Callback
-              </Link>
-            </div>
           </div>
         </div>
       </section>

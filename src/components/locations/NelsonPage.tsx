@@ -1,3 +1,5 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
 import { ArrowRight, CheckCircle2, ChevronDown, Home, KeyRound, MessageCircle, Navigation, PhoneCall, Route, ShieldCheck, Siren, Wrench } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
@@ -20,9 +22,10 @@ export default function NelsonPage() {
       <div className="lg:col-span-7 flex flex-col items-start gap-space-md">
       {/* Urgent Pill Badge */}
       <div className="inline-flex items-center gap-space-xs bg-accent text-white px-3 py-1 rounded-full shadow-md">
-      <span className="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
-      <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider text-white">Lancashire Rapid Response • Average Arrival 30-45 Mins</span>
+      <span className="w-2 h-2 rounded-full bg-secondary"></span>
+      <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider text-white">Lancashire Rapid Response • Average Arrival 20–30 Mins</span>
       </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Nelson</DispatchBadge></div>
       <h1 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold lg:font-heading lg:text-[56px] lg:leading-[64px] lg:tracking-[-0.02em] lg:font-black text-white">
                 24/7 Mobile Tyre Fitting in <span className="text-secondary underline decoration-accent decoration-4 underline-offset-8">Nelson</span>
       </h1>
@@ -46,15 +49,16 @@ export default function NelsonPage() {
       </div>
       {/* Primary Actions: Phone & WhatsApp */}
       <div className="flex flex-wrap items-center gap-space-sm pt-space-sm w-full sm:w-auto">
-      <a className="inline-flex items-center justify-center gap-space-xs bg-secondary hover:bg-secondary-hover text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold px-8 py-4 rounded-full shadow-lg transition-transform active:scale-95 group" href="tel:07955266077">
+      <a className="inline-flex items-center justify-center gap-space-xs bg-secondary hover:bg-secondary-hover text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold px-6 sm:px-8 py-3 sm:py-4 rounded-full shadow-lg transition-transform active:scale-95 group" href="tel:07955266077">
       <PhoneCall className="text-primary h-6 w-6 group-hover:rotate-12 transition-transform" />
       <span>CALL 07955 266 077</span>
       </a>
-      <a className="inline-flex items-center justify-center gap-space-xs bg-primary/80 hover:bg-primary-light text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold px-6 py-4 rounded-full shadow-sm transition-colors" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
+      <a className="inline-flex items-center justify-center gap-space-xs bg-primary/80 hover:bg-primary-light text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold px-6 py-3 sm:py-4 rounded-full shadow-sm transition-colors" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
       <MessageCircle className="text-accent h-5 w-5" />
       <span>WhatsApp Technician</span>
       </a>
       </div>
+      <HeroCaptions />
       </div>
       {/* Right Column: Asymmetric Blob Organic Cutout */}
       <div className="lg:col-span-5 relative flex justify-center items-center mt-space-lg lg:mt-0">
@@ -437,37 +441,7 @@ export default function NelsonPage() {
       </div>
       </div>
       </section>
-      {/* FINAL CTA: Full-Bleed Action with Angled Floating Glass Panel */}
-      <section className="relative w-full overflow-hidden bg-primary-dark min-h-[460px] flex items-center justify-end px-gutter-mobile md:px-margin py-space-xl">
-      {/* Full-Bleed Background Photo */}
-      <div className="relative absolute inset-0 w-full h-full">
-      <Image src="/wheel-balancing-2-1536x1024.webp" alt="Emergency roadside service at night" fill sizes="(max-width: 1024px) 100vw, 50vw" className="w-full h-full object-cover object-center scale-105" />
-      <div className="absolute inset-0 bg-gradient-to-r from-primary-dark via-primary-dark/80 to-primary-dark/40"></div>
-      </div>
-      {/* Angled Floating Glass Panel over corner */}
-      <div className="relative z-10 max-w-xl w-full bg-primary-dark/90 backdrop-blur-xl p-8 sm:p-10 rounded-3xl shadow-2xl space-y-space-md -rotate-1 hover:rotate-0 transition-transform duration-300">
-      <div className="inline-flex items-center gap-2 bg-accent text-white px-3 py-1 rounded-full">
-      <span className="w-2 h-2 rounded-full bg-secondary animate-ping"></span>
-      <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase">Ready for Immediate Callout</span>
-      </div>
-      <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white">
-              Stranded in Nelson? We’re Already Nearby.
-            </h2>
-      <p className="text-[15px] leading-[24px] text-gray-400">
-              Don’t wait hours in cold weather for standard recovery. Speak directly to an on-duty technician and have a mobile tyre workshop heading to your exact Nelson location right now.
-            </p>
-      <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-space-sm">
-      <a className="flex-1 inline-flex items-center justify-center gap-space-xs bg-secondary hover:bg-secondary-hover text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold px-8 py-4 rounded-full shadow-xl transition-transform active:scale-95 text-center" href="tel:07955266077">
-      <PhoneCall className="text-primary h-6 w-6" />
-      <span>07955 266 077</span>
-      </a>
-      <a className="inline-flex items-center justify-center gap-space-xs bg-primary hover:bg-primary-light text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold px-6 py-4 rounded-full transition-colors" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
-      <MessageCircle className="text-accent h-5 w-5" />
-      <span>WhatsApp</span>
-      </a>
-      </div>
-      </div>
-      </section>
+
       {/* Interactive Accordion Script */}
       <LocationMap areaLabel="Nelson" />
     </main>

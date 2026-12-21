@@ -1,3 +1,5 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
 import { Car, Check, CheckCircle2, ChevronDown, KeyRound, MessageCircle, Navigation, PhoneCall, Shield, ShieldCheck, Timer, Wrench } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
@@ -13,9 +15,10 @@ export default function StockportPage() {
       {/* Left 55% Content */}
       <div className="lg:col-span-7 flex flex-col space-y-6">
       <div className="inline-flex items-center gap-2 self-start px-3 py-1.5 rounded-full bg-primary/80 text-secondary">
-      <span className="inline-block w-2.5 h-2.5 rounded-full bg-secondary animate-pulse"></span>
+      <span className="inline-block w-2.5 h-2.5 rounded-full bg-secondary"></span>
       <span className="uppercase tracking-wider text-secondary">M60 Junction 25 &amp; 26 Immediate Dispatch</span>
       </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Stockport</DispatchBadge></div>
       <h1 className="font-heading text-[56px] leading-[64px] tracking-[-0.02em] font-black text-white leading-none uppercase">
                   24/7 Mobile Tyre Fitting in <span className="text-secondary">Stockport</span>
                 </h1>
@@ -24,20 +27,21 @@ export default function StockportPage() {
                 </p>
       {/* Direct CTAs */}
       <div className="flex flex-wrap items-center gap-4 pt-2">
-      <a className="inline-flex items-center justify-center px-8 py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase shadow-xl hover:bg-secondary-hover transition-all duration-200 hover:scale-[1.02] active:scale-95" href="tel:07955266077">
+      <a className="inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase shadow-xl hover:bg-secondary-hover transition-all duration-200 hover:scale-[1.02] active:scale-95" href="tel:07955266077">
       <PhoneCall className="mr-2 h-5 w-5" />
                     Call 07955 266 077
                   </a>
-      <a className="inline-flex items-center justify-center px-7 py-4 rounded-full bg-primary text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold hover:bg-primary-light transition-all duration-200" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
+      <a className="inline-flex items-center justify-center px-6 sm:px-7 py-3 sm:py-4 rounded-full bg-primary text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold hover:bg-primary-light transition-all duration-200" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
       <MessageCircle className="mr-2 text-green-500 h-5 w-5" />
                     WhatsApp Live Dispatch
                   </a>
       </div>
+      <HeroCaptions />
       {/* Micro Trust Bar */}
       <div className="grid grid-cols-3 gap-4 pt-4 border-t border-white/10 text-gray-400 text-[14px] leading-[18px] tracking-[0.02em] font-semibold">
       <div className="flex items-center gap-2">
       <Timer className="text-secondary h-5 w-5" />
-      <span>25-35 Min SLA</span>
+      <span>20–30 Min SLA</span>
       </div>
       <div className="flex items-center gap-2">
       <ShieldCheck className="text-secondary h-5 w-5" />
@@ -58,7 +62,7 @@ export default function StockportPage() {
       {/* Overlapping Bottom Stat Badge */}
       <div className="absolute -bottom-4 left-4 right-4 sm:left-8 sm:right-8 bg-primary px-4 py-3 rounded-xl shadow-xl flex items-center justify-center gap-2 text-center">
       <span className="inline-block w-2.5 h-2.5 rounded-full bg-secondary"></span>
-      <span className="text-[14px] leading-[18px] tracking-[0.02em] font-semibold text-white font-bold">Avg Arrival: 25-35 Mins • M60 Standby Unit Active</span>
+      <span className="text-[14px] leading-[18px] tracking-[0.02em] font-semibold text-white font-bold">Avg Arrival: 20–30 Mins • M60 Standby Unit Active</span>
       </div>
       </div>
       </div>
@@ -392,25 +396,7 @@ export default function StockportPage() {
       </div>
       </div>
       </section>
-      {/* SECTION 9: FINAL FULL-WIDTH GOLD CTA */}
-      <section className="w-full bg-secondary text-primary py-14 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left">
-      <div>
-      <h2 className="font-heading md:font-heading text-[36px] leading-[42px] tracking-[-0.01em] font-black md:text-[40px] md:leading-[48px] md:tracking-[-0.02em] md:font-extrabold font-black uppercase text-primary">
-                Stranded in Stockport? Mobile Van En Route.
-              </h2>
-      <p className="text-[18px] leading-[28px] text-white-container font-medium mt-1">
-                Immediate phone priority line. Live dispatcher ready 24 hours a day, 365 days a year.
-              </p>
-      </div>
-      <div className="flex-shrink-0">
-      <a className="inline-flex items-center justify-center px-8 py-5 rounded-full bg-primary-dark text-secondary font-heading text-[20px] leading-[26px] font-bold uppercase tracking-wider hover:bg-primary-dark transition-transform duration-200 hover:scale-105 shadow-2xl" href="tel:07955266077">
-      <PhoneCall className="mr-2 h-6 w-6" />
-                Call 07955 266 077 Now
-              </a>
-      </div>
-      </div>
-      </section>
+
       <LocationMap areaLabel="Stockport" />
     </main>
   );

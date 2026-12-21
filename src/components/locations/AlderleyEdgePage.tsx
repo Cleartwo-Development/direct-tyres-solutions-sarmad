@@ -1,3 +1,6 @@
+import DispatchBadge from "@/components/conversion/DispatchBadge";
+import WhatsAppLink from "@/components/conversion/WhatsAppLink";
+import HeroCaptions from "@/components/conversion/HeroCaptions";
 import Image from "next/image";
 import { ArrowRight, BellRing, Car, CheckCircle2, ChevronDown, ChevronRight, Clock, Home, MapPin, PhoneCall, ShieldCheck, Star, Timer, Truck, Wrench, Zap } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
@@ -11,7 +14,7 @@ export default function AlderleyEdgePage() {
       <section className="w-full bg-primary-dark px-4 py-2.5">
       <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3 text-[13px] leading-[18px]">
       <div className="flex items-center gap-2">
-      <span className="inline-flex h-2.5 w-2.5 rounded-full bg-secondary animate-pulse"></span>
+      <span className="inline-flex h-2.5 w-2.5 rounded-full bg-secondary"></span>
       <span className="text-white font-semibold tracking-wide">CHESHIRE DISPATCH:</span>
       <span className="text-gray-400">Rapid vans active in Alderley Edge, Wilmslow &amp; Prestbury</span>
       </div>
@@ -50,9 +53,11 @@ export default function AlderleyEdgePage() {
       {/* CLICK-TO-CALL DISPATCH CARD */}
       <div className="bg-primary/60 rounded-xl p-4 text-center space-y-2">
       <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-gray-400 uppercase tracking-wider block">Immediate Roadside / Home Dispatch</span>
-      <a className="block w-full py-3.5 px-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider shadow-lg hover:bg-secondary-hover transition-all active:scale-95 text-center" href="tel:07955266077">
+      <a className="block w-full py-3 sm:py-3.5 px-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider shadow-lg hover:bg-secondary-hover transition-all active:scale-95 text-center" href="tel:07955266077">
                       07955 266 077
                     </a>
+      <WhatsAppLink className="flex w-full items-center justify-center py-3 sm:py-3.5 px-4 rounded-full bg-[#25D366] text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider shadow-lg hover:brightness-95 transition-all active:scale-95" />
+      <HeroCaptions className="text-center" />
       <p className="text-[13px] leading-[18px] text-gray-400 flex items-center justify-center gap-1">
       <Zap className="h-[14px] w-[14px] text-secondary" />
                       Direct Response • No Call Centre Queue
@@ -65,7 +70,7 @@ export default function AlderleyEdgePage() {
       <Timer className="text-secondary h-4 w-4" />
       <span className="text-[13px] leading-[18px] text-white">Avg Local Arrival</span>
       </div>
-      <span className="font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-secondary">25-35 Mins</span>
+      <span className="font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-secondary">20–30 Mins</span>
       </div>
       <div className="flex items-center justify-between p-3 rounded-xl bg-primary/60">
       <div className="flex items-center gap-2">
@@ -77,9 +82,9 @@ export default function AlderleyEdgePage() {
       <div className="flex items-center justify-between p-3 rounded-xl bg-primary/60">
       <div className="flex items-center gap-2">
       <Star className="text-secondary h-4 w-4" />
-      <span className="text-[13px] leading-[18px] text-white">Cheshire TrustScore</span>
+      <span className="text-[13px] leading-[18px] text-white">Cheshire on Google</span>
       </div>
-      <span className="font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-white">4.9 / 5.0</span>
+      <span className="font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-white">4.8 / 5.0</span>
       </div>
       </div>
       {/* MINI NAV CONTENTS LIST */}
@@ -148,11 +153,12 @@ export default function AlderleyEdgePage() {
       <MapPin className="h-3 w-3" />
                     Alderley Edge &amp; Cheshire Golden Triangle
                   </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Alderley Edge</DispatchBadge></div>
       <h1 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold sm:text-[56px] sm:leading-[64px] sm:tracking-[-0.02em] sm:font-black text-white">
                     24/7 Mobile Tyre Fitting in <span className="text-secondary">Alderley Edge</span>
                   </h1>
       <p className="text-[18px] leading-[28px] text-gray-400">
-                    Immediate roadside resolution, discreet private driveway service, and urgent school-run intervention. Operating seamlessly throughout London Road, Woodbrook Road, and along The Edge, Direct Tyre Solutions brings fully equipped mobile fitting bays right to your chassis within 25–35 minutes.
+                    Immediate roadside resolution, discreet private driveway service, and urgent school-run intervention. Operating seamlessly throughout London Road, Woodbrook Road, and along The Edge, Direct Tyre Solutions brings fully equipped mobile fitting bays right to your chassis within 20–30 minutes.
                   </p>
       </div>
       {/* HERO PHOTO BANNER */}
@@ -535,29 +541,7 @@ export default function AlderleyEdgePage() {
       </div>
       </div>
       </section>
-      {/* FINAL CTA: SOLID GOLD FULL-WIDTH BANNER */}
-      <section className="w-full bg-secondary text-primary py-12 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
-      <div className="space-y-2">
-      <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary text-secondary text-[11px] leading-[14px] tracking-[0.06em] font-bold font-bold uppercase tracking-wider">
-      <ShieldCheck className="h-3 w-3" />
-                24/7 Immediate Availability
-              </div>
-      <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold sm:text-[40px] sm:leading-[48px] sm:tracking-[-0.02em] sm:font-extrabold text-primary font-black">
-                Stranded in Alderley Edge or Prestbury?
-              </h2>
-      <p className="text-[15px] leading-[24px] text-primary/85 max-w-xl">
-                Call now for guaranteed 25–35 minute mobile dispatch to your driveway, workplace, or the roadside. Our rapid intervention vans carry tyres in stock.
-              </p>
-      </div>
-      <div className="shrink-0 flex flex-col sm:flex-row items-center gap-3">
-      <a className="w-full sm:w-auto px-8 py-4 rounded-full bg-primary-dark text-secondary font-heading text-[20px] leading-[26px] font-bold tracking-wide shadow-2xl hover:bg-primary-dark transition-transform active:scale-95 flex items-center justify-center gap-2" href="tel:07955266077">
-      <PhoneCall className="h-5 w-5" />
-                Call 07955 266 077
-              </a>
-      </div>
-      </div>
-      </section>
+
       </div>
       <LocationMap areaLabel="Alderley Edge" />
     </main>

@@ -1,5 +1,7 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
-import { AlertTriangle, ArrowRight, Car, CheckCircle2, ChevronDown, Home, KeyRound, MessageCircle, Navigation, PhoneCall, Wrench } from "lucide-react";
+import { AlertTriangle, ArrowRight, Car, ChevronDown, Home, KeyRound, MessageCircle, Navigation, PhoneCall, Wrench } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
 import HeroTeaserCard from "@/components/HeroTeaserCard";
 
@@ -25,28 +27,30 @@ export default function StocktonHeathPage() {
       <span className="px-2 py-0.5 rounded-full bg-accent text-white text-[11px] leading-[14px] tracking-[0.06em] font-bold font-semibold">24/7 Rapid Response</span>
       </div>
       {/* Main Headline */}
+      <div className="mb-4 flex"><DispatchBadge>Fitters on call now in Stockton Heath</DispatchBadge></div>
       <h1 className="font-heading text-[36px] leading-[42px] tracking-[-0.01em] font-black md:text-[56px] md:leading-[64px] md:tracking-[-0.02em] md:font-black text-white max-w-4xl uppercase mb-6">
               24/7 Mobile Tyre Fitting in <span className="text-secondary">Stockton Heath</span>
             </h1>
       {/* Subtitle */}
       <p className="text-[18px] leading-[28px] text-gray-400 max-w-3xl mb-10">
-              Fast roadside, driveway, and workplace tyre replacements along <span className="text-white font-semibold">Washway Road (A49)</span>, <span className="text-white font-semibold">M56 Junctions 6–8</span>, and Brooklands. Average response time: <span className="text-secondary font-bold">25–40 minutes</span>.
+              Fast roadside, driveway, and workplace tyre replacements along <span className="text-white font-semibold">Washway Road (A49)</span>, <span className="text-white font-semibold">M56 Junctions 6–8</span>, and Brooklands. Average response time: <span className="text-secondary font-bold">20–30 minutes</span>.
             </p>
       {/* CTA Stack */}
       <div className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto">
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase shadow-xl shadow-primary-container/20 hover:brightness-110 active:scale-95 transition-all" href="tel:07955266077">
+      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase shadow-xl shadow-primary-container/20 hover:brightness-110 active:scale-95 transition-all" href="tel:07955266077">
       <PhoneCall className="h-6 w-6 font-bold" fill="currentColor" strokeWidth={0} />
                 Call 07955 266 077
               </a>
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-primary/80 hover:bg-primary-light text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold backdrop-blur-md transition-all active:scale-95" href="https://wa.me/447955266077?text=I%20need%20emergency%20mobile%20tyre%20fitting%20in%20Sale" rel="noopener noreferrer" target="_blank">
+      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-primary/80 hover:bg-primary-light text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold backdrop-blur-md transition-all active:scale-95" href="https://wa.me/447955266077?text=I%20need%20emergency%20mobile%20tyre%20fitting%20in%20Sale" rel="noopener noreferrer" target="_blank">
       <MessageCircle className="text-emerald-400 h-6 w-6" />
                 WhatsApp Dispatch
               </a>
       </div>
+      <HeroCaptions className="text-center" />
       {/* Quick Metrics Strip */}
       <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-12 w-full max-w-4xl">
       <div className="bg-primary/60 backdrop-blur-md rounded-xl p-4 flex flex-col items-center justify-center shadow-sm">
-      <span className="font-heading text-[30px] leading-[38px] font-bold text-secondary">25-40m</span>
+      <span className="font-heading text-[30px] leading-[38px] font-bold text-secondary">20–30m</span>
       <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-gray-400 uppercase mt-1">Average Arrival</span>
       </div>
       <div className="bg-primary/60 backdrop-blur-md rounded-xl p-4 flex flex-col items-center justify-center shadow-sm">
@@ -130,7 +134,7 @@ export default function StocktonHeathPage() {
       </div>
       </div>
       <div className="w-full bg-primary/80 rounded-full h-1.5 overflow-hidden">
-      <div className="bg-secondary h-full rounded-full w-4/5 animate-pulse"></div>
+      <div className="bg-secondary h-full rounded-full w-4/5"></div>
       </div>
       </div>
       {/* Instant Phone Trigger */}
@@ -487,39 +491,7 @@ export default function StocktonHeathPage() {
       </div>
       </div>
       </section>
-      {/* SECTION 3: FINAL CALL-TO-ACTION BANNER */}
-      <section className="w-full bg-primary-dark py-12 lg:py-16">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div className="relative overflow-hidden rounded-3xl bg-primary/60 p-8 lg:p-12 shadow-2xl flex flex-col md:flex-row items-center justify-between gap-8">
-      {/* Ambient Glow */}
-      <div className="absolute -right-20 -top-20 w-80 h-80 bg-secondary/10 rounded-full blur-3xl pointer-events-none"></div>
-      {/* Left Copy Side */}
-      <div className="flex-1 flex flex-col gap-3 z-10">
-      <div className="inline-flex items-center gap-2">
-      <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping"></span>
-      <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-secondary uppercase font-bold tracking-wider">Stockton Heath &amp; M56 Standby Units</span>
-      </div>
-      <h2 className="font-heading text-[28px] leading-[34px] tracking-[-0.01em] font-extrabold md:text-[40px] md:leading-[48px] md:tracking-[-0.02em] md:font-extrabold text-white">
-                  Stuck with a Flat Tyre in Stockton Heath?
-                </h2>
-      <p className="text-[15px] leading-[24px] text-gray-400 max-w-xl">
-                  Direct dispatch to your exact location in Ashton upon Mersey, Brooklands, Stockton Heath Moor, or the M56. No garage queues, no towing charges.
-                </p>
-      </div>
-      {/* Right Action Button Side */}
-      <div className="shrink-0 flex flex-col items-center sm:items-end gap-3 z-10 w-full sm:w-auto">
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-5 rounded-full bg-secondary text-primary font-heading text-[20px] leading-[26px] font-bold uppercase tracking-wider shadow-2xl shadow-primary-container/30 hover:brightness-110 active:scale-95 transition-all text-center" href="tel:07955266077">
-      <PhoneCall className="h-6 w-6 font-bold" fill="currentColor" strokeWidth={0} />
-                  Call 07955 266 077
-                </a>
-      <div className="flex items-center gap-2 text-gray-400 text-[11px] leading-[14px] tracking-[0.06em] font-bold">
-      <CheckCircle2 className="text-emerald-400 h-[14px] w-[14px]" />
-                  Available 24 Hours / 7 Days a Week
-                </div>
-      </div>
-      </div>
-      </div>
-      </section>
+
       <LocationMap areaLabel="Stockton Heath" />
     </main>
   );

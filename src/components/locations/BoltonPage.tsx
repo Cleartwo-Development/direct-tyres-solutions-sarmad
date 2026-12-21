@@ -1,3 +1,5 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
 import { ArrowRight, Car, CheckCircle2, ChevronRight, CreditCard, KeyRound, MapPin, MessageCircle, Navigation, PhoneCall, Truck, Wrench, Zap } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
@@ -13,9 +15,10 @@ export default function BoltonPage() {
       {/* Left Column: Copy & Urgent CTA */}
       <div className="lg:col-span-6 flex flex-col justify-center space-y-6">
       <div className="inline-flex items-center gap-2 self-start bg-accent/20 text-secondary/70 px-3.5 py-1.5 rounded-full text-[14px] leading-[18px] tracking-[0.02em] font-semibold">
-      <span className="inline-block w-2.5 h-2.5 rounded-full bg-secondary animate-pulse"></span>
+      <span className="inline-block w-2.5 h-2.5 rounded-full bg-secondary"></span>
                   Bolton &amp; Greater Manchester Mobile Tyre Response
                 </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Bolton</DispatchBadge></div>
       <h1 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white">
                   24/7 Mobile Tyre Fitting in <span className="text-secondary">Bolton</span>
                 </h1>
@@ -23,18 +26,19 @@ export default function BoltonPage() {
                   Rapid roadside breakdown support, home driveway tyre replacements, and workplace fleet callouts across Bolton. Direct mobile fitting units stocked with premium and budget tyres dispatched within minutes.
                 </p>
       <div className="flex flex-col sm:flex-row gap-4 pt-2">
-      <a className="inline-flex items-center justify-center gap-3 bg-secondary hover:bg-secondary-hover text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold font-bold px-8 py-4 rounded-full transition-all duration-200 active:scale-95 shadow-lg shadow-black/30" href="tel:07955266077">
+      <a className="inline-flex items-center justify-center gap-3 bg-secondary hover:bg-secondary-hover text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold font-bold px-6 sm:px-8 py-3 sm:py-4 rounded-full transition-all duration-200 active:scale-95 shadow-lg shadow-black/30" href="tel:07955266077">
       <PhoneCall className="h-[22px] w-[22px]" fill="currentColor" strokeWidth={0} />
       <span>Call 07955 266 077</span>
       </a>
-      <a className="inline-flex items-center justify-center gap-3 bg-white/10 hover:bg-white/20 text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold font-bold px-8 py-4 rounded-full transition-all duration-200" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
+      <a className="inline-flex items-center justify-center gap-3 bg-white/10 hover:bg-white/20 text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold font-bold px-6 sm:px-8 py-3 sm:py-4 rounded-full transition-all duration-200" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
       <MessageCircle className="h-[22px] w-[22px]" />
       <span>WhatsApp</span>
       </a>
       </div>
+      <HeroCaptions />
       <div className="grid grid-cols-3 gap-4 pt-4">
       <div className="flex flex-col bg-primary-dark/80 p-3 rounded-xl">
-      <span className="font-heading text-[20px] leading-[26px] font-bold text-secondary">25-45m</span>
+      <span className="font-heading text-[20px] leading-[26px] font-bold text-secondary">20–30m</span>
       <span className="text-[13px] leading-[18px] text-gray-400">Average Arrival</span>
       </div>
       <div className="flex flex-col bg-primary-dark/80 p-3 rounded-xl">
@@ -467,39 +471,7 @@ export default function BoltonPage() {
       </div>
       </div>
       </section>
-      {/* SECTION 9: FINAL CTA (Full-Width Solid Gold Band) */}
-      <section className="w-full bg-primary-dark px-4 sm:px-6 lg:px-8 py-10">
-      <div className="max-w-[1280px] mx-auto">
-      <div className="w-full bg-secondary text-primary py-10 px-6 sm:px-12 rounded-2xl text-center space-y-6 shadow-2xl">
-      <div className="space-y-2 max-w-3xl mx-auto">
-      <span className="bg-primary text-secondary px-3.5 py-1 rounded-full text-[11px] leading-[14px] tracking-[0.06em] font-bold font-bold uppercase tracking-wider inline-block">
-                  24/7 Mobile Tyre Service
-                </span>
-      <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold font-extrabold text-primary">
-                  Stranded in Bolton? We Come To You.
-                </h2>
-      <p className="text-[18px] leading-[28px] text-primary/85 font-medium max-w-2xl mx-auto">
-                  From home driveways and depot yards to emergency roadside breakdowns on the A666 and M60—our Bolton fitters are ready to roll.
-                </p>
-      </div>
-      <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">
-      <a className="inline-flex items-center justify-center gap-3 bg-primary hover:bg-primary-dark text-white font-heading text-[20px] leading-[26px] font-bold font-bold px-8 py-4 rounded-full transition duration-150 shadow-md active:scale-95" href="tel:07955266077">
-      <PhoneCall className="h-[24px] w-[24px]" />
-                  Call Bolton Fitter 07955 266 077
-                </a>
-      <a className="inline-flex items-center justify-center gap-2 bg-transparent hover:bg-black/10 text-primary border-2 border-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold font-bold px-8 py-3.5 rounded-full transition duration-150" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
-      <MessageCircle className="h-[22px] w-[22px]" />
-                  Send WhatsApp Message
-                </a>
-      </div>
-      <div className="pt-2 text-center">
-      <span className="text-[14px] leading-[18px] tracking-[0.02em] font-semibold text-primary font-bold">
-                  Average 25-45 minute response time • All tyre sizes stocked • BS AU 159 certified
-                </span>
-      </div>
-      </div>
-      </div>
-      </section>
+
       <LocationMap areaLabel="Bolton" />
     </main>
   );

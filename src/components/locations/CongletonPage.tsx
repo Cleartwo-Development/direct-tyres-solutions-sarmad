@@ -1,3 +1,5 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
 import { ArrowLeft, ArrowRight, Award, Car, Clock, CreditCard, HelpCircle, Home, MapPin, MessageCircle, Navigation, PhoneCall, ShieldCheck, Star, TrafficCone, Unlock, Wrench, Zap } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
@@ -16,25 +18,27 @@ export default function CongletonPage() {
       <div className="relative z-10 max-w-7xl mx-auto px-4 md:px-8 pb-12 w-full">
       <div className="max-w-3xl flex flex-col gap-4">
       <div className="inline-flex items-center gap-2 self-start rounded-full bg-accent px-3.5 py-1 text-white">
-      <span className="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
+      <span className="w-2 h-2 rounded-full bg-accent"></span>
       <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider">Cheshire Fast-Response Unit</span>
       </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Congleton</DispatchBadge></div>
       <h1 className="font-heading text-[36px] leading-[42px] tracking-[-0.01em] font-black md:text-[56px] md:leading-[64px] md:tracking-[-0.02em] md:font-black text-white">
                 24/7 Mobile Tyre Fitting in <span className="text-secondary">Congleton</span>
       </h1>
       <p className="text-[15px] leading-[24px] md:text-[18px] md:leading-[28px] text-gray-400 max-w-2xl">
-                Rapid on-demand roadside, retail park, and residential driveway mobile tyre replacement across Congleton, Clayton Bypass (A34), and the A536 corridor. Fitted within 25–40 minutes.
+                Rapid on-demand roadside, retail park, and residential driveway mobile tyre replacement across Congleton, Clayton Bypass (A34), and the A536 corridor. Fitted within 20–30 minutes.
               </p>
       <div className="flex flex-wrap items-center gap-4 pt-2">
-      <a className="inline-flex items-center gap-3 bg-secondary hover:bg-secondary-hover text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold px-8 py-4 rounded-full transition-transform active:scale-95 shadow-xl" href="tel:07955266077">
+      <a className="inline-flex items-center gap-3 bg-secondary hover:bg-secondary-hover text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold px-6 sm:px-8 py-3 sm:py-4 rounded-full transition-transform active:scale-95 shadow-xl" href="tel:07955266077">
       <PhoneCall className="h-5 w-5" fill="currentColor" strokeWidth={0} />
       <span>Call 07955 266 077</span>
       </a>
-      <a className="inline-flex items-center gap-2 bg-primary/80 hover:bg-primary backdrop-blur-md text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold px-7 py-4 rounded-full transition-colors shadow-md" href="https://wa.me/447955266077">
+      <a className="inline-flex items-center gap-2 bg-primary/80 hover:bg-primary backdrop-blur-md text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold px-6 sm:px-7 py-3 sm:py-4 rounded-full transition-colors shadow-md" href="https://wa.me/447955266077">
       <MessageCircle className="text-accent h-5 w-5" />
       <span>WhatsApp Dispatch</span>
       </a>
       </div>
+      <HeroCaptions />
       </div>
       </div>
       </section>
@@ -59,8 +63,8 @@ export default function CongletonPage() {
       <div className="flex items-center gap-3 p-3 bg-primary/60 rounded-xl">
       <Star className="text-secondary h-6 w-6" />
       <div>
-      <p className="font-heading text-[13px] leading-[18px] text-white">4.9/5 TrustScore</p>
-      <p className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-gray-400">500+ Local Reviews</p>
+      <p className="font-heading text-[13px] leading-[18px] text-white">4.8/5 on Google</p>
+      <p className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-gray-400">244 Google Reviews</p>
       </div>
       </div>
       <div className="flex items-center gap-3 p-3 bg-primary/60 rounded-xl">
@@ -92,7 +96,7 @@ export default function CongletonPage() {
                 </p>
       <div className="flex items-center gap-6 pt-2">
       <div className="flex flex-col">
-      <span className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-secondary">25-40</span>
+      <span className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-secondary">20–30</span>
       <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-gray-400 uppercase">Mins Avg Dispatch</span>
       </div>
       <div className="w-px h-12 bg-primary"></div>
@@ -257,7 +261,7 @@ export default function CongletonPage() {
       <h3 className="font-heading text-[20px] leading-[26px] font-bold text-white">Priority Van Mobilised</h3>
       </div>
       <p className="text-[13px] leading-[18px] text-gray-400">
-                    A fully loaded mobile fitting rig leaves our local Cheshire depot instantly, with live WhatsApp technician tracking and an accurate 25-40 min ETA.
+                    A fully loaded mobile fitting rig leaves our local Cheshire depot instantly, with live WhatsApp technician tracking and an accurate 20–30 min ETA.
                   </p>
       </div>
       </div>
@@ -385,7 +389,7 @@ export default function CongletonPage() {
       <span className="font-semibold text-white">A54 Links</span>
       <p className="text-gray-400 text-xs">Connecting Congleton westbound to Holmes Chapel &amp; M6 J18</p>
       </div>
-      <span className="px-2.5 py-1 bg-primary text-white rounded-full">20–35 Mins</span>
+      <span className="px-2.5 py-1 bg-primary text-white rounded-full">20–30 Mins</span>
       </div>
       </div>
       </div>
@@ -451,7 +455,7 @@ export default function CongletonPage() {
                   How fast can you arrive in Congleton?
                 </h3>
       <p className="text-[13px] leading-[18px] text-gray-400 pl-7">
-                  Our typical roadside and residential response time in Congleton and the A34 Clayton Bypass is 25 to 40 minutes. We assign the closest active mobile van based on live Cheshire traffic data.
+                  Our typical roadside and residential response time in Congleton and the A34 Clayton Bypass is 20 to 30 minutes. We assign the closest active mobile van based on live Cheshire traffic data.
                 </p>
       </div>
       {/* FAQ 2 */}
@@ -507,32 +511,7 @@ export default function CongletonPage() {
       </div>
       </div>
       </section>
-      {/* SECTION 9: FINAL CTA (Plain rounded full-width banner, solid gold #ffd700 with dark navy text) */}
-      <section className="w-full bg-primary-dark py-12 md:py-16">
-      <div className="max-w-7xl mx-auto px-4 md:px-8">
-      <div className="w-full bg-secondary text-primary rounded-2xl p-8 md:p-14 flex flex-col lg:flex-row items-center justify-between gap-8 shadow-2xl">
-      <div className="flex flex-col gap-3 text-center lg:text-left">
-      <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-widest opacity-80">Immediate Breakdown Support</span>
-      <h2 className="font-heading text-[28px] leading-[34px] tracking-[-0.01em] font-extrabold md:text-[40px] md:leading-[48px] md:tracking-[-0.02em] md:font-extrabold font-black">
-                  Stranded in Congleton? Call Now.
-                </h2>
-      <p className="text-[15px] leading-[24px] md:text-[18px] md:leading-[28px] max-w-xl opacity-90">
-                  Our mobile tyre van is ready to mobilise immediately to Clayton Bypass, Barn Road Retail Park, or your doorstep.
-                </p>
-      </div>
-      <div className="flex flex-col sm:flex-row items-center gap-4 w-full lg:w-auto">
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-primary-dark hover:bg-primary/60 text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold px-9 py-5 rounded-full shadow-lg transition-transform active:scale-95 text-center" href="tel:07955266077">
-      <PhoneCall className="text-secondary h-5 w-5" fill="currentColor" strokeWidth={0} />
-      <span>Call 07955 266 077</span>
-      </a>
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-primary/10 hover:bg-primary/20 text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold px-7 py-5 rounded-full transition-colors text-center" href="https://wa.me/447955266077">
-      <MessageCircle className="h-5 w-5" />
-      <span>WhatsApp</span>
-      </a>
-      </div>
-      </div>
-      </div>
-      </section>
+
       </div>
       <LocationMap areaLabel="Congleton" />
     </main>

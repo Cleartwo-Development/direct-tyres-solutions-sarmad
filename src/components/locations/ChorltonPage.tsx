@@ -1,20 +1,8 @@
+import DispatchBadge from "@/components/conversion/DispatchBadge";
+import WhatsAppLink from "@/components/conversion/WhatsAppLink";
+import HeroCaptions from "@/components/conversion/HeroCaptions";
 import Image from "next/image";
-import Link from "next/link";
-import {
-  Star,
-  PhoneCall,
-  MapPin,
-  CheckCircle2,
-  ShieldCheck,
-  ChevronDown,
-  Disc,
-  Gauge,
-  Wrench,
-  Unlock,
-  Zap,
-  Navigation,
-  Calculator,
-} from "lucide-react";
+import { Star, PhoneCall, MapPin, CheckCircle2, ShieldCheck, ChevronDown, Disc, Gauge, Wrench, Unlock, Navigation } from "lucide-react";
 import LocationMapEmbed from "@/components/LocationMapEmbed";
 import HeroTeaserCard from "@/components/HeroTeaserCard";
 
@@ -45,7 +33,7 @@ export default function ChorltonPage() {
             <div className="lg:col-span-6 flex flex-col gap-4 z-10">
               <div className="flex flex-wrap items-center gap-3">
                 <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-primary/60 border border-white/10 shadow-sm">
-                  <span className="w-2.5 h-2.5 rounded-full bg-secondary animate-pulse" />
+                  <span className="w-2.5 h-2.5 rounded-full bg-secondary" />
                   <span className="text-[11px] font-bold uppercase tracking-wider text-white">Chorlton-cum-Hardy Coverage</span>
                 </span>
                 <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-primary/60 border border-white/10 shadow-sm">
@@ -54,35 +42,31 @@ export default function ChorltonPage() {
                       <Star key={i} className="h-4 w-4" fill="currentColor" strokeWidth={0} />
                     ))}
                   </div>
-                  <span className="text-sm font-bold text-white">4.9</span>
-                  <span className="text-sm text-gray-300">(500+ Local Reviews)</span>
+                  <span className="text-sm font-bold text-white">4.8</span>
+                  <span className="text-sm text-gray-300">(244 Google Reviews)</span>
                 </div>
               </div>
+              <div className="mb-4 flex"><DispatchBadge>Fitters on call now in Chorlton</DispatchBadge></div>
               <h1 className="font-heading uppercase text-[40px] leading-[48px] md:text-[56px] md:leading-[64px] font-bold text-white tracking-tight">
                 24/7 Mobile Tyre Fitting in <span className="text-secondary underline decoration-secondary-hover decoration-4 underline-offset-8">Chorlton</span>
               </h1>
               <p className="text-lg text-gray-300 max-w-xl">
-                Emergency roadside &amp; driveway mobile tyre replacement across Chorlton-cum-Hardy — 20–35 min arrival. Equipped for luxury sedans, EV whisper-drive specifications, and commercial vans.
+                Emergency roadside &amp; driveway mobile tyre replacement across Chorlton-cum-Hardy — 20–30 min arrival. Equipped for luxury sedans, EV whisper-drive specifications, and commercial vans.
               </p>
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-1">
                 <a
-                  className="flex items-center justify-center gap-3 px-6 py-3.5 rounded-xl bg-secondary hover:bg-secondary-hover text-primary font-bold shadow-md hover:shadow-xl hover:scale-105 active:scale-95 transition-all"
+                  className="flex items-center justify-center gap-3 px-6 py-3 sm:py-3.5 rounded-xl bg-secondary hover:bg-secondary-hover text-primary font-bold shadow-md hover:shadow-xl hover:scale-105 active:scale-95 transition-all"
                   href="tel:07955266077"
                 >
-                  <PhoneCall className="h-[22px] w-[22px] text-secondary" />
+                  <PhoneCall className="h-[22px] w-[22px] text-primary" />
                   <span>Call Now: 07955 266 077</span>
                 </a>
-                <Link
-                  className="flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white hover:bg-primary text-primary font-bold shadow-sm hover:shadow-md transition-all"
-                  href="/#contact"
-                >
-                  <Calculator className="h-5 w-5 text-secondary" />
-                  <span>Get a Quote</span>
-                </Link>
+                <WhatsAppLink className="flex items-center justify-center gap-2 px-6 py-3 sm:py-3.5 rounded-xl bg-white hover:bg-primary text-primary font-bold shadow-sm hover:shadow-md transition-all" />
               </div>
+              <HeroCaptions />
               <div className="grid grid-cols-3 gap-2 pt-2">
                 {[
-                  ["20–35m", "Chorlton ETA", "text-white"],
+                  ["20–30m", "Chorlton ETA", "text-white"],
                   ["100%", "Mobile Vans", "text-secondary"],
                   ["365 Days", "Day & Night", "text-secondary"],
                 ].map(([v, l, c]) => (
@@ -207,12 +191,12 @@ export default function ChorltonPage() {
           <div className="text-center max-w-2xl mx-auto mb-10">
             <span className="text-secondary-hover text-[11px] font-bold uppercase tracking-[0.06em]">Effortless Roadside &amp; Driveway Protocol</span>
             <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-bold text-white mt-1">3 Simple Steps to Get You Back On The Road</h2>
-            <p className="text-base text-gray-300 mt-2">Estimated dispatch to Chorlton-cum-Hardy is currently <strong>20–35 minutes in Chorlton</strong>.</p>
+            <p className="text-base text-gray-300 mt-2">Estimated dispatch to Chorlton-cum-Hardy is currently <strong>20–30 minutes in Chorlton</strong>.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
               { n: "01", title: "Call Or Share Location", body: "Call our Chorlton dispatcher with your tyre size or car registration. Stuck without tyre knowledge? We match OEM specs immediately.", note: "Instant Quote & Tyre Lock", icon: CheckCircle2 },
-              { n: "02", title: "20–35m Chorlton Dispatch", body: "A liveried Mercedes Sprinter mobile fitting unit heads to your location anywhere in M21 with live GPS technician coordination.", note: "Live Arrival Tracking", icon: Navigation },
+              { n: "02", title: "20–30m Chorlton Dispatch", body: "A liveried Mercedes Sprinter mobile fitting unit heads to your location anywhere in M21 with live GPS technician coordination.", note: "Live Arrival Tracking", icon: Navigation },
               { n: "03", title: "Fitted, Balanced & Done", body: "Our certified technician completes tyre mounting, high-precision laser balancing, and eco-disposal of your old casing right on the spot.", note: "Contactless Card Pay After Work", icon: ShieldCheck },
             ].map((s) => (
               <div key={s.n} className="bg-primary/60 border border-white/10 p-8 rounded-2xl shadow-sm relative flex flex-col items-start">
@@ -238,7 +222,7 @@ export default function ChorltonPage() {
             <div className="max-w-xl">
               <span className="text-[11px] font-bold uppercase tracking-wider text-secondary">South Manchester Rapid Ring</span>
               <h2 className="font-heading mt-1 text-[30px] leading-[38px] font-bold text-white">Continuous Roadside Patrol Surrounding Chorlton</h2>
-              <p className="text-base text-white mt-2">In addition to full coverage throughout Chorlton-cum-Hardy (M21), our fleet guarantees prompt 20–35 min emergency callout to adjoining South Manchester sectors.</p>
+              <p className="text-base text-white mt-2">In addition to full coverage throughout Chorlton-cum-Hardy (M21), our fleet guarantees prompt 20–30 min emergency callout to adjoining South Manchester sectors.</p>
             </div>
             <div className="flex flex-wrap items-center gap-3">
               {["Didsbury (M20)", "Whalley Range (M16)", "Stretford (M32)", "Manchester City Centre"].map((a) => (
@@ -342,7 +326,7 @@ export default function ChorltonPage() {
             {[
               { q: "Do you carry EV-rated tyres suitable for Tesla, Polestar, and electric vehicles in Chorlton?", a: "Yes. With Chorlton having one of Greater Manchester's highest EV adoption rates, our vans routinely stock noise-reduction acoustic foam tyres (such as Pirelli Elect and Michelin Acoustic) and reinforced XL load-index ratings specifically certified for heavier battery pack weights." },
               { q: "Can you fit tyres on narrow residential streets or permit parking areas around Beech Road?", a: "Yes. Our vans are equipped for tight urban parking and can safely deploy roadside cones and warning beacons on narrow residential streets and permit-parking zones around Beech Road and Chorlton Green without disrupting traffic." },
-              { q: "How quickly will a van reach me near Chorlton Water Park?", a: "Chorlton Water Park sits well within our 20–35 minute standard response window from our South Manchester dispatch route, with live GPS coordination keeping you updated on the exact arrival time." },
+              { q: "How quickly will a van reach me near Chorlton Water Park?", a: "Chorlton Water Park sits well within our 20–30 minute standard response window from our South Manchester dispatch route, with live GPS coordination keeping you updated on the exact arrival time." },
               { q: "What payment methods do your technicians accept?", a: "Every van carries a secure contactless card terminal accepting Visa, Mastercard, Apple Pay, and Google Pay, so you can pay on the spot once your tyre is fitted, balanced, and safety-checked." },
             ].map((faq) => (
               <div key={faq.q} className="bg-primary/60 border border-white/10 rounded-2xl p-4 md:p-6 shadow-sm">
@@ -374,33 +358,6 @@ export default function ChorltonPage() {
               </div>
             </div>
             <LocationMapEmbed areaLabel="Chorlton" />
-          </div>
-        </div>
-      </section>
-
-      {/* 10. CLOSING CTA */}
-      <section className="w-full py-16 md:py-20 bg-secondary relative overflow-hidden">
-        <div className="relative z-10 max-w-7xl mx-auto px-4 md:px-6 lg:px-8 text-center flex flex-col items-center">
-          <div className="bg-primary text-white rounded-3xl p-8 md:p-12 shadow-2xl flex flex-col items-center">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-secondary mb-4">
-              <Zap className="h-4 w-4" />
-              <span className="text-[11px] font-bold uppercase tracking-wider">Rapid Mobilisation Guaranteed</span>
-            </div>
-            <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white max-w-3xl">
-              Stuck with a tyre in Chorlton? We&rsquo;re on our way.
-            </h2>
-            <p className="mt-4 text-lg text-white max-w-xl">
-              Roadside blowout, puncture, or replacement on your driveway — call our 24/7 dispatch desk right now.
-            </p>
-            <div className="mt-8 flex flex-col sm:flex-row items-center gap-4">
-              <a
-                className="flex items-center justify-center gap-3 px-10 py-5 rounded-2xl bg-secondary hover:bg-secondary-hover text-primary text-lg font-bold shadow-[0_10px_28px_rgba(27,97,255,0.45)] transition-all hover:scale-105 active:scale-95"
-                href="tel:07955266077"
-              >
-                <PhoneCall className="h-[26px] w-[26px] text-secondary" fill="currentColor" strokeWidth={0} />
-                <span>Call Now: 07955 266 077</span>
-              </a>
-            </div>
           </div>
         </div>
       </section>

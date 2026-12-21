@@ -1,3 +1,5 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
 import { ArrowRight, CircleDot, Clock, Disc, Gauge, HardHat, HelpCircle, MapPin, MessageCircle, PhoneCall, ShieldCheck, Timer, Truck, Zap } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
@@ -8,7 +10,7 @@ export default function PrestonPage() {
     <main className="w-full pt-20 bg-primary-dark">
       {/* 1. HERO: Cinematic Frame Hero */}
       <section className="relative w-full px-space-md lg:px-margin pt-space-md lg:pt-space-lg">
-      <div className="relative w-full min-h-[600px] md:min-h-0 md:aspect-[21/9] rounded-2xl overflow-hidden shadow-2xl bg-primary-dark">
+      <div className="relative w-full md:min-h-[600px] md:min-h-0 md:aspect-[21/9] rounded-2xl overflow-hidden shadow-2xl bg-primary-dark">
       {/* Background Image with Scrim */}
       <div className="absolute inset-0 bg-cover bg-center transition-transform duration-700 hover:scale-105" data-alt="Emergency motorway tyre fitting van with amber strobe flashing beacons parked on the hard shoulder of the UK M6 near Preston at dusk, technician servicing a stranded car in rain-slicked asphalt with high-contrast safety lighting, deep cinematic blue hour atmosphere." style={{ backgroundImage: "url('/hero-section-images-936x527.webp')" }}>
       </div>
@@ -19,7 +21,7 @@ export default function PrestonPage() {
       {/* Live Dispatch Status Chip (Top-Left) */}
       <div className="absolute top-6 left-6 md:top-10 md:left-10 z-10 flex items-center space-x-2">
       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-accent text-white text-[11px] leading-[14px] tracking-[0.06em] font-bold tracking-widest uppercase shadow-md">
-      <span className="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
+      <span className="w-2 h-2 rounded-full bg-accent"></span>
                 Preston Corridor Live Units (M6 / M55)
               </span>
       </div>
@@ -30,6 +32,7 @@ export default function PrestonPage() {
       <Zap className="h-[20px] w-[20px]" fill="currentColor" strokeWidth={0} />
       <span className="text-[14px] leading-[18px] tracking-[0.02em] font-semibold uppercase tracking-wider text-secondary">Lancashire Rapid Dispatch Hub • 15-45 Min ETA</span>
       </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Preston</DispatchBadge></div>
       <h1 className="font-heading text-[36px] leading-[42px] tracking-[-0.01em] font-black md:text-[56px] md:leading-[64px] md:tracking-[-0.02em] md:font-black text-white uppercase drop-shadow-md">
                   24/7 Mobile Tyre Fitting <br className="hidden sm:inline"/>
       in <span className="text-secondary">Preston</span>
@@ -40,11 +43,11 @@ export default function PrestonPage() {
       </div>
       {/* Floating CTAs */}
       <div className="mt-6 flex flex-wrap items-center gap-4">
-      <a className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider hover:bg-secondary-hover active:scale-95 transition-all shadow-xl hover:shadow-primary-container/20" href="tel:07955266077">
+      <a className="inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider hover:bg-secondary-hover active:scale-95 transition-all shadow-xl hover:shadow-primary-container/20" href="tel:07955266077">
       <PhoneCall className="h-5 w-5" fill="currentColor" strokeWidth={0} />
       <span>07955 266 077</span>
       </a>
-      <a className="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full bg-primary/80 backdrop-blur-md text-white hover:text-secondary hover:bg-primary-light active:scale-95 transition-all" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
+      <a className="inline-flex items-center justify-center gap-2 px-6 py-3 sm:py-4 rounded-full bg-primary/80 backdrop-blur-md text-white hover:text-secondary hover:bg-primary-light active:scale-95 transition-all" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
       <MessageCircle className="text-accent h-5 w-5" fill="currentColor" strokeWidth={0} />
       <span className="text-[14px] leading-[18px] tracking-[0.02em] font-semibold">WhatsApp Technician</span>
       </a>
@@ -53,6 +56,7 @@ export default function PrestonPage() {
       <span>No Membership Required • Guaranteed Fitting</span>
       </div>
       </div>
+      <HeroCaptions />
       </div>
       </div>
       </section>
@@ -440,36 +444,7 @@ export default function PrestonPage() {
       </div>
       </div>
       </section>
-      {/* 9. FINAL CTA: Cinematic Full-Bleed Urgent Banner */}
-      <section className="relative w-full px-space-md lg:px-margin py-space-xl">
-      <div className="max-w-7xl mx-auto rounded-3xl overflow-hidden relative shadow-2xl bg-primary-dark text-center">
-      {/* Background Image */}
-      <div className="w-full h-[380px] md:h-[440px] bg-cover bg-center transition-transform duration-700 hover:scale-105" data-alt="Cinematic atmospheric shot of an emergency tyre response van speeding down a rainy illuminated Lancashire road at night, bright headlights cutting through mist, amber strobe roof light glow, deep moody dark navy tones." style={{ backgroundImage: "url('/gallery-evening-home-visit.webp')" }}>
-      </div>
-      <div className="absolute inset-0 bg-primary-dark/85 backdrop-blur-sm"></div>
-      {/* Center Elements */}
-      <div className="absolute inset-0 flex flex-col items-center justify-center p-6 md:p-12 space-y-6 max-w-3xl mx-auto">
-      <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold uppercase tracking-wider">
-      <span className="w-2 h-2 rounded-full bg-secondary animate-ping"></span>
-                Emergency Van on Standby in Preston
-              </span>
-      <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold md:text-[56px] md:leading-[64px] md:tracking-[-0.02em] md:font-black text-white uppercase">
-                Stranded with a Puncture? <br className="hidden sm:inline"/>
-      <span className="text-secondary">We Are Moving Now.</span>
-      </h2>
-      <p className="text-[15px] leading-[24px] md:text-[18px] md:leading-[28px] text-gray-300">
-                Call our central Preston dispatch right away. No delays, no advance towing fees, and complete roadside tyre replacement in under an hour.
-              </p>
-      {/* Final Prominent Gold Pill Call Button */}
-      <div className="pt-2">
-      <a className="inline-flex items-center justify-center gap-3 px-10 py-5 rounded-full bg-secondary text-primary font-heading text-[20px] leading-[26px] font-bold uppercase tracking-wider hover:bg-secondary-hover active:scale-95 transition-all shadow-2xl hover:shadow-primary-container/30" href="tel:07955266077">
-      <PhoneCall className="h-6 w-6" fill="currentColor" strokeWidth={0} />
-      <span>07955 266 077</span>
-      </a>
-      </div>
-      </div>
-      </div>
-      </section>
+
       <LocationMap areaLabel="Preston" />
     </main>
   );

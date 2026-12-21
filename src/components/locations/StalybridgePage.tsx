@@ -1,3 +1,5 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
 import { Car, CheckCircle2, ChevronDown, Clock, CreditCard, Home, MapPin, MessageCircle, Navigation, PhoneCall, ShieldCheck, Unlock, Wrench } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
@@ -25,6 +27,7 @@ export default function StalybridgePage() {
       <span className="text-xs text-gray-400">•</span>
       <span className="text-xs text-gray-400">Stalybridge &amp; Pennine Fringe</span>
       </div>
+      <div className="mb-4 flex"><DispatchBadge>Fitters on call now in Stalybridge</DispatchBadge></div>
       <h1 className="font-heading text-[28px] leading-[34px] tracking-[-0.01em] font-extrabold md:text-[40px] md:leading-[48px] md:tracking-[-0.02em] md:font-extrabold text-white font-black uppercase text-balance">
               24/7 Mobile Tyre Fitting in <span className="text-secondary">Stalybridge</span>
             </h1>
@@ -35,7 +38,7 @@ export default function StalybridgePage() {
       <div className="mt-6 flex flex-wrap items-center justify-center gap-4 text-xs text-gray-400/90">
       <div className="flex items-center gap-1.5 bg-primary/60 px-3 py-1 rounded-full border border-white/5">
       <Navigation className="h-[14px] w-[14px] text-secondary" />
-      <span>Average Arrival: <strong className="text-white">25–40 Mins</strong></span>
+      <span>Average Arrival: <strong className="text-white">20–30 Mins</strong></span>
       </div>
       <div className="flex items-center gap-1.5 bg-primary/60 px-3 py-1 rounded-full border border-white/5">
       <ShieldCheck className="h-[14px] w-[14px] text-gray-400" />
@@ -48,15 +51,16 @@ export default function StalybridgePage() {
       </div>
       {/* Action Buttons */}
       <div className="mt-8 flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto justify-center">
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-secondary hover:bg-secondary-hover text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold transition-all shadow-[0_0_25px_rgba(255,215,0,0.3)] hover:scale-[1.02] active:scale-95" href="tel:07955266077">
+      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary hover:bg-secondary-hover text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold transition-all shadow-[0_0_25px_rgba(255,215,0,0.3)] hover:scale-[1.02] active:scale-95" href="tel:07955266077">
       <PhoneCall className="font-bold h-5 w-5" fill="currentColor" strokeWidth={0} />
       <span>CALL 07955 266 077</span>
       </a>
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-full bg-primary/80 hover:bg-primary text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold border border-white/10 transition-all hover:scale-[1.02] active:scale-95" href="https://wa.me/447955266077?text=I%20need%20emergency%20tyre%20assistance%20in%20Stalybridge" rel="noopener noreferrer" target="_blank">
+      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 sm:px-7 py-3 sm:py-4 rounded-full bg-primary/80 hover:bg-primary text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold border border-white/10 transition-all hover:scale-[1.02] active:scale-95" href="https://wa.me/447955266077?text=I%20need%20emergency%20tyre%20assistance%20in%20Stalybridge" rel="noopener noreferrer" target="_blank">
       <MessageCircle className="text-secondary h-5 w-5" />
       <span>WhatsApp Dispatch</span>
       </a>
       </div>
+      <HeroCaptions className="text-center" />
       </div>
       </section>
       <HeroTeaserCard />
@@ -423,29 +427,7 @@ export default function StalybridgePage() {
       </div>
       </div>
       </section>
-      {/* 8. Final CTA (Full-bleed) */}
-      <section className="w-full bg-secondary text-primary py-16 px-4 sm:px-6">
-      <div className="max-w-4xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left">
-      <div className="flex flex-col">
-      <div className="inline-flex items-center justify-center md:justify-start gap-2 text-primary/80 text-xs font-bold uppercase tracking-wider mb-2">
-      <span className="h-2 w-2 rounded-full bg-primary animate-pulse"></span>
-                Emergency Units Live in SK15
-              </div>
-      <h2 className="font-heading text-[28px] leading-[34px] tracking-[-0.01em] font-extrabold md:text-[40px] md:leading-[48px] md:tracking-[-0.02em] md:font-extrabold font-black text-primary">
-                Stranded in Stalybridge? Van On Call 24/7
-              </h2>
-      <p className="text-primary/85 text-sm md:text-base mt-2 max-w-xl">
-                Don&apos;t risk driving on a flat or ruined rim. Our technician will come to your car, fix or replace the tyre, and have you moving within the hour.
-              </p>
-      </div>
-      <div className="flex-shrink-0 flex flex-col sm:flex-row items-center gap-3 w-full md:w-auto">
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-primary-dark hover:bg-primary-dark text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold transition-all shadow-xl hover:scale-105 active:scale-95" href="tel:07955266077">
-      <PhoneCall className="text-secondary font-bold h-5 w-5" fill="currentColor" strokeWidth={0} />
-      <span>Call 07955 266 077</span>
-      </a>
-      </div>
-      </div>
-      </section>
+
       </div>
       <LocationMap areaLabel="Stalybridge" />
     </main>

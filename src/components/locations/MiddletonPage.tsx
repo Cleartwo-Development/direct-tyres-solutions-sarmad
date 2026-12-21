@@ -1,5 +1,7 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
-import { AlertTriangle, CheckCircle2, ChevronDown, Disc, Info, MessageCircle, PhoneCall, ShieldCheck, Timer, Truck, Wrench, Zap } from "lucide-react";
+import { AlertTriangle, CheckCircle2, ChevronDown, Info, MessageCircle, PhoneCall, ShieldCheck, Timer, Truck, Wrench, Zap } from "lucide-react";
 import LocationMapEmbed from "@/components/LocationMapEmbed";
 import HeroTeaserCard from "@/components/HeroTeaserCard";
 
@@ -8,13 +10,14 @@ export default function MiddletonPage() {
     <main className="w-full pt-20 bg-primary-dark">
       {/* 1. Hero: Editorial Split Layout */}
       <section className="w-full relative overflow-hidden bg-primary-dark">
-      <div className="max-w-[1280px] mx-auto min-h-[580px] grid grid-cols-1 lg:grid-cols-12 gap-0 items-stretch">
+      <div className="max-w-[1280px] mx-auto md:min-h-[580px] grid grid-cols-1 lg:grid-cols-12 gap-0 items-stretch">
       {/* Left Content */}
       <div className="lg:col-span-7 flex flex-col justify-center py-12 px-6 sm:px-10 lg:pr-12 lg:py-16 z-10">
       <div className="inline-flex items-center gap-2 mb-4">
-      <span className="inline-block w-2.5 h-2.5 rounded-full bg-secondary animate-pulse"></span>
+      <span className="inline-block w-2.5 h-2.5 rounded-full bg-secondary"></span>
       <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-widest text-secondary">M60 J19 • A664 Rapid Response Hub</span>
       </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Middleton</DispatchBadge></div>
       <h1 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold sm:text-[56px] sm:leading-[64px] sm:tracking-[-0.02em] sm:font-black text-white font-black leading-none">
                 24/7 Mobile Tyre Fitting in <span className="text-secondary">Middleton</span>
               </h1>
@@ -25,19 +28,20 @@ export default function MiddletonPage() {
               </p>
       {/* Inline Action Strip */}
       <div className="flex flex-wrap items-center gap-4">
-      <a className="inline-flex items-center gap-3 bg-secondary hover:bg-secondary-hover text-primary px-8 py-4 rounded-full font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold transition-all shadow-xl active:scale-95 group" href="tel:07955266077">
+      <a className="inline-flex items-center gap-3 bg-secondary hover:bg-secondary-hover text-primary px-6 sm:px-8 py-3 sm:py-4 rounded-full font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold transition-all shadow-xl active:scale-95 group" href="tel:07955266077">
       <PhoneCall className="text-primary group-hover:rotate-12 transition-transform h-5 w-5" fill="currentColor" strokeWidth={0} />
       <span>Call 07955 266 077</span>
       </a>
-      <a className="inline-flex items-center gap-3 bg-primary hover:bg-primary-light text-white px-7 py-4 rounded-full text-[14px] leading-[18px] tracking-[0.02em] font-semibold transition-all active:scale-95 shadow-md" href="https://wa.me/447955266077" rel="noopener" target="_blank">
+      <a className="inline-flex items-center gap-3 bg-primary hover:bg-primary-light text-white px-6 sm:px-7 py-3 sm:py-4 rounded-full text-[14px] leading-[18px] tracking-[0.02em] font-semibold transition-all active:scale-95 shadow-md" href="https://wa.me/447955266077" rel="noopener" target="_blank">
       <MessageCircle className="text-accent h-5 w-5" />
       <span>WhatsApp Rapid Quote</span>
       </a>
       </div>
+      <HeroCaptions />
       <div className="flex items-center gap-6 mt-8 pt-6">
       <div className="flex items-center gap-2">
       <ShieldCheck className="text-secondary text-[16px] leading-[22px] tracking-[0.01em] font-bold h-5 w-5" fill="currentColor" strokeWidth={0} />
-      <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-gray-400">Average 30-45 Min Arrival</span>
+      <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-gray-400">Average 20–30 Min Arrival</span>
       </div>
       <div className="flex items-center gap-2">
       <Zap className="text-secondary text-[16px] leading-[22px] tracking-[0.01em] font-bold h-5 w-5" fill="currentColor" strokeWidth={0} />
@@ -335,32 +339,7 @@ export default function MiddletonPage() {
       </div>
       </div>
       </section>
-      {/* 9. Final CTA: Compact Centered Panel */}
-      <section className="w-full bg-primary-dark py-12 px-6 sm:px-10">
-      <div className="max-w-3xl mx-auto bg-primary-dark rounded-2xl p-8 sm:p-10 text-center shadow-2xl my-4">
-      <div className="w-14 h-14 bg-secondary/20 rounded-full flex items-center justify-center mx-auto mb-4">
-      <Disc className="text-secondary h-[30px] w-[30px]" fill="currentColor" strokeWidth={0} />
-      </div>
-      <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white font-black mb-3">
-              Stuck in Middleton with a Flat Tyre?
-            </h2>
-      <p className="text-[15px] leading-[24px] text-gray-300 max-w-lg mx-auto mb-8">
-              Don&apos;t damage your wheels or wait for an expensive recovery tow. Our local technician is on standby with emergency mobile fitting equipment right now.
-            </p>
-      <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-secondary hover:bg-secondary-hover text-primary px-8 py-4 rounded-full font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold transition-all shadow-xl active:scale-95" href="tel:07955266077">
-      <PhoneCall className="h-5 w-5" fill="currentColor" strokeWidth={0} />
-      <span>Call Technician Now: 07955 266 077</span>
-      </a>
-      </div>
-      <div className="mt-6 flex items-center justify-center gap-2">
-      <span className="w-2.5 h-2.5 rounded-full bg-accent-hover animate-ping"></span>
-      <p className="text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider text-white font-bold">
-                24/7 Emergency Service • All Middleton Postcodes (M24)
-              </p>
-      </div>
-      </div>
-      </section>
+
       {/* Interactive Accordion Logic */}
     </main>
   );

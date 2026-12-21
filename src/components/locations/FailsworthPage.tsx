@@ -1,3 +1,6 @@
+import DispatchBadge from "@/components/conversion/DispatchBadge";
+import WhatsAppLink from "@/components/conversion/WhatsAppLink";
+import HeroCaptions from "@/components/conversion/HeroCaptions";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -114,9 +117,10 @@ export default function FailsworthPage() {
                       <Star key={i} className="h-[18px] w-[18px]" fill="currentColor" strokeWidth={0} />
                     ))}
                   </div>
-                  <span className="text-sm font-bold text-white">4.9 / 5.0</span>
+                  <span className="text-sm font-bold text-white">4.8 / 5.0</span>
                   <span className="text-sm text-white/70">Verified Google Rating across Oldham &amp; Manchester</span>
                 </div>
+                <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Failsworth</DispatchBadge></div>
                 <h1 className="font-heading uppercase text-[40px] leading-[48px] md:text-[56px] md:leading-[64px] tracking-[-0.02em] md:tracking-[-0.03em] text-white">
                   24/7 Mobile Tyre Fitting in <span className="text-secondary">Failsworth</span>
                 </h1>
@@ -125,12 +129,13 @@ export default function FailsworthPage() {
                 </p>
                 <div className="flex flex-wrap items-center gap-4 pt-1">
                   <a
-                    className="inline-flex items-center justify-center gap-2 px-8 py-3 rounded-lg bg-secondary text-primary hover:bg-secondary-hover transition-transform active:scale-95 shadow-md text-sm font-bold"
+                    className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 rounded-lg bg-secondary text-primary hover:bg-secondary-hover transition-transform active:scale-95 shadow-md text-sm font-bold"
                     href="tel:07955266077"
                   >
-                    <PhoneCall className="h-[22px] w-[22px] text-secondary" />
+                    <PhoneCall className="h-[22px] w-[22px] text-primary" />
                     <span>Call Now: 07955 266 077</span>
                   </a>
+<WhatsAppLink className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 rounded-lg transition-transform active:scale-95 shadow-md text-sm font-bold bg-[#25D366] text-white hover:brightness-95" />
                   <a
                     className="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-white text-primary text-sm font-bold hover:bg-white/10 transition-colors shadow-sm"
                     href="#quick-quote"
@@ -138,6 +143,7 @@ export default function FailsworthPage() {
                     <span>Get Instant Quote</span>
                   </a>
                 </div>
+                <HeroCaptions />
               </div>
               <div className="lg:col-span-4 bg-white/5 rounded-lg p-6 space-y-4">
                 <div className="flex items-center justify-between pb-2 border-b border-white/10">
@@ -481,41 +487,11 @@ export default function FailsworthPage() {
                 <h2 className="font-heading text-[30px] leading-[38px] tracking-[-0.015em] font-bold text-white">Failsworth A62 &amp; M60 Dispatch Grid</h2>
               </div>
               <div className="inline-flex items-center gap-2 bg-white/10 px-4 py-1 rounded-full text-white text-sm">
-                <span className="w-2.5 h-2.5 rounded-full bg-secondary animate-pulse" />
+                <span className="w-2.5 h-2.5 rounded-full bg-secondary" />
                 <span>Active Response Zone: 100% Failsworth Coverage</span>
               </div>
             </div>
             <LocationMapEmbed areaLabel="Failsworth" />
-          </div>
-        </div>
-      </section>
-
-      {/* 10. CLOSING CTA */}
-      <section className="w-full py-12 bg-secondary relative overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 md:px-6 lg:px-8 relative z-10">
-          <div className="bg-gradient-to-r from-primary-dark via-primary to-primary rounded-2xl p-8 md:p-12 shadow-xl flex flex-col md:flex-row items-center justify-between gap-8">
-            <div className="space-y-2 text-center md:text-left max-w-xl">
-              <span className="text-[11px] font-bold uppercase tracking-[0.06em] text-secondary">Immediate Field Dispatch</span>
-              <h2 className="font-heading text-[40px] leading-[48px] md:text-[56px] md:leading-[64px] tracking-[-0.02em] md:tracking-[-0.03em] font-bold text-white">
-                Stuck with a tyre in Failsworth? We&rsquo;re on our way.
-              </h2>
-              <p className="text-base text-white/70">Don&rsquo;t pay for recovery tow trucks. Get fitted right where you stand within 20 to 30 minutes.</p>
-            </div>
-            <div className="flex flex-col sm:flex-row md:flex-col lg:flex-row items-center gap-3 w-full md:w-auto shrink-0">
-              <a
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-lg bg-secondary text-primary hover:bg-secondary-hover text-lg font-semibold transition-all shadow-lg text-center"
-                href="tel:07955266077"
-              >
-                <PhoneCall className="h-6 w-6" />
-                <span>07955 266 077</span>
-              </a>
-              <Link
-                className="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-lg bg-white/10 hover:bg-white/20 text-white text-sm font-semibold transition-all text-center"
-                href="/#contact"
-              >
-                Request Callback
-              </Link>
-            </div>
           </div>
         </div>
       </section>

@@ -1,3 +1,5 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
 import { ArrowRight, ArrowUpRight, ChevronDown, MessageCircle, PhoneCall, ShieldCheck, Truck } from "lucide-react";
 import LocationMapEmbed from "@/components/LocationMapEmbed";
@@ -18,13 +20,14 @@ export default function DewsburyPage() {
       {/* Status Indicator Pill */}
       <div className="flex items-center gap-space-xs">
       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-accent text-white text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider shadow-sm">
-      <span className="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
+      <span className="w-2 h-2 rounded-full bg-accent"></span>
                   24/7 Rapid Response Dewsbury
                 </span>
       <span className="inline-flex items-center px-2.5 py-1 rounded-full bg-primary/80 text-secondary text-[11px] leading-[14px] tracking-[0.06em] font-bold border-0">
-                  Average ETA: 25–40 Mins
+                  Average ETA: 20–30 Mins
                 </span>
       </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Dewsbury</DispatchBadge></div>
       <h1 className="font-heading text-[28px] leading-[34px] tracking-[-0.01em] font-extrabold md:text-[40px] md:leading-[48px] md:tracking-[-0.02em] md:font-extrabold lg:text-[56px] lg:leading-[64px] lg:tracking-[-0.02em] lg:font-black text-white uppercase">
                 24/7 Mobile Tyre Fitting in <span className="text-secondary">Dewsbury</span>
               </h1>
@@ -33,15 +36,16 @@ export default function DewsburyPage() {
               </p>
       {/* Dispatch CTA Group */}
       <div className="flex flex-wrap items-center gap-space-sm pt-space-xs">
-      <a className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider hover:bg-secondary-hover active:scale-95 transition-all shadow-xl" href="tel:07955266077">
+      <a className="inline-flex items-center gap-2 px-6 sm:px-8 py-3 sm:py-3.5 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider hover:bg-secondary-hover active:scale-95 transition-all shadow-xl" href="tel:07955266077">
       <PhoneCall className="text-primary h-5 w-5" fill="currentColor" strokeWidth={0} />
                   Call 07955 266 077
                 </a>
-      <a className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-primary/80 text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold hover:bg-primary-light active:scale-95 transition-all" href="https://wa.me/447955266077">
+      <a className="inline-flex items-center gap-2 px-6 sm:px-7 py-3 sm:py-3.5 rounded-full bg-primary/80 text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold hover:bg-primary-light active:scale-95 transition-all" href="https://wa.me/447955266077">
       <MessageCircle className="text-accent h-5 w-5" />
                   WhatsApp Technician
                 </a>
       </div>
+      <HeroCaptions />
       {/* Metric Badges Row */}
       <div className="grid grid-cols-3 gap-space-sm pt-space-md">
       <div className="bg-primary/60 backdrop-blur-md p-3.5 rounded-xl">
@@ -433,40 +437,7 @@ export default function DewsburyPage() {
       </div>
       </div>
       </section>
-      {/* 9. FINAL CTA: BOLD SKEWED GOLD PANEL */}
-      <section className="relative px-gutter-mobile md:px-gutter lg:px-margin pb-space-xl pt-space-md max-w-[1280px] mx-auto w-full">
-      <div className="relative overflow-hidden rounded-3xl bg-secondary text-primary transform md:-skew-x-2 p-space-md md:p-space-xl shadow-2xl">
-      {/* Skewed visual backdrop bleeding out from behind */}
-      <div className="absolute -right-20 -bottom-20 w-96 h-96 opacity-20 pointer-events-none transform md:skew-x-2">
-      <svg fill="currentColor" viewBox="0 0 100 100">
-      <circle cx="50" cy="50" fill="none" r="40" stroke="currentColor" strokeWidth="8"></circle>
-      <path d="M50 10 L50 90 M10 50 L90 50" stroke="currentColor" strokeWidth="4"></path>
-      </svg>
-      </div>
-      <div className="transform md:skew-x-2 relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-space-lg">
-      <div className="max-w-xl">
-      <span className="px-3.5 py-1 rounded-full bg-primary-dark text-white text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider inline-block mb-space-sm">
-                  Emergency Standby Unit
-                </span>
-      <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-primary mb-space-xs uppercase">
-                  Stranded in Dewsbury Right Now?
-                </h2>
-      <p className="text-[18px] leading-[28px] text-primary/80">
-                  Call our live regional control room. We will quote you upfront and dispatch a certified fitter immediately to your location.
-                </p>
-      </div>
-      <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-space-sm">
-      <a className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-primary-dark text-white font-heading text-[20px] leading-[26px] font-bold hover:bg-primary/60 transition-all active:scale-95 shadow-xl" href="tel:07955266077">
-      <PhoneCall className="text-secondary h-5 w-5" fill="currentColor" strokeWidth={0} />
-                  07955 266 077
-                </a>
-      <a className="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full bg-primary-dark/10 text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold hover:bg-primary-dark/20 transition-all" href="https://wa.me/447955266077">
-                  WhatsApp Live Support
-                </a>
-      </div>
-      </div>
-      </div>
-      </section>
+
       {/* Interactive Accordion Handler */}
       
       </div>

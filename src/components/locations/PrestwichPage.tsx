@@ -1,3 +1,5 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
 import { CheckCircle2, Clock, Gauge, MessageCircle, PhoneCall, ShieldCheck, Wrench } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
@@ -15,6 +17,7 @@ export default function PrestwichPage() {
       <span className="w-2 h-2 rounded-full bg-accent animate-ping"></span>
                 24/7 Rapid Mobile Response — Prestwich &amp; M60
               </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Prestwich</DispatchBadge></div>
       <h1 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white font-black mb-space-md">
                 24/7 Mobile Tyre Fitting in <span className="text-secondary">Prestwich</span>
               </h1>
@@ -23,15 +26,16 @@ export default function PrestwichPage() {
               </p>
       {/* CTA Cluster */}
       <div className="flex flex-wrap items-center gap-space-md mb-space-lg">
-      <a className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold hover:brightness-105 active:scale-95 transition-all shadow-xl font-bold" href="tel:07955266077">
+      <a className="inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold hover:brightness-105 active:scale-95 transition-all shadow-xl font-bold" href="tel:07955266077">
       <PhoneCall className="text-primary h-5 w-5" />
                   Call 07955 266 077
                 </a>
-      <a className="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full bg-primary/80 text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold hover:bg-primary transition-all shadow-md" href="https://wa.me/447955266077">
+      <a className="inline-flex items-center justify-center gap-2 px-6 py-3 sm:py-4 rounded-full bg-primary/80 text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold hover:bg-primary transition-all shadow-md" href="https://wa.me/447955266077">
       <MessageCircle className="text-accent h-5 w-5" />
                   WhatsApp Booking
                 </a>
       </div>
+      <HeroCaptions />
       {/* Micro Proof Badges */}
       <div className="flex items-center gap-6 pt-space-xs text-gray-400 text-[11px] leading-[14px] tracking-[0.06em] font-bold">
       <div className="flex items-center gap-2">
@@ -421,24 +425,7 @@ export default function PrestwichPage() {
       </div>
       </div>
       </section>
-      {/* FINAL MINIMAL CTA */}
-      <section className="w-full bg-primary-dark py-space-xl px-margin-mobile md:px-margin text-center">
-      <div className="max-w-2xl mx-auto flex flex-col items-center">
-      <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white font-bold mb-space-md">
-              Need Urgent Tyre Fitting in Prestwich?
-            </h2>
-      <p className="text-[18px] leading-[28px] text-gray-400 mb-space-lg">
-              Vans stationed in Prestwich and on stand-by near M60 J17 right now. Don&apos;t risk wheel rim damage.
-            </p>
-      <a className="inline-flex items-center justify-center gap-3 px-10 py-5 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold hover:brightness-105 active:scale-95 transition-all shadow-2xl font-black" href="tel:07955266077">
-      <PhoneCall className="text-primary h-5 w-5" />
-              Call 07955 266 077 Now — 24/7
-            </a>
-      <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-gray-400 mt-space-md">
-              Zero hidden fees • Rapid dispatch • All major tyre brands carried
-            </span>
-      </div>
-      </section>
+
       <LocationMap areaLabel="Prestwich" />
     </main>
   );

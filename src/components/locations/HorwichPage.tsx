@@ -1,3 +1,6 @@
+import DispatchBadge from "@/components/conversion/DispatchBadge";
+import WhatsAppLink from "@/components/conversion/WhatsAppLink";
+import HeroCaptions from "@/components/conversion/HeroCaptions";
 import Image from "next/image";
 import { ChevronDown, History, Info, KeyRound, MapPin, PhoneCall, Route, ShieldCheck, Siren, Timer, Wrench } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
@@ -15,10 +18,11 @@ export default function HorwichPage() {
       <div className="relative max-w-2xl mx-auto px-4 sm:px-6 text-center flex flex-col items-center">
       {/* Status Badge */}
       <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/20 border border-accent/40 mb-6">
-      <span className="inline-block w-2.5 h-2.5 rounded-full bg-secondary animate-pulse"></span>
+      <span className="inline-block w-2.5 h-2.5 rounded-full bg-secondary"></span>
       <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-white tracking-wider uppercase">24/7 Mobile Response · Horwich Unit Active</span>
       </div>
       {/* H1 Headline */}
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Horwich</DispatchBadge></div>
       <h1 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold sm:text-[56px] sm:leading-[64px] sm:tracking-[-0.02em] sm:font-black text-white uppercase mb-4">
               24/7 Mobile Tyre Fitting in <span className="text-secondary">Horwich</span>
             </h1>
@@ -27,20 +31,22 @@ export default function HorwichPage() {
               Rapid emergency roadside, home, and commercial driveway assistance across Bolton Road, Westhoughton Road, and the central M61 corridor.
             </p>
       {/* Primary Gold Pill Action Button */}
-      <a className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-secondary hover:bg-secondary-hover text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold transition-transform active:scale-95 shadow-xl shadow-black/40 group" href="tel:07955266077">
+      <a className="inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary hover:bg-secondary-hover text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold transition-transform active:scale-95 shadow-xl shadow-black/40 group" href="tel:07955266077">
       <PhoneCall className="h-[22px] w-[22px] group-hover:rotate-12 transition-transform" />
       <span>Call 07955 266 077</span>
       </a>
+<WhatsAppLink className="inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold transition-transform active:scale-95 shadow-xl shadow-black/40 group bg-[#25D366] text-white hover:brightness-95" />
       {/* Quick Micro Proof */}
       <div className="mt-6 flex items-center justify-center gap-6 text-gray-400 text-[14px] leading-[18px] tracking-[0.02em] font-semibold">
       <span className="inline-flex items-center gap-1.5">
-      <Timer className="h-[18px] w-[18px] text-secondary" /> Average ETA: 30-45 Mins
+      <Timer className="h-[18px] w-[18px] text-secondary" /> Average ETA: 20–30 Mins
               </span>
       <span className="inline-flex items-center gap-1.5">
       <ShieldCheck className="h-[18px] w-[18px] text-accent" /> Fully Insured Techs
               </span>
       </div>
       </div>
+      <HeroCaptions className="text-center" />
       </section>
       <HeroTeaserCard />
       {/* Divider */}
@@ -146,7 +152,7 @@ export default function HorwichPage() {
       <span className="text-[14px] leading-[18px] tracking-[0.02em] font-semibold text-white uppercase tracking-wider font-bold">Key Arteries &amp; Surrounding Areas</span>
       </div>
       <p className="text-[15px] leading-[24px] text-gray-400">
-                Our mobile units continuously patrol the <span className="text-white font-medium">M61 (Bolton Road &amp; Church Street)</span>, <span className="text-white font-medium">A673 (Bolton Road bypass)</span>, and the vital <span className="text-white font-medium">A6 East Lancashire Road corridor</span>, ensuring rapid average 30-45 minute dispatch across Horwich, <span className="text-white font-medium">Bolton, Westhoughton, Chorley, Blackrod,</span> and <span className="text-white font-medium">Lostock</span>.
+                Our mobile units continuously patrol the <span className="text-white font-medium">M61 (Bolton Road &amp; Church Street)</span>, <span className="text-white font-medium">A673 (Bolton Road bypass)</span>, and the vital <span className="text-white font-medium">A6 East Lancashire Road corridor</span>, ensuring rapid average 20–30 minute dispatch across Horwich, <span className="text-white font-medium">Bolton, Westhoughton, Chorley, Blackrod,</span> and <span className="text-white font-medium">Lostock</span>.
               </p>
       </div>
       </div>
@@ -248,7 +254,7 @@ export default function HorwichPage() {
       <span>What is your typical arrival ETA in Horwich?</span>
       <ChevronDown className="faq-icon transition-transform text-gray-400 group-open:rotate-180 h-5 w-5" />
       </summary><div className="px-4 pb-4 text-[13px] leading-[18px] text-gray-400">
-                  For emergency calls within Horwich and immediate routes (M61, A673, Westhoughton border), our average technician arrival time is 30 to 45 minutes, subject to live traffic conditions.
+                  For emergency calls within Horwich and immediate routes (M61, A673, Westhoughton border), our average technician arrival time is 20 to 30 minutes, subject to live traffic conditions.
                 </div></details>
       {/* FAQ 2 */}
       <details className="rounded-2xl bg-primary-dark/80 border border-white/10 overflow-hidden group"><summary className="faq-toggle w-full p-4 text-left flex items-center justify-between text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold focus:outline-none cursor-pointer list-none">
@@ -278,30 +284,7 @@ export default function HorwichPage() {
       <div className="w-full bg-primary-dark px-4">
       <div className="max-w-2xl mx-auto h-[1px] bg-white/10"></div>
       </div>
-      {/* SECTION 8: FINAL CTA */}
-      <section className="w-full bg-primary-dark py-16">
-      <div className="max-w-2xl mx-auto px-4 sm:px-6 text-center flex flex-col items-center">
-      <div className="w-12 h-12 rounded-full bg-secondary/20 flex items-center justify-center mb-4">
-      <PhoneCall className="text-secondary h-[28px] w-[28px]" />
-      </div>
-      <h2 className="font-heading text-[30px] leading-[38px] font-bold text-white mb-2">
-              Stranded in Horwich? We&apos;re on Standby.
-            </h2>
-      <p className="text-[15px] leading-[24px] text-gray-400 max-w-md mb-8">
-              Mobile tyre technician available now for immediate dispatch across Horwich and Greater Manchester.
-            </p>
-      {/* Prominent Gold Call Button */}
-      <a className="inline-flex items-center justify-center gap-3 px-10 py-4 rounded-full bg-secondary hover:bg-secondary-hover text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold transition-transform active:scale-95 shadow-xl shadow-black/50 group" href="tel:07955266077">
-      <PhoneCall className="h-[24px] w-[24px] group-hover:rotate-12 transition-transform" />
-      <span>Call 07955 266 077</span>
-      </a>
-      {/* 24/7 Availability Notice */}
-      <span className="mt-4 text-[11px] leading-[14px] tracking-[0.06em] font-bold text-gray-400 flex items-center gap-2">
-      <span className="w-2 h-2 rounded-full bg-accent"></span>
-              24 Hours · 7 Days a Week · No Membership Required
-            </span>
-      </div>
-      </section>
+
       <LocationMap areaLabel="Horwich" />
     </main>
   );

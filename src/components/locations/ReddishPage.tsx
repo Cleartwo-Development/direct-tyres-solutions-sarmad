@@ -1,17 +1,8 @@
+import DispatchBadge from "@/components/conversion/DispatchBadge";
+import WhatsAppLink from "@/components/conversion/WhatsAppLink";
+import HeroCaptions from "@/components/conversion/HeroCaptions";
 import Image from "next/image";
-import Link from "next/link";
-import {
-  Star,
-  PhoneCall,
-  MapPin,
-  CheckCircle2,
-  ShieldCheck,
-  ChevronDown,
-  Disc,
-  Gauge,
-  Wrench,
-  Unlock,
-  } from "lucide-react";
+import { Star, PhoneCall, MapPin, ShieldCheck, ChevronDown, Disc, Gauge, Wrench, Unlock } from "lucide-react";
 import LocationMapEmbed from "@/components/LocationMapEmbed";
 import HeroTeaserCard from "@/components/HeroTeaserCard";
 
@@ -42,34 +33,31 @@ export default function ReddishPage() {
             <div className="flex flex-wrap items-center gap-3 mb-3">
               <div className="inline-flex items-center gap-1.5 bg-white/10 px-3 py-1 rounded-full text-secondary">
                 <Star className="h-4 w-4" fill="currentColor" strokeWidth={0} />
-                <span className="text-[11px] font-bold tracking-wider text-white">4.9 / 5.0</span>
-                <span className="text-secondary-hover text-xs">| 500+ Local Reviews</span>
+                <span className="text-[11px] font-bold tracking-wider text-white">4.8 / 5.0</span>
+                <span className="text-secondary-hover text-xs">| 244 Google Reviews</span>
               </div>
               <span className="inline-flex items-center gap-1 text-secondary text-[11px] uppercase tracking-widest bg-primary-dark/20 px-2.5 py-1 rounded-md">
                 Rapid Response
               </span>
             </div>
+            <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Reddish</DispatchBadge></div>
             <h1 className="font-heading uppercase text-[28px] leading-[36px] sm:text-[36px] sm:leading-[44px] font-bold tracking-tight mb-2">
               24/7 Mobile Tyre Fitting in <span className="text-secondary">Reddish</span>
             </h1>
             <p className="text-base text-white mb-6 max-w-xl">
-              Fast roadside &amp; doorstep mobile tyre replacement across Reddish — average arrival in <strong className="text-secondary font-semibold">20–35 minutes</strong>.
+              Fast roadside &amp; doorstep mobile tyre replacement across Reddish — average arrival in <strong className="text-secondary font-semibold">20–30 minutes</strong>.
             </p>
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
               <a
-                className="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-secondary hover:bg-secondary-hover text-primary font-bold transition-all shadow-md active:scale-98"
+                className="inline-flex items-center justify-center gap-2.5 px-6 py-3 sm:py-3.5 rounded-xl bg-secondary hover:bg-secondary-hover text-primary font-bold transition-all shadow-md active:scale-98"
                 href="tel:07955266077"
               >
-                <PhoneCall className="h-5 w-5 text-secondary" />
+                <PhoneCall className="h-5 w-5 text-primary" />
                 <span>Call Now: 07955 266 077</span>
               </a>
-              <Link
-                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white text-primary hover:bg-primary font-semibold transition-all"
-                href="/#contact"
-              >
-                Get a Quote
-              </Link>
+              <WhatsAppLink className="inline-flex items-center justify-center gap-2 px-6 py-3 sm:py-3.5 rounded-xl bg-white text-primary hover:bg-primary font-semibold transition-all" />
             </div>
+            <HeroCaptions />
           </div>
         </div>
       </section>
@@ -93,7 +81,7 @@ export default function ReddishPage() {
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-1">
               {[
                 ["Primary Route", "Denton Rd (M60)"],
-                ["Response Time", "20–35 Mins"],
+                ["Response Time", "20–30 Mins"],
                 ["Dispatch Mode", "24/7/365 Van"],
               ].map(([l, v]) => (
                 <div key={l} className="p-3 bg-primary rounded-xl">
@@ -168,14 +156,14 @@ export default function ReddishPage() {
           <span className="text-secondary-hover text-[11px] font-bold uppercase tracking-widest">Frictionless 3-Step Protocol</span>
           <h2 className="font-heading text-[30px] leading-[38px] font-bold text-white mt-1">How Mobile Fitting Works in Reddish</h2>
           <p className="text-base text-gray-300 mt-2">
-            From first phone call to complete road-readiness with our guaranteed <span className="text-secondary-hover font-bold">20–35 minutes</span> dispatch window.
+            From first phone call to complete road-readiness with our guaranteed <span className="text-secondary-hover font-bold">20–30 minutes</span> dispatch window.
           </p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {[
-            { n: "1", bg: "bg-primary", title: "Call & Share Size", body: "Provide your vehicle registration or sidewall measurement (e.g. 205/55 R16) and precise Reddish location. We confirm available stock immediately.", note: "Direct Line Dispatch" },
-            { n: "2", bg: "bg-secondary", title: "Van Dispatched to Reddish", body: "Our mobile workshop unit is deployed directly toward your location. Expect live arrival updates typically in 20–35 minutes.", note: "Real-Time Tracking" },
-            { n: "3", bg: "bg-primary-dark", title: "Fitted, Balanced & Done", body: "The technician mounts, balances, replaces valve stems, torques to spec, and safely disposes of the old tyre. Pay contactless once satisfied.", note: "Contactless Payment" },
+            { n: "1", bg: "bg-secondary-hover", title: "Call & Share Size", body: "Provide your vehicle registration or sidewall measurement (e.g. 205/55 R16) and precise Reddish location. We confirm available stock immediately.", note: "Direct Line Dispatch" },
+            { n: "2", bg: "bg-secondary", title: "Van Dispatched to Reddish", body: "Our mobile workshop unit is deployed directly toward your location. Expect live arrival updates typically in 20–30 minutes.", note: "Real-Time Tracking" },
+            { n: "3", bg: "bg-secondary-hover", title: "Fitted, Balanced & Done", body: "The technician mounts, balances, replaces valve stems, torques to spec, and safely disposes of the old tyre. Pay contactless once satisfied.", note: "Contactless Payment" },
           ].map((s) => (
             <div key={s.n} className="bg-primary/60 border border-white/10 p-8 rounded-2xl shadow-sm flex flex-col gap-2">
               <div className={`w-12 h-12 rounded-xl ${s.bg} text-white flex items-center justify-center font-bold`}>{s.n}</div>
@@ -291,7 +279,7 @@ export default function ReddishPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-7 flex flex-col gap-3">
               <div className="inline-flex items-center gap-2">
-                <span className="w-2.5 h-2.5 rounded-full bg-secondary animate-pulse" />
+                <span className="w-2.5 h-2.5 rounded-full bg-secondary" />
                 <span className="text-secondary-hover text-[11px] font-bold uppercase tracking-wider">Live East Manchester GPS Matrix</span>
               </div>
               <h2 className="font-heading text-[30px] leading-[38px] font-bold text-white">Rapid Dispatch Radius: Reddish &amp; Beyond</h2>
@@ -312,10 +300,10 @@ export default function ReddishPage() {
                 <div className="flex flex-col gap-2 pt-2">
                   <div className="flex items-center justify-between text-sm">
                     <span className="text-gray-300">Estimated Reddish Arrival:</span>
-                    <span className="font-bold text-secondary-hover">20–35 Mins</span>
+                    <span className="font-bold text-secondary-hover">20–30 Mins</span>
                   </div>
                   <div className="w-full bg-white/10 rounded-full h-2 overflow-hidden">
-                    <div className="bg-secondary h-full rounded-full w-4/5 animate-pulse" />
+                    <div className="bg-secondary h-full rounded-full w-4/5" />
                   </div>
                 </div>
                 <a className="w-full py-3 rounded-xl bg-secondary hover:bg-secondary-hover text-primary font-bold text-center transition-all" href="tel:07955266077">
@@ -329,46 +317,6 @@ export default function ReddishPage() {
                   <span className="text-sm text-secondary-hover">Every tyre fitted comes with free valve &amp; wheel balance.</span>
                 </div>
               </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 10. CLOSING CTA */}
-      <section className="w-full bg-secondary py-16 md:py-20 relative overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 md:px-6 lg:px-8 relative z-10 text-center flex flex-col items-center">
-          <div className="bg-primary text-white rounded-3xl p-8 md:p-12 shadow-2xl flex flex-col items-center">
-            <div className="inline-flex items-center gap-2 bg-white/10 px-3 py-1 rounded-full text-secondary mb-3">
-              <span className="w-2 h-2 rounded-full bg-secondary animate-ping" />
-              <span className="text-[11px] font-bold uppercase tracking-wider">24/7 Mobile Dispatch Active</span>
-            </div>
-            <h2 className="font-heading text-[30px] leading-[38px] sm:text-[40px] sm:leading-[48px] font-bold tracking-tight max-w-3xl mb-2">
-              Stuck with a tyre in Reddish? We&rsquo;re on our way.
-            </h2>
-            <p className="text-lg text-white max-w-xl mb-8">
-              Don&rsquo;t wait hours for a tow truck. Call our direct dispatch phone now for guaranteed rapid mobile tyre repair or replacement.
-            </p>
-            <div className="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
-              <a
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-12 py-4 rounded-xl bg-secondary hover:bg-secondary-hover text-primary font-bold shadow-xl hover:scale-105 active:scale-98 transition-all"
-                href="tel:07955266077"
-              >
-                <PhoneCall className="h-6 w-6 text-secondary" />
-                <span>Call Now: 07955 266 077</span>
-              </a>
-              <Link
-                className="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold transition-all"
-                href="/#contact"
-              >
-                Request Online Callback
-              </Link>
-            </div>
-            <div className="flex flex-wrap justify-center items-center gap-6 mt-8 text-secondary-hover text-sm">
-              {["No Garage Tow Needed", "20–35 Min Arrival", "All Major Brands Stocked"].map((t) => (
-                <span key={t} className="flex items-center gap-1.5">
-                  <CheckCircle2 className="h-[18px] w-[18px] text-secondary" /> {t}
-                </span>
-              ))}
             </div>
           </div>
         </div>

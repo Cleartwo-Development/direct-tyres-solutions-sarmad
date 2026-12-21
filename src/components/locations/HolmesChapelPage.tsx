@@ -1,5 +1,7 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
-import { Check, ChevronDown, Clock, Compass, MapPin, MessageCircle, PhoneCall, ShieldCheck, Siren } from "lucide-react";
+import { Check, ChevronDown, Clock, Compass, MapPin, MessageCircle, PhoneCall, ShieldCheck } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
 import HeroTeaserCard from "@/components/HeroTeaserCard";
 
@@ -21,6 +23,7 @@ export default function HolmesChapelPage() {
       <span className="text-white uppercase tracking-wider">24/7 Rapid Response Active • Holmes Chapel</span>
       </div>
       {/* Main Headline */}
+      <div className="mb-4 flex"><DispatchBadge>Fitters on call now in Holmes Chapel</DispatchBadge></div>
       <h1 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white font-black uppercase mb-space-md">
               24/7 Mobile Tyre Fitting in <span className="text-secondary">Holmes Chapel</span>
             </h1>
@@ -30,17 +33,18 @@ export default function HolmesChapelPage() {
             </p>
       {/* Primary Action CTA */}
       <div className="flex flex-col sm:flex-row w-full gap-space-sm justify-center items-center">
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-secondary text-primary font-heading tracking-wide transition-all transform active:scale-95 shadow-lg shadow-primary-container/20" href="tel:07955266077">
+      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary text-primary font-heading tracking-wide transition-all transform active:scale-95 shadow-lg shadow-primary-container/20" href="tel:07955266077">
       <PhoneCall className="h-[20px] w-[20px]" fill="currentColor" strokeWidth={0} />
                 Call 07955 266 077
               </a>
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full bg-primary/80 text-white transition-all active:scale-95" href="https://wa.me/447955266077">
+      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 sm:py-4 rounded-full bg-primary/80 text-white transition-all active:scale-95" href="https://wa.me/447955266077">
       <MessageCircle className="h-[20px] w-[20px]" />
                 WhatsApp Us
               </a>
       </div>
+      <HeroCaptions className="text-center" />
       <p className="text-gray-400 mt-space-sm uppercase tracking-wider">
-              Typical local roadside arrival: 25–40 minutes
+              Typical local roadside arrival: 20–30 minutes
             </p>
       </div>
       </section>
@@ -258,29 +262,7 @@ export default function HolmesChapelPage() {
       </div>
       </div>
       </section>
-      {/* SECTION 8: FINAL DISPATCH CTA */}
-      <section className="w-full bg-primary-dark py-space-xl px-margin-mobile">
-      <div className="mx-auto max-w-xl flex flex-col items-center text-center">
-      <div className="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center text-secondary mb-space-md">
-      <Siren className="h-[28px] w-[28px]" />
-      </div>
-      <h2 className="font-heading text-[30px] leading-[38px] font-bold text-white mb-space-sm">
-              Stuck in Holmes Chapel or M6 J18?
-            </h2>
-      <p className="text-[15px] leading-[24px] text-white mb-space-lg max-w-md">
-              Call our live Cheshire control desk right now. We confirm your tyre size in 60 seconds and deploy the closest on-call mobile fitting van.
-            </p>
-      <a className="w-full max-w-md inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-secondary text-primary font-heading tracking-wide transition-all transform active:scale-95 shadow-xl shadow-primary-container/25" href="tel:07955266077">
-      <PhoneCall className="h-[22px] w-[22px]" fill="currentColor" strokeWidth={0} />
-              Call 07955 266 077 Now
-            </a>
-      <div className="mt-space-md flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-gray-400 uppercase tracking-wider">
-      <span>• 24/7 Cheshire Dispatch</span>
-      <span>• Roadside, Home &amp; Workplace</span>
-      <span>• Zero Membership Required</span>
-      </div>
-      </div>
-      </section>
+
       </div>
       <LocationMap areaLabel="Holmes Chapel" />
     </main>

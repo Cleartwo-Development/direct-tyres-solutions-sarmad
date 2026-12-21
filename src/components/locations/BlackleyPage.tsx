@@ -1,5 +1,7 @@
+import DispatchBadge from "@/components/conversion/DispatchBadge";
+import WhatsAppLink from "@/components/conversion/WhatsAppLink";
+import HeroCaptions from "@/components/conversion/HeroCaptions";
 import Image from "next/image";
-import Link from "next/link";
 import {
   Star,
   PhoneCall,
@@ -31,7 +33,7 @@ export default function BlackleyPage() {
             <div className="lg:col-span-7 flex flex-col gap-6 text-white z-10">
               <div className="flex flex-wrap items-center gap-3">
                 <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/15 backdrop-blur-md">
-                  <span className="w-2.5 h-2.5 rounded-full bg-secondary animate-pulse" />
+                  <span className="w-2.5 h-2.5 rounded-full bg-secondary" />
                   <span className="text-[11px] font-bold uppercase tracking-widest text-secondary-hover">Blackley Fast Hub &middot; Live Fleet On-Call</span>
                 </div>
                 <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary/60 border border-white/10 shadow-md">
@@ -40,37 +42,34 @@ export default function BlackleyPage() {
                       <Star key={i} className="h-4 w-4" fill="currentColor" strokeWidth={0} />
                     ))}
                   </div>
-                  <span className="text-sm font-bold text-white">4.9</span>
-                  <span className="text-[11px] text-gray-300 uppercase">500+ Reviews</span>
+                  <span className="text-sm font-bold text-white">4.8</span>
+                  <span className="text-[11px] text-gray-300 uppercase">244 Google Reviews</span>
                 </div>
               </div>
               <div className="flex flex-col gap-3">
                 <span className="text-[11px] font-bold uppercase tracking-widest text-secondary">North Manchester Fast Response</span>
+                <div className="mb-4 flex"><DispatchBadge>Fitters on call now in Blackley</DispatchBadge></div>
                 <h1 className="font-heading uppercase text-[36px] leading-[44px] lg:text-[54px] lg:leading-[62px] font-extrabold tracking-tight text-white">
                   24/7 Mobile Tyre Fitting in <span className="text-secondary">Blackley</span>
                 </h1>
                 <p className="text-lg text-white max-w-xl leading-relaxed">
-                  Emergency roadside &amp; doorstep mobile tyre replacement across Blackley within 20–35 minutes. Rapid roadside vans equipped for all passenger and fleet tyres.
+                  Emergency roadside &amp; doorstep mobile tyre replacement across Blackley within 20–30 minutes. Rapid roadside vans equipped for all passenger and fleet tyres.
                 </p>
               </div>
               <div className="flex flex-wrap items-center gap-4 pt-2">
                 <a
-                  className="inline-flex items-center justify-center gap-3 px-6 py-4 rounded-xl bg-secondary hover:bg-secondary-hover text-primary font-bold shadow-xl transition-all hover:scale-[1.02] active:scale-[0.98]"
+                  className="inline-flex items-center justify-center gap-3 px-6 py-3 sm:py-4 rounded-xl bg-secondary hover:bg-secondary-hover text-primary font-bold shadow-xl transition-all hover:scale-[1.02] active:scale-[0.98]"
                   href="tel:07955266077"
                 >
-                  <PhoneCall className="h-[22px] w-[22px] text-secondary" fill="currentColor" strokeWidth={0} />
+                  <PhoneCall className="h-[22px] w-[22px] text-primary" fill="currentColor" strokeWidth={0} />
                   <span>Call Now: 07955 266 077</span>
                 </a>
-                <Link
-                  className="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl bg-white text-primary hover:bg-primary font-bold shadow-md transition-all"
-                  href="/#contact"
-                >
-                  <span>Get a Quote</span>
-                </Link>
+                <WhatsAppLink className="inline-flex items-center justify-center gap-2 px-6 py-3 sm:py-4 rounded-xl bg-white text-primary hover:bg-primary font-bold shadow-md transition-all" />
               </div>
+              <HeroCaptions />
               <div className="grid grid-cols-3 gap-3 pt-4 max-w-lg">
                 {[
-                  ["20–35m", "Avg. Blackley Arrival"],
+                  ["20–30m", "Avg. Blackley Arrival"],
                   ["365 Days", "Round-The-Clock"],
                   ["No Depot", "Fitted At Your Kerb"],
                 ].map(([v, l]) => (
@@ -143,7 +142,7 @@ export default function BlackleyPage() {
                 Navigating Blackley&rsquo;s Steep Avenues &amp; Commuter Corridors
               </h2>
               <p className="text-lg text-gray-300 leading-relaxed">
-                From the bustling Rochdale Road (A664) commuter artery down through Victoria Avenue and the hilly gradients bordering Boggart Hole Clough, Blackley motorists face unique road challenges. Uneven residential camber, steep kerbs along Plant Hill Road, and heavy daily transit into Manchester lead to sudden pinch flats and sidewall impact blowouts. Instead of risking wheel rim damage or waiting hours for a tow to distant industrial estate tyre depots, Blackley drivers rely on Direct Tyre Solutions. Our heavy-duty mobile fitting rigs bring commercial-calibre pneumatic tooling and digital balancing directly to your home drive, roadside bay, or office car park in 20–35 minutes.
+                From the bustling Rochdale Road (A664) commuter artery down through Victoria Avenue and the hilly gradients bordering Boggart Hole Clough, Blackley motorists face unique road challenges. Uneven residential camber, steep kerbs along Plant Hill Road, and heavy daily transit into Manchester lead to sudden pinch flats and sidewall impact blowouts. Instead of risking wheel rim damage or waiting hours for a tow to distant industrial estate tyre depots, Blackley drivers rely on Direct Tyre Solutions. Our heavy-duty mobile fitting rigs bring commercial-calibre pneumatic tooling and digital balancing directly to your home drive, roadside bay, or office car park in 20–30 minutes.
               </p>
               <div className="grid grid-cols-2 gap-4 pt-2">
                 {["Steep Driveway Safe Leveling", "Rochdale Rd Rapid Layby Dispatch", "All Major Car & Van Brands", "On-the-Spot Card Processing"].map((t) => (
@@ -252,7 +251,7 @@ export default function BlackleyPage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
               { n: "01", icon: PhoneCall, title: "Call or Send Reg & Location", body: "Ring our dispatch hotline with your vehicle registration plate and your location anywhere around Blackley or North Manchester. We match exact tyre specifications instantly.", note: "Instant Price Quote Given" },
-              { n: "02", icon: Truck, title: "Rapid 20–35 Min Arrival", body: "Our closest mobile unit turns on live tracking and routes down the A664 corridor straight to your roadside curb or driveway with your new tyre inflated on board.", note: "Real-time ETA WhatsApp Option" },
+              { n: "02", icon: Truck, title: "Rapid 20–30 Min Arrival", body: "Our closest mobile unit turns on live tracking and routes down the A664 corridor straight to your roadside curb or driveway with your new tyre inflated on board.", note: "Real-time ETA WhatsApp Option" },
               { n: "03", icon: CheckCircle2, title: "Fitted, Balanced & On Your Way", body: "In 20 minutes our technician completes unmounting, valve replacement, high-speed digital wheel balancing, and torque torquing. Tap to pay via card.", note: "Contactless Payment Terminals" },
             ].map((s) => (
               <div key={s.n} className="bg-primary/60 border border-white/10 p-8 rounded-2xl shadow-md flex flex-col gap-5">
@@ -290,7 +289,7 @@ export default function BlackleyPage() {
                 </span>
               ))}
               <span className="px-4 py-2.5 rounded-full bg-secondary text-primary text-sm font-bold flex items-center gap-2 shadow-md">
-                <span className="w-2 h-2 rounded-full bg-secondary animate-pulse" />
+                <span className="w-2 h-2 rounded-full bg-secondary" />
                 Higher Blackley (Base Hub)
               </span>
               <span className="px-4 py-2.5 rounded-full bg-white/10 text-white text-sm font-semibold flex items-center gap-2">
@@ -312,7 +311,7 @@ export default function BlackleyPage() {
             </div>
             <div className="flex items-center gap-2 px-4 py-2 rounded-xl bg-primary">
               <Star className="h-5 w-5 text-secondary-hover" fill="currentColor" strokeWidth={0} />
-              <span className="text-sm font-bold text-white">4.9 / 5.0 Rating on Google Reviews</span>
+              <span className="text-sm font-bold text-white">4.8 / 5.0 Rating on Google Reviews</span>
             </div>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -384,7 +383,7 @@ export default function BlackleyPage() {
           </div>
           <div className="flex flex-col gap-3">
             {[
-              { q: "How quickly can you reach me if I break down on Rochdale Road?", a: "Blackley sits directly on our North Manchester dispatch route. Vans patrolling the A664 corridor can typically reach a breakdown on Rochdale Road, Victoria Avenue, or Plant Hill Road within 20–35 minutes, even at peak commuter times." },
+              { q: "How quickly can you reach me if I break down on Rochdale Road?", a: "Blackley sits directly on our North Manchester dispatch route. Vans patrolling the A664 corridor can typically reach a breakdown on Rochdale Road, Victoria Avenue, or Plant Hill Road within 20–30 minutes, even at peak commuter times." },
               { q: "Can you fit tyres on steep driveways around Higher Blackley?", a: "Yes. Our technicians carry low-profile hydraulic jacks and wheel chocks specifically for the steep camber and kerbs common around Higher Blackley and Plant Hill Road, so your vehicle is safely secured on a gradient before any work begins." },
               { q: "Do you carry tyres suitable for commercial vans and fleet vehicles?", a: "Absolutely. Alongside passenger car tyres, our mobile units stock reinforced commercial-spec rubber for transit vans and light commercial fleets operating along the Rochdale Road wholesale and industrial corridors." },
               { q: "What if my locking wheel nut key is missing or the bolt is rounded?", a: "Our vans carry specialized inverted-flute extraction tooling that safely removes stripped, overtightened, or keyless locking nuts without damaging your alloy wheel finish, right there on your driveway or roadside." },
@@ -416,47 +415,11 @@ export default function BlackleyPage() {
               <div className="flex items-center gap-4">
                 <div className="flex items-center gap-1">
                   <span className="w-3 h-3 rounded-full bg-secondary inline-block" />
-                  <span className="text-sm text-white">Average Reach: 20–35 Mins</span>
+                  <span className="text-sm text-white">Average Reach: 20–30 Mins</span>
                 </div>
               </div>
             </div>
             <LocationMapEmbed areaLabel="Blackley" />
-          </div>
-        </div>
-      </section>
-
-      {/* 10. CLOSING CTA */}
-      <section className="w-full bg-secondary py-16 md:py-20 relative overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 md:px-6 lg:px-8 relative z-10 text-center">
-          <div className="bg-primary text-white rounded-3xl p-8 md:p-12 shadow-2xl">
-            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary/30 text-secondary-hover text-[11px] font-bold uppercase tracking-[0.06em] mb-4">
-              <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75" />
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-secondary" />
-              </span>
-              On-Call Dispatchers Ready
-            </span>
-            <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-bold text-white max-w-3xl mx-auto">
-              Stuck with a flat tyre in Blackley? We&rsquo;re on our way.
-            </h2>
-            <p className="text-lg text-white max-w-2xl mx-auto mt-2 leading-relaxed">
-              Don&rsquo;t let a flat tyre strand you on Rochdale Road or trap your car on your driveway. Call our rapid roadside squad now for immediate dispatch.
-            </p>
-            <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
-              <a
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-12 py-4 rounded-lg bg-secondary text-primary hover:bg-secondary-hover text-lg font-semibold shadow-2xl transition-all"
-                href="tel:07955266077"
-              >
-                <PhoneCall className="h-6 w-6" />
-                <span>Call 07955 266 077</span>
-              </a>
-              <Link
-                className="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-lg bg-white/10 hover:bg-white/20 text-white text-lg font-semibold transition-colors"
-                href="/#contact"
-              >
-                Request Online Callback
-              </Link>
-            </div>
           </div>
         </div>
       </section>

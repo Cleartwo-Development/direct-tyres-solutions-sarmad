@@ -1,4 +1,6 @@
-import { ArrowRight, Car, ChevronDown, CreditCard, FileImage, KeyRound, MapPin, MessageCircle, Navigation, PhoneCall, PhoneForwarded, Route, SearchCheck, ShieldCheck, Truck, Wrench } from "lucide-react";
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
+import { ArrowRight, Car, ChevronDown, CreditCard, FileImage, KeyRound, MapPin, MessageCircle, Navigation, PhoneCall, Route, SearchCheck, ShieldCheck, Truck, Wrench } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
 import HeroTeaserCard from "@/components/HeroTeaserCard";
 
@@ -17,24 +19,26 @@ export default function AccringtonPage() {
       <span>RAPID RESPONSE VANS LIVE: ACCRINGTON &amp; HYNDBURN</span>
       </div>
       {/* H1 Headline */}
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Accrington</DispatchBadge></div>
       <h1 className="font-heading text-[36px] leading-[42px] tracking-[-0.01em] font-black md:text-[56px] md:leading-[64px] md:tracking-[-0.02em] md:font-black text-white max-w-4xl mb-6">
               24/7 Mobile Tyre Fitting in <span className="text-secondary">Accrington</span>
             </h1>
       {/* Subheading */}
       <p className="text-[15px] leading-[24px] md:text-[18px] md:leading-[28px] text-white max-w-2xl mb-8 font-normal">
-              Emergency mobile tyre fitting, puncture repairs, and fleet tyre callouts across Accrington town centre, M65 Junction 7, and the A680 corridor. Fitted on your driveway or roadside in 25–40 minutes.
+              Emergency mobile tyre fitting, puncture repairs, and fleet tyre callouts across Accrington town centre, M65 Junction 7, and the A680 corridor. Fitted on your driveway or roadside in 20–30 minutes.
             </p>
       {/* Immediate Action CTAs */}
       <div className="flex flex-col sm:flex-row items-center gap-space-md w-full sm:w-auto">
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-space-xs px-8 py-4 rounded-full bg-secondary text-primary text-[14px] leading-[18px] tracking-[0.02em] font-semibold transition-all hover:bg-secondary-hover hover:scale-105 active:scale-95 shadow-xl font-bold uppercase tracking-wider" href="tel:07955266077">
+      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-space-xs px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary text-primary text-[14px] leading-[18px] tracking-[0.02em] font-semibold transition-all hover:bg-secondary-hover hover:scale-105 active:scale-95 shadow-xl font-bold uppercase tracking-wider" href="tel:07955266077">
       <PhoneCall className="h-5 w-5" fill="currentColor" strokeWidth={0} />
       <span>Call 07955 266 077</span>
       </a>
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-space-xs px-8 py-4 rounded-full bg-primary/80 backdrop-blur-md text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold transition-all hover:bg-primary-light active:scale-95" href="https://wa.me/447955266077">
+      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-space-xs px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-primary/80 backdrop-blur-md text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold transition-all hover:bg-primary-light active:scale-95" href="https://wa.me/447955266077">
       <MessageCircle className="text-accent h-5 w-5" />
       <span>WhatsApp Dispatch</span>
       </a>
       </div>
+      <HeroCaptions />
       {/* Live Dispatch Telemetry Bar */}
       <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-14 w-full max-w-3xl pt-8 bg-primary/60 backdrop-blur-md rounded-2xl p-4">
       <div className="flex flex-col items-center">
@@ -101,7 +105,7 @@ export default function AccringtonPage() {
       <p className="text-[13px] leading-[18px] text-gray-400">Rapid dispatch to active dual-carriageways, motorways, and country lanes across Hyndburn.</p>
       </div>
       <div className="mt-6 flex items-center gap-2 text-secondary text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase">
-      <span>25-40 Min Arrival</span>
+      <span>20–30 Min Arrival</span>
       <ArrowRight className="h-[14px] w-[14px]" />
       </div>
       </div>
@@ -274,7 +278,7 @@ export default function AccringtonPage() {
       <h4 className="font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-white mb-1">Van Mobilised</h4>
       <p className="text-[13px] leading-[18px] text-gray-400">Nearest fitted response van rolls out with live ETA tracking sent to your phone.</p>
       </div>
-      <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-secondary mt-4">25–40 Mins ETA</span>
+      <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-secondary mt-4">20–30 Mins ETA</span>
       </div>
       {/* Step 4 */}
       <div className="bg-primary/80 p-5 rounded-2xl flex flex-col justify-between transition-transform hover:-translate-y-1">
@@ -400,30 +404,7 @@ export default function AccringtonPage() {
       </div>
       </div>
       </section>
-      {/* Band 8: Final CTA (Solid Vibrant Gold Band #ffd700) */}
-      <section className="w-full bg-secondary py-14 md:py-20 text-primary">
-      <div className="w-full max-w-7xl mx-auto px-margin-mobile md:px-margin flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left">
-      <div className="max-w-2xl">
-      <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-primary-dark uppercase tracking-widest font-extrabold">24/7 ROADSIDE &amp; DRIVEWAY ASSISTANCE</span>
-      <h2 className="font-heading text-[28px] leading-[34px] tracking-[-0.01em] font-extrabold md:text-[40px] md:leading-[48px] md:tracking-[-0.02em] md:font-extrabold text-primary font-black mt-1 mb-2">
-                Need a Tyre Replaced in Accrington Right Now?
-              </h2>
-      <p className="text-[15px] leading-[24px] md:text-[18px] md:leading-[28px] text-primary font-medium">
-                Do not risk driving on a flat or ruined rim. Our technician is ready to roll out across Hyndburn immediately.
-              </p>
-      </div>
-      <div className="flex flex-col sm:flex-row items-center gap-4 w-full md:w-auto">
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-space-xs px-9 py-5 rounded-full bg-primary-dark text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold shadow-2xl hover:scale-105 active:scale-95 transition-all uppercase font-extrabold" href="tel:07955266077">
-      <PhoneForwarded className="text-secondary h-5 w-5" fill="currentColor" strokeWidth={0} />
-      <span>Call 07955 266 077</span>
-      </a>
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-space-xs px-8 py-5 rounded-full bg-primary/80 backdrop-blur-md text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold hover:bg-primary/80 active:scale-95 transition-all font-bold" href="https://wa.me/447955266077">
-      <MessageCircle className="h-5 w-5" />
-      <span>WhatsApp Dispatch</span>
-      </a>
-      </div>
-      </div>
-      </section>
+
       </div>
       <LocationMap areaLabel="Accrington" />
     </main>
