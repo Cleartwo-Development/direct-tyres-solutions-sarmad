@@ -1,3 +1,6 @@
+import DispatchBadge from "@/components/conversion/DispatchBadge";
+import WhatsAppLink from "@/components/conversion/WhatsAppLink";
+import HeroCaptions from "@/components/conversion/HeroCaptions";
 import Image from "next/image";
 import { AlertTriangle, BatteryCharging, Car, CheckCircle2, CreditCard, FileImage, Gauge, HelpCircle, KeyRound, MapPin, Navigation, PhoneCall, ShieldCheck, Truck, Zap } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
@@ -21,7 +24,7 @@ export default function BrighousePage() {
       </div>
       </div>
       {/* Collaged Multi-Plane Hero Stacking */}
-      <div className="relative w-full min-h-[580px] lg:min-h-[640px] flex items-center justify-center">
+      <div className="relative w-full md:min-h-[580px] lg:min-h-[640px] flex items-center justify-center">
       {/* Layer 1: Background Left Photo Card (Rotated -3deg) */}
       <div className="absolute left-0 sm:left-4 lg:left-8 top-8 w-64 sm:w-80 lg:w-96 rounded-2xl bg-primary/60 overflow-hidden shadow-2xl transition-transform duration-500 hover:rotate-0 z-0 opacity-80 lg:opacity-95" style={{ transform: "rotate(-3deg)" }}>
       <div className="relative h-56 sm:h-64 lg:h-72 w-full">
@@ -64,6 +67,7 @@ export default function BrighousePage() {
                     West Yorkshire HD6 Hub
                   </span>
       </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Brighouse</DispatchBadge></div>
       <h1 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold sm:text-[56px] sm:leading-[64px] sm:tracking-[-0.02em] sm:font-black text-white">
                   24/7 Mobile Tyre Fitting in <span className="text-secondary">Brighouse</span>
                 </h1>
@@ -72,15 +76,17 @@ export default function BrighousePage() {
                 </p>
       {/* Core Call CTA Element */}
       <div className="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
-      <a className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-secondary hover:bg-secondary-hover text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase shadow-xl active:scale-95 transition-all" href="tel:07955266077">
+      <a className="inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary hover:bg-secondary-hover text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase shadow-xl active:scale-95 transition-all" href="tel:07955266077">
       <PhoneCall className="h-6 w-6" fill="currentColor" strokeWidth={0} />
       <span>07955 266 077</span>
       </a>
+<WhatsAppLink className="inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase shadow-xl active:scale-95 transition-all bg-[#25D366] text-white hover:brightness-95" />
       <div className="flex items-center gap-3 px-4 py-2 rounded-full bg-primary/60 text-slate-300 text-[13px] leading-[18px]">
       <Zap className="text-secondary h-[18px] w-[18px]" />
       <span>Immediate dispatch • Fixed transparent quote</span>
       </div>
       </div>
+      <HeroCaptions />
       {/* Bottom Micro Details */}
       <div className="mt-8 pt-6 flex flex-wrap items-center justify-between gap-4 bg-primary-dark/40 rounded-2xl p-4">
       <div className="flex items-center gap-2">
@@ -306,7 +312,7 @@ export default function BrighousePage() {
       <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4 max-w-4xl mx-auto">
       {/* Motorway Tag */}
       <div className="flex items-center gap-3 px-5 py-3 rounded-2xl bg-accent text-white shadow-lg transition-transform hover:-translate-y-1" style={{ transform: "rotate(-1.5deg)" }}>
-      <span className="w-3 h-3 rounded-full bg-secondary animate-pulse"></span>
+      <span className="w-3 h-3 rounded-full bg-secondary"></span>
       <span className="font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold">M62 (J24 – J26)</span>
       <span className="text-xs font-semibold px-2 py-0.5 rounded bg-black/30">Motorway Escort</span>
       </div>
@@ -496,7 +502,7 @@ export default function BrighousePage() {
       <div>
       <h3 className="font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-white">How quickly can you attend a blowout on the M62 near Junction 25?</h3>
       <p className="text-[15px] leading-[24px] text-slate-300 mt-2">
-                      Our average roadside arrival time for the M62 corridor between Junction 24 (Ainley Top) and Junction 26 (Chain Bar) is between 20 to 35 minutes. If you are stopped on the hard shoulder, we coordinate with highway safety markers for high-visibility clearance.
+                      Our average roadside arrival time for the M62 corridor between Junction 24 (Ainley Top) and Junction 26 (Chain Bar) is between 20 to 30 minutes. If you are stopped on the hard shoulder, we coordinate with highway safety markers for high-visibility clearance.
                     </p>
       </div>
       </div>
@@ -566,45 +572,7 @@ export default function BrighousePage() {
       </div>
       </div>
       </section>
-      {/* FINAL CTA: Bold Solid-Gold Card Overlapping Dramatic Photo Card */}
-      <section className="relative py-16 sm:py-24 overflow-hidden">
-      <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
-      {/* Stacking Parent Container */}
-      <div className="relative w-full max-w-4xl mx-auto min-h-[420px] flex items-center justify-center">
-      {/* Background Angled Dramatic Photo Card (Back Layer) */}
-      <div className="absolute inset-x-2 sm:inset-x-8 top-0 h-80 rounded-3xl overflow-hidden shadow-2xl opacity-50 sm:opacity-70 transition-transform duration-500" style={{ transform: "rotate(-2.5deg)" }}>
-      <Image src="/gallery-evening-callout.webp" alt="Emergency night mobile tyre van" fill sizes="(max-width: 1024px) 100vw, 50vw" className="w-full h-full object-cover" />
-      <div className="absolute inset-0 bg-gradient-to-r from-primary-dark via-primary/60 to-transparent"></div>
-      </div>
-      {/* Foreground Solid-Gold Overlapping Action Card (Front Layer) */}
-      <div className="relative w-full sm:w-[92%] rounded-3xl bg-secondary text-primary p-8 sm:p-12 shadow-[0_25px_60px_-10px_rgba(255,215,0,0.35)] z-20 transition-transform duration-300" style={{ transform: "rotate(1deg)" }}>
-      <div className="flex flex-col md:flex-row items-center justify-between gap-8">
-      <div className="space-y-3 text-center md:text-left">
-      <span className="inline-block px-3 py-1 rounded-full bg-primary text-secondary text-xs font-black uppercase tracking-wider">
-                      24/7 West Yorkshire Roadside Fleet
-                    </span>
-      <h2 className="font-heading text-[30px] leading-[38px] font-bold sm:text-[40px] sm:leading-[48px] sm:tracking-[-0.02em] sm:font-extrabold text-primary font-black leading-none">
-                      Need Rapid Tyre Help in Brighouse Right Now?
-                    </h2>
-      <p className="text-[15px] leading-[24px] text-primary font-medium max-w-lg">
-                      Call immediately. Our nearby dispatch van is loaded with premium &amp; economy stock, ready to roll to your precise location.
-                    </p>
-      </div>
-      {/* Urgent Call Button */}
-      <div className="shrink-0 flex flex-col items-center gap-3">
-      <a className="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-primary-dark hover:bg-primary/60 text-secondary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold sm:text-[20px] sm:leading-[26px] sm:font-bold uppercase tracking-wider shadow-2xl active:scale-95 transition-all" href="tel:07955266077">
-      <PhoneCall className="h-6 w-6 text-secondary" fill="currentColor" strokeWidth={0} />
-      <span>07955 266 077</span>
-      </a>
-      <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider text-primary font-bold">
-                      Zero automated queues • Real human dispatch
-                    </span>
-      </div>
-      </div>
-      </div>
-      </div>
-      </div>
-      </section>
+
       <LocationMap areaLabel="Brighouse" />
     </main>
   );

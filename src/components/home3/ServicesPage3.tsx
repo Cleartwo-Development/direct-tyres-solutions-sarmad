@@ -1,6 +1,5 @@
 import { CreditCard, Disc, Lock, PhoneCall, RefreshCw, Wrench } from "lucide-react";
 import Reveal from "../Reveal";
-import CTA3 from "./CTA3";
 import { services3, siteConfig3 } from "@/lib/site-data3";
 
 const icons = {
@@ -81,7 +80,6 @@ export default function ServicesPage3() {
         </div>
       </section>
 
-      <CTA3 />
     </main>
   );
 }

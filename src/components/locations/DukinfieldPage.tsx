@@ -1,3 +1,5 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
 import { ArrowRight, Building2, ChevronDown, HelpCircle, Map, MapPin, MessageCircle, PhoneCall, Route, Siren, TrafficCone, Truck, Wrench } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
@@ -20,6 +22,7 @@ export default function DukinfieldPage() {
       <span className="w-2.5 h-2.5 rounded-full bg-accent animate-ping"></span>
       <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider">Dukinfield &amp; Tameside Rapid Dispatch Active</span>
       </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Dukinfield</DispatchBadge></div>
       <h1 className="font-heading text-[36px] leading-[42px] tracking-[-0.01em] font-black md:text-[56px] md:leading-[64px] md:tracking-[-0.02em] md:font-black text-white max-w-4xl text-balance mb-6">
                 24/7 Mobile Tyre Fitting in <span className="text-secondary">Dukinfield</span>
               </h1>
@@ -28,15 +31,16 @@ export default function DukinfieldPage() {
               </p>
       {/* CTA Action Cluster */}
       <div className="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider shadow-lg hover:bg-secondary-hover hover:scale-105 active:scale-95 transition-all duration-200" href="tel:07955266077">
+      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider shadow-lg hover:bg-secondary-hover hover:scale-105 active:scale-95 transition-all duration-200" href="tel:07955266077">
       <PhoneCall className="h-[24px] w-[24px]" />
                   Call 07955 266 077
                 </a>
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-primary text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold shadow-md hover:bg-primary-light active:scale-95 transition-all duration-200" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
+      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-primary text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold shadow-md hover:bg-primary-light active:scale-95 transition-all duration-200" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
       <MessageCircle className="text-accent h-[22px] w-[22px]" />
                   WhatsApp Dispatch
                 </a>
       </div>
+      <HeroCaptions />
       {/* Key Metrics Strip */}
       <div className="grid grid-cols-2 md:grid-cols-3 gap-6 mt-12 pt-8 w-full max-w-2xl">
       <div className="flex flex-col items-center">
@@ -441,34 +445,7 @@ export default function DukinfieldPage() {
       </div>
       </div>
       </section>
-      {/* Final CTA Panel */}
-      <section className="w-full bg-primary-dark py-16 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-7xl mx-auto rounded-3xl bg-gradient-to-r from-primary/60 to-primary/80 p-8 sm:p-12 lg:p-16 shadow-2xl flex flex-col lg:flex-row items-center justify-between gap-8">
-      {/* Left side: Urgent Copy & Status Badge */}
-      <div className="flex flex-col gap-4 max-w-2xl">
-      <div className="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full bg-secondary/20 text-secondary text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase font-bold">
-      <span className="w-2 h-2 rounded-full bg-secondary"></span>
-                Direct Dispatch Guaranteed
-              </div>
-      <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white">
-                Stuck with a Flat Tyre in Dukinfield? Our Mobile Workshop is Nearby.
-              </h2>
-      <p className="text-[18px] leading-[28px] text-gray-300">
-                Call our 24-hour response team right now. We confirm your tyre size, give an accurate guaranteed arrival time, and dispatch a fully equipped van to your exact location.
-              </p>
-      </div>
-      {/* Right side: Large Pill Gold Button & Actions */}
-      <div className="flex flex-col sm:flex-row lg:flex-col items-center gap-4 w-full sm:w-auto shrink-0">
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-10 py-5 rounded-full bg-secondary text-primary font-heading text-[30px] leading-[38px] font-bold uppercase tracking-wider shadow-2xl hover:bg-secondary-hover hover:scale-105 active:scale-95 transition-all duration-200" href="tel:07955266077">
-      <PhoneCall className="h-[30px] w-[30px]" />
-                Call 07955 266 077
-              </a>
-      <span className="text-gray-300 text-[14px] leading-[18px] tracking-[0.02em] font-semibold text-center">
-                Open 24 Hours • 7 Days a Week • No Depot Visit Needed
-              </span>
-      </div>
-      </div>
-      </section>
+
       {/* Interactive Accordion Handler Script */}
       <LocationMap areaLabel="Dukinfield" />
     </main>

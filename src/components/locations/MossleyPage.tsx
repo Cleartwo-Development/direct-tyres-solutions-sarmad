@@ -1,3 +1,5 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
 import { Check, MessageCircle, PhoneCall, ShieldCheck, Timer } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
@@ -7,7 +9,7 @@ export default function MossleyPage() {
   return (
     <main className="w-full pt-20 bg-primary-dark">
       {/* 1. HERO SECTION */}
-      <section className="relative w-full h-[88vh] min-h-[640px] flex items-end justify-center overflow-hidden">
+      <section className="relative w-full h-[88vh] md:min-h-[640px] flex items-end justify-center overflow-hidden">
       <div className="absolute inset-0 bg-cover bg-center w-full h-full scale-105 motion-safe:animate-[pulse_10s_ease-in-out_infinite]" style={{ backgroundImage: "url('/hero-section-images-936x527.webp')" }}></div>
       {/* Simple flat bottom-third scrim gradient */}
       <div className="absolute inset-0 bg-gradient-to-t from-primary-dark via-primary-dark/80 to-transparent"></div>
@@ -17,6 +19,7 @@ export default function MossleyPage() {
       <span className="inline-block w-2.5 h-2.5 rounded-full bg-secondary animate-ping"></span>
       <span>RAPID RESPONSE TECH ON PATROL IN TAMESIDE &amp; SADDLEWORTH</span>
       </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Mossley</DispatchBadge></div>
       <h1 className="font-heading text-[36px] leading-[42px] tracking-[-0.01em] font-black md:text-[56px] md:leading-[64px] md:tracking-[-0.02em] md:font-black text-white uppercase mb-4">
               24/7 Mobile Tyre Fitting in <span className="text-secondary">Mossley</span>
             </h1>
@@ -24,19 +27,20 @@ export default function MossleyPage() {
               Stranded on steep Pennine inclines or isolated routes? We deliver roadside tyre replacement across the <strong className="text-white font-semibold">A670 Manchester Road</strong>, high-altitude moorland stretches of the <strong className="text-white font-semibold">A635 Isle of Skye approach</strong>, and throughout rural Mossley. Avoid high-risk flatbed recoveries on narrow hillside passes.
             </p>
       <div className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto">
-      <a className="w-full sm:w-auto px-8 py-4 rounded-full bg-secondary hover:bg-secondary-hover text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold transition-all duration-200 transform active:scale-95 shadow-xl flex items-center justify-center gap-3" href="tel:07955266077">
+      <a className="w-full sm:w-auto px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary hover:bg-secondary-hover text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold transition-all duration-200 transform active:scale-95 shadow-xl flex items-center justify-center gap-3" href="tel:07955266077">
       <PhoneCall className="h-6 w-6" fill="currentColor" strokeWidth={0} />
                 Call 07955 266 077
               </a>
-      <a className="w-full sm:w-auto px-8 py-4 rounded-full bg-green-500 hover:bg-green-500 text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold transition-all duration-200 transform active:scale-95 shadow-xl flex items-center justify-center gap-3" href="https://wa.me/447955266077?text=I%20need%20emergency%20tyre%20assistance%20in%20Mossley" rel="noopener noreferrer" target="_blank">
+      <a className="w-full sm:w-auto px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-green-500 hover:bg-green-500 text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold transition-all duration-200 transform active:scale-95 shadow-xl flex items-center justify-center gap-3" href="https://wa.me/447955266077?text=I%20need%20emergency%20tyre%20assistance%20in%20Mossley" rel="noopener noreferrer" target="_blank">
       <MessageCircle className="h-6 w-6" />
                 WhatsApp Dispatch
               </a>
       </div>
+      <HeroCaptions className="text-center" />
       <div className="mt-8 flex items-center justify-center gap-6 text-gray-400 text-[14px] leading-[18px] tracking-[0.02em] font-semibold">
       <div className="flex items-center gap-1.5">
       <Timer className="text-secondary h-4 w-4" />
-      <span>Average arrival 30-45 mins</span>
+      <span>Average arrival 20–30 mins</span>
       </div>
       <div className="flex items-center gap-1.5">
       <ShieldCheck className="text-secondary h-4 w-4" />
@@ -361,7 +365,7 @@ export default function MossleyPage() {
       <div>
       <h3 className="text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold mb-1.5">How fast can you arrive at an emergency on the A635 or A670?</h3>
       <p className="text-gray-400 text-[15px] leading-[24px]">
-                    Our average arrival time across Mossley, Stalybridge, and Saddleworth sits at 30 to 45 minutes, depending on your precise elevation and weather conditions. We prioritize live roadway hazards.
+                    Our average arrival time across Mossley, Stalybridge, and Saddleworth sits at 20 to 30 minutes, depending on your precise elevation and weather conditions. We prioritize live roadway hazards.
                   </p>
       </div>
       </div>
@@ -404,38 +408,7 @@ export default function MossleyPage() {
       </div>
       </div>
       </section>
-      {/* 8. FINAL CTA PANEL */}
-      <section className="w-full bg-primary-dark py-24 px-4 sm:px-6">
-      <div className="max-w-4xl mx-auto rounded-3xl bg-gradient-to-b from-primary to-primary-dark border border-white/10 p-8 sm:p-14 text-center shadow-2xl relative overflow-hidden">
-      {/* Decorative radial glow */}
-      <div className="absolute -top-24 left-1/2 -translate-x-1/2 w-96 h-96 bg-secondary/10 rounded-full blur-3xl pointer-events-none"></div>
-      <div className="relative z-10">
-      <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary/20 text-secondary text-[14px] leading-[18px] tracking-[0.02em] font-semibold uppercase tracking-wider mb-6 border border-secondary/30">
-      <span className="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
-                24/7 Rapid Mobile Dispatch
-              </span>
-      <h2 className="font-heading text-[28px] leading-[34px] tracking-[-0.01em] font-extrabold md:text-[40px] md:leading-[48px] md:tracking-[-0.02em] md:font-extrabold text-white max-w-xl mx-auto mb-4">
-                Stuck with a Flat Tyre in Mossley Right Now?
-              </h2>
-      <p className="text-gray-300 text-[15px] leading-[24px] md:text-[18px] md:leading-[28px] max-w-xl mx-auto mb-8">
-                Do not risk rim damage or wait hours for a towing truck. Call our dedicated Mossley mobile dispatch unit for immediate roadside assistance.
-              </p>
-      <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-      <a className="w-full sm:w-auto px-10 py-5 rounded-full bg-secondary hover:bg-secondary-hover text-primary font-heading text-[20px] leading-[26px] font-bold transition-all duration-200 transform active:scale-95 shadow-2xl flex items-center justify-center gap-3 font-bold" href="tel:07955266077">
-      <PhoneCall className="h-6 w-6" fill="currentColor" strokeWidth={0} />
-                  Call 07955 266 077
-                </a>
-      <a className="w-full sm:w-auto px-8 py-5 rounded-full bg-primary hover:bg-primary-light text-white border border-white/20 font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold transition-all duration-200 transform active:scale-95 flex items-center justify-center gap-3" href="https://wa.me/447955266077?text=I%20need%20emergency%20tyre%20fitting%20in%20Mossley" rel="noopener noreferrer" target="_blank">
-      <MessageCircle className="h-5 w-5" />
-                  Message WhatsApp
-                </a>
-      </div>
-      <p className="mt-8 text-xs font-mono text-gray-500 uppercase tracking-widest">
-                DIRECT TYRE SOLUTIONS // MOSSLEY &amp; DISTRICT RAPID ROADSIDE CREW
-              </p>
-      </div>
-      </div>
-      </section>
+
       <LocationMap areaLabel="Mossley" />
     </main>
   );

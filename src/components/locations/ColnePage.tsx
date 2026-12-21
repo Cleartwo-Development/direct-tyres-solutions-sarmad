@@ -1,5 +1,7 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
-import { ArrowRight, ArrowUpRight, Check, CheckCircle2, ChevronDown, Disc, MapPin, MessageCircle, PhoneCall, Route, ShieldCheck, Star, Unlock, Wrench } from "lucide-react";
+import { ArrowRight, ArrowUpRight, CheckCircle2, ChevronDown, MapPin, MessageCircle, PhoneCall, Route, ShieldCheck, Star, Unlock, Wrench } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
 import HeroTeaserCard from "@/components/HeroTeaserCard";
 
@@ -9,18 +11,19 @@ export default function ColnePage() {
       <div className="flex flex-col w-full text-white">
       {/* 1. HERO SECTION: Diagonal Split (Dark Navy & Tactical Gold Border against Real Field Photo) */}
       <section className="relative w-full overflow-hidden bg-primary-dark">
-      <div className="max-w-[1280px] mx-auto min-h-[580px] lg:min-h-[640px] grid grid-cols-1 lg:grid-cols-12 relative">
+      <div className="max-w-[1280px] mx-auto md:min-h-[580px] lg:min-h-[640px] grid grid-cols-1 lg:grid-cols-12 relative">
       {/* Left Content Column (Navy Anchor) */}
       <div className="lg:col-span-7 flex flex-col justify-center px-4 sm:px-8 lg:px-12 py-12 lg:py-20 z-10">
       {/* Live Dispatch Pill Badge */}
       <div className="flex items-center gap-2 mb-6">
       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-accent text-white text-[11px] leading-[14px] tracking-[0.06em] font-bold shadow-md">
-      <span className="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
+      <span className="w-2 h-2 rounded-full bg-accent"></span>
                   LANCASHIRE RAPID DISPATCH EN ROUTE
                 </span>
-      <span className="text-gray-400 text-[11px] leading-[14px] tracking-[0.06em] font-bold hidden sm:inline-block">Avg ETA: 25-40 MIN</span>
+      <span className="text-gray-400 text-[11px] leading-[14px] tracking-[0.06em] font-bold hidden sm:inline-block">Avg ETA: 20–30 MIN</span>
       </div>
       {/* Oversized Headline */}
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Colne</DispatchBadge></div>
       <h1 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold sm:text-[46px] sm:leading-[52px] font-black text-white uppercase mb-4">
                 24/7 Mobile Tyre <br className="hidden sm:inline"/>
       Fitting in <span className="text-secondary">Colne</span>
@@ -31,15 +34,16 @@ export default function ColnePage() {
               </p>
       {/* CTA Cluster: Phone & WhatsApp Link */}
       <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 mb-8">
-      <a className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider font-extrabold shadow-xl hover:bg-secondary-hover transition-transform duration-150 active:scale-95 group" href="tel:07955266077">
+      <a className="inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider font-extrabold shadow-xl hover:bg-secondary-hover transition-transform duration-150 active:scale-95 group" href="tel:07955266077">
       <PhoneCall className="text-primary h-6 w-6 group-hover:animate-bounce" />
       <span>07955 266 077</span>
       </a>
-      <a className="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full bg-primary/80 text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold shadow-md hover:bg-primary transition duration-200" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
+      <a className="inline-flex items-center justify-center gap-2 px-6 py-3 sm:py-4 rounded-full bg-primary/80 text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold shadow-md hover:bg-primary transition duration-200" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
       <MessageCircle className="text-accent h-5 w-5" />
       <span>Send Location via WhatsApp</span>
       </a>
       </div>
+      <HeroCaptions />
       {/* Key Route Metadata Ticker */}
       <div className="grid grid-cols-3 gap-3 pt-6 border-t border-white/10 text-gray-400">
       <div>
@@ -442,50 +446,7 @@ export default function ColnePage() {
       </a>
       </div>
       </section>
-      {/* 9. FINAL CTA: Oversized Gold Circular Badge Ring & Primary Action */}
-      <section className="w-full py-20 px-4 sm:px-8 bg-primary-dark relative overflow-hidden border-t-2 border-secondary/40">
-      {/* Background Subtle Energy Radial */}
-      <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-      <div className="w-[600px] h-[600px] rounded-full bg-secondary/5 blur-3xl"></div>
-      </div>
-      <div className="max-w-[800px] mx-auto text-center relative z-10 flex flex-col items-center">
-      {/* Oversized Circular Graphic Ring Behind CTA */}
-      <div className="relative mb-8 flex items-center justify-center">
-      {/* Animated / Glowing Border Ring */}
-      <div className="absolute -inset-4 rounded-full border-2 border-dashed border-secondary/40 animate-[spin_20s_linear_infinite]"></div>
-      <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-primary/80 border-4 border-secondary flex flex-col items-center justify-center shadow-[0_0_30px_rgba(255,215,0,0.3)]">
-      <Disc className="text-secondary h-9 w-9 sm:h-12 w-12" />
-      <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold font-black text-white tracking-tighter uppercase">24 HR ON-SITE</span>
-      </div>
-      </div>
-      <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white font-black uppercase mb-4">
-              Need Urgent Mobile Tyre Fitting in Colne?
-            </h2>
-      <p className="text-[18px] leading-[28px] text-gray-400 max-w-xl mb-8">
-              Don’t wait hours for recovery on unlit A-roads or risk driving on damaged rims. Speak with our local Lancashire controller right now for guaranteed instant dispatch.
-            </p>
-      {/* Primary Action Button: Visible Click-to-Call */}
-      <a className="inline-flex items-center justify-center gap-4 px-10 py-5 rounded-full bg-secondary text-primary font-heading text-[20px] leading-[26px] font-bold uppercase font-black shadow-[0_10px_25px_-5px_rgba(0,0,0,0.5),0_0_20px_0_rgba(255,215,0,0.4)] hover:bg-secondary-hover transition-all duration-150 transform hover:scale-105 active:scale-95 mb-6" href="tel:07955266077">
-      <PhoneCall className="text-primary h-[30px] w-[30px]" />
-      <span>Call Dispatch: 07955 266 077</span>
-      </a>
-      {/* Dispatch Details Ticker */}
-      <div className="flex flex-wrap items-center justify-center gap-6 text-gray-400 text-[13px] leading-[18px]">
-      <span className="flex items-center gap-1.5">
-      <Check className="text-secondary h-[18px] w-[18px]" />
-                No Memberships Needed
-              </span>
-      <span className="flex items-center gap-1.5">
-      <Check className="text-secondary h-[18px] w-[18px]" />
-                Fixed Roadside Quotes
-              </span>
-      <span className="flex items-center gap-1.5">
-      <Check className="text-secondary h-[18px] w-[18px]" />
-                All Major Card Payments Accepted
-              </span>
-      </div>
-      </div>
-      </section>
+
       {/* Interactive Accordion Handler */}
       
       </div>

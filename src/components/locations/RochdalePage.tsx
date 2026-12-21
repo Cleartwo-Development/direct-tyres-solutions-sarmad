@@ -1,15 +1,8 @@
+import DispatchBadge from "@/components/conversion/DispatchBadge";
+import WhatsAppLink from "@/components/conversion/WhatsAppLink";
+import HeroCaptions from "@/components/conversion/HeroCaptions";
 import Image from "next/image";
-import Link from "next/link";
-import {
-  Star,
-  PhoneCall,
-  MapPin,
-  CheckCircle2,
-  ShieldCheck,
-  ChevronDown,
-  Search,
-  Radar,
-} from "lucide-react";
+import { Star, PhoneCall, MapPin, CheckCircle2, ChevronDown, Search, Radar } from "lucide-react";
 import LocationMapEmbed from "@/components/LocationMapEmbed";
 import HeroTeaserCard from "@/components/HeroTeaserCard";
 
@@ -50,28 +43,28 @@ export default function RochdalePage() {
                     <Star key={i} className="h-4 w-4" fill="currentColor" strokeWidth={0} />
                   ))}
                 </div>
-                <span className="text-sm font-bold text-white">4.9</span>
-                <span className="text-sm text-gray-300">(500+ Reviews)</span>
+                <span className="text-sm font-bold text-white">4.8</span>
+                <span className="text-sm text-gray-300">(244 Google Reviews)</span>
               </div>
             </div>
+            <div className="mb-4 flex"><DispatchBadge>Fitters on call now in Rochdale</DispatchBadge></div>
             <h1 className="font-heading uppercase text-[36px] leading-[44px] md:text-[56px] md:leading-[64px] text-white tracking-tight font-extrabold">
               24/7 Mobile Tyre Fitting in <span className="text-secondary">Rochdale</span>
             </h1>
             <p className="text-lg text-gray-300 max-w-2xl leading-relaxed">
-              Emergency roadside &amp; home driveway mobile tyre fitting across Rochdale &amp; M62 — 20–35 min arrival. Brand-new premium &amp; budget tyres mounted on-site with zero garage queues.
+              Emergency roadside &amp; home driveway mobile tyre fitting across Rochdale &amp; M62 — 20–30 min arrival. Brand-new premium &amp; budget tyres mounted on-site with zero garage queues.
             </p>
             <div className="w-full sm:w-auto flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
-              <a className="flex items-center justify-center gap-3 px-6 py-4 rounded-xl bg-secondary hover:bg-secondary-hover text-primary font-bold shadow-xl transition-all hover:scale-[1.02] active:scale-[0.98]" href="tel:07955266077">
-                <PhoneCall className="h-5 w-5 text-secondary" />
+              <a className="flex items-center justify-center gap-3 px-6 py-3 sm:py-4 rounded-xl bg-secondary hover:bg-secondary-hover text-primary font-bold shadow-xl transition-all hover:scale-[1.02] active:scale-[0.98]" href="tel:07955266077">
+                <PhoneCall className="h-5 w-5 text-primary" />
                 Call Now: 07955 266 077
               </a>
-              <Link className="flex items-center justify-center gap-2 px-6 py-4 rounded-xl bg-primary hover:bg-white/10 text-white font-bold shadow-sm transition-all hover:scale-[1.02]" href="#quick-quote">
-                Get a Quote
-              </Link>
+              <WhatsAppLink className="flex items-center justify-center gap-2 px-6 py-3 sm:py-4 rounded-xl bg-primary hover:bg-white/10 text-white font-bold shadow-sm transition-all hover:scale-[1.02]" />
             </div>
+            <HeroCaptions />
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-4 w-full text-gray-300">
               {[
-                ["20-35 Min ETA"],
+                ["20–30 Min ETA"],
                 ["All Wheel Specs"],
                 ["No Hidden Callouts"],
               ].map(([label]) => (
@@ -155,7 +148,7 @@ export default function RochdalePage() {
               Navigating Rochdale&rsquo;s Corridors, Incline Driveways &amp; M62 Commutes
             </h2>
             <p className="text-base text-gray-300 leading-relaxed">
-              From the bustling Rochdale town centre one-way system and congested Yorkshire Street to the demanding A58 corridor, our dispatch crew knows every local artery. Stranded on the steep foothill climbs toward Milnrow and Littleborough, or facing a sudden motorway blowout in M62 commuter traffic? We bypass central gridlocks using real-time dispatch telematics, reaching residential cul-de-sacs and highway hard shoulders safely within 20 to 35 minutes.
+              From the bustling Rochdale town centre one-way system and congested Yorkshire Street to the demanding A58 corridor, our dispatch crew knows every local artery. Stranded on the steep foothill climbs toward Milnrow and Littleborough, or facing a sudden motorway blowout in M62 commuter traffic? We bypass central gridlocks using real-time dispatch telematics, reaching residential cul-de-sacs and highway hard shoulders safely within 20 to 30 minutes.
             </p>
             <div className="p-4 rounded-2xl bg-primary shadow-sm mt-2">
               <div className="flex items-start gap-3">
@@ -219,14 +212,14 @@ export default function RochdalePage() {
               <h2 className="font-heading text-[30px] leading-[38px] text-white font-bold mt-1">How Direct Tyre Solutions Operates</h2>
             </div>
             <div className="flex items-center gap-2 px-4 py-2 rounded-2xl bg-white/10 text-white w-fit">
-              <span className="text-sm font-bold">Standard Rochdale ETA: 20–35 Minutes</span>
+              <span className="text-sm font-bold">Standard Rochdale ETA: 20–30 Minutes</span>
             </div>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
-              { n: "01", bg: "bg-primary text-secondary", title: "Call Or Enter Reg", body: "Dial our 24/7 dispatch desk on 07955 266 077 or submit your vehicle registration plate and your current Rochdale postcode or landmark.", note: "Instant Quote Confirmed" },
-              { n: "02", bg: "bg-secondary text-white", title: "Mobile Van Dispatched", body: "Our nearest fully stocked Mercedes Sprinter workshop heads directly to your roadside location, office car park, or home driveway within 20–35 minutes.", note: "Live GPS Link Provided" },
-              { n: "03", bg: "bg-primary text-secondary", title: "Fitted & Driven Away", body: "Your tyre is unmounted, replaced, laser-balanced, and torqued to manufacturer specs on-site. Pay by card, contactless, or fleet account only once complete.", note: "No Garage Queue" },
+              { n: "01", bg: "bg-secondary-hover text-white", title: "Call Or Enter Reg", body: "Dial our 24/7 dispatch desk on 07955 266 077 or submit your vehicle registration plate and your current Rochdale postcode or landmark.", note: "Instant Quote Confirmed" },
+              { n: "02", bg: "bg-secondary text-white", title: "Mobile Van Dispatched", body: "Our nearest fully stocked Mercedes Sprinter workshop heads directly to your roadside location, office car park, or home driveway within 20–30 minutes.", note: "Live GPS Link Provided" },
+              { n: "03", bg: "bg-secondary-hover text-white", title: "Fitted & Driven Away", body: "Your tyre is unmounted, replaced, laser-balanced, and torqued to manufacturer specs on-site. Pay by card, contactless, or fleet account only once complete.", note: "No Garage Queue" },
             ].map((s) => (
               <div key={s.n} className="flex flex-col gap-2 p-6 rounded-2xl bg-primary shadow-sm">
                 <div className={`h-12 w-12 rounded-xl ${s.bg} font-bold flex items-center justify-center`}>{s.n}</div>
@@ -371,41 +364,6 @@ export default function RochdalePage() {
             </div>
             <div className="lg:col-span-7">
               <LocationMapEmbed areaLabel="Rochdale" className="h-96" />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 9. CLOSING CTA */}
-      <section className="w-full bg-secondary py-16 md:py-20 px-4 md:px-6 lg:px-8 relative overflow-hidden">
-        <div className="max-w-7xl mx-auto relative z-10">
-          <div className="bg-primary text-white rounded-3xl p-8 md:p-12 shadow-2xl text-center flex flex-col items-center gap-6">
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/15 text-secondary text-[11px] font-bold uppercase tracking-widest">
-              <MapPin className="h-4 w-4" />
-              <span>Immediate Roadside &amp; Driveway Attendance</span>
-            </div>
-            <h2 className="font-heading text-[30px] leading-[38px] sm:text-[40px] sm:leading-[48px] text-white tracking-tight max-w-4xl font-extrabold">
-              Stuck with a tyre in Rochdale? We&rsquo;re on our way.
-            </h2>
-            <p className="text-lg text-white/70 max-w-2xl">
-              Do not wait hours for a recovery lorry or crawl on a dangerous rim. Direct Tyre Solutions dispatches right to your coordinates with the correct replacement.
-            </p>
-            <div className="flex flex-col sm:flex-row items-center gap-4 pt-2">
-              <a className="flex items-center gap-3 px-8 py-4 rounded-xl bg-secondary hover:bg-secondary-hover text-primary font-bold shadow-2xl transition-all hover:scale-105 active:scale-95" href="tel:07955266077">
-                <PhoneCall className="h-6 w-6 text-secondary" />
-                <span>Call Now: 07955 266 077</span>
-              </a>
-              <a className="px-8 py-4 rounded-xl bg-white/15 hover:bg-white/25 text-white font-semibold transition-all" href="#quick-quote">
-                Request Price Estimate
-              </a>
-            </div>
-            <div className="flex flex-wrap justify-center items-center gap-6 pt-4 text-sm text-secondary-hover">
-              <span className="flex items-center gap-1.5">
-                <ShieldCheck className="h-[18px] w-[18px] text-secondary" /> 24/7 All-Weather Callouts
-              </span>
-              <span className="flex items-center gap-1.5">
-                <CheckCircle2 className="h-[18px] w-[18px] text-secondary" /> Pay After Fitting
-              </span>
             </div>
           </div>
         </div>

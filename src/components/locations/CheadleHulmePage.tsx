@@ -1,3 +1,5 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
 import { AlertTriangle, ArrowRight, Clock, CreditCard, Gauge, HelpCircle, MapPin, MessageCircle, Navigation, PhoneCall, Route, Shield, ShieldCheck } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
@@ -7,7 +9,7 @@ export default function CheadleHulmePage() {
   return (
     <main className="w-full pt-20 bg-primary-dark">
       {/* HERO SECTION */}
-      <section className="relative w-full min-h-[580px] lg:min-h-[640px] flex items-center justify-center bg-primary-dark overflow-hidden">
+      <section className="relative w-full md:min-h-[580px] lg:min-h-[640px] flex items-center justify-center bg-primary-dark overflow-hidden">
       <div className="absolute inset-0 w-full h-full bg-cover bg-center" style={{ backgroundImage: "url('/hero-section-images-936x527.webp')" }}></div>
       {/* Scrim & Gradient Overlays */}
       <div className="absolute inset-0 bg-primary-dark/80 backdrop-brightness-75"></div>
@@ -15,29 +17,31 @@ export default function CheadleHulmePage() {
       <div className="relative z-10 max-w-5xl mx-auto px-margin-mobile lg:px-margin text-center py-space-xl flex flex-col items-center">
       {/* Status Badge */}
       <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/90 text-white shadow-md mb-6">
-      <span className="inline-block w-2.5 h-2.5 rounded-full bg-secondary animate-pulse"></span>
+      <span className="inline-block w-2.5 h-2.5 rounded-full bg-secondary"></span>
       <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider text-white">Live Emergency Dispatch: Cheshire &amp; A34 Corridor</span>
       </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Cheadle Hulme</DispatchBadge></div>
       <h1 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold lg:text-[56px] lg:leading-[64px] lg:tracking-[-0.02em] lg:font-black text-white mb-4 max-w-4xl drop-shadow-lg">
               24/7 Mobile Tyre Fitting in <span className="text-secondary">Cheadle Hulme</span>
             </h1>
       <p className="text-[18px] leading-[28px] text-white/90 max-w-2xl mx-auto mb-8 font-normal">
-              Immediate roadside tyre replacement across A34 Junction 19 (Tabley Interchange), A555, and rural M60 connectors. Vans fully stocked and mobile within 25–40 minutes.
+              Immediate roadside tyre replacement across A34 Junction 19 (Tabley Interchange), A555, and rural M60 connectors. Vans fully stocked and mobile within 20–30 minutes.
             </p>
       {/* CTA Cluster */}
       <div className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto">
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase hover:bg-secondary transition-all duration-200 shadow-xl active:scale-95 group" href="tel:07955266077">
+      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase hover:bg-secondary transition-all duration-200 shadow-xl active:scale-95 group" href="tel:07955266077">
       <PhoneCall className="text-primary group-hover:animate-bounce h-5 w-5" fill="currentColor" strokeWidth={0} />
                 Call 07955 266 077
               </a>
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-primary/80 text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold hover:bg-primary transition-all duration-200 shadow-lg active:scale-95 backdrop-blur-md" href="https://wa.me/447955266077?text=I%20need%20urgent%20mobile%20tyre%20assistance%20in%20Knutsford" rel="noopener noreferrer" target="_blank">
+      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-primary/80 text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold hover:bg-primary transition-all duration-200 shadow-lg active:scale-95 backdrop-blur-md" href="https://wa.me/447955266077?text=I%20need%20urgent%20mobile%20tyre%20assistance%20in%20Knutsford" rel="noopener noreferrer" target="_blank">
       <MessageCircle className="text-secondary h-5 w-5" />
                 WhatsApp Dispatch
               </a>
       </div>
+      <HeroCaptions className="text-center" />
       {/* Live Reassurance Metrics */}
       <div className="mt-8 flex flex-wrap items-center justify-center gap-6 text-gray-400 text-[14px] leading-[18px] tracking-[0.02em] font-semibold">
-      <span className="flex items-center gap-1.5"><Clock className="text-secondary h-[14px] w-[14px]" /> Average ETA: 25-40 Mins</span>
+      <span className="flex items-center gap-1.5"><Clock className="text-secondary h-[14px] w-[14px]" /> Average ETA: 20–30 Mins</span>
       <span className="flex items-center gap-1.5"><ShieldCheck className="text-secondary h-[14px] w-[14px]" /> All Major Sizes Carried</span>
       <span className="flex items-center gap-1.5"><CreditCard className="text-secondary h-[14px] w-[14px]" /> Contactless Roadside Payment</span>
       </div>
@@ -51,7 +55,7 @@ export default function CheadleHulmePage() {
       {/* Stat 1 */}
       <div className="bg-primary/60 backdrop-blur-md p-5 rounded-2xl flex flex-col justify-center shadow-sm">
       <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider text-gray-400">Rapid Dispatch</span>
-      <span className="font-heading text-[30px] leading-[38px] font-bold text-secondary mt-1">25-40 Mins</span>
+      <span className="font-heading text-[30px] leading-[38px] font-bold text-secondary mt-1">20–30 Mins</span>
       <span className="text-[13px] leading-[18px] text-white/75 mt-0.5">Average Cheadle Hulme Arrival</span>
       </div>
       {/* Stat 2 */}
@@ -252,7 +256,7 @@ export default function CheadleHulmePage() {
       <h2 className="font-heading text-[30px] leading-[38px] font-bold text-white mt-1">Cheadle Hulme &amp; Cheshire Coverage Corridors</h2>
       </div>
       <div className="flex items-center gap-2">
-      <span className="w-3 h-3 rounded-full bg-secondary animate-pulse"></span>
+      <span className="w-3 h-3 rounded-full bg-secondary"></span>
       <span className="text-[14px] leading-[18px] tracking-[0.02em] font-semibold text-white font-semibold">Immediate Dispatch Active</span>
       </div>
       </div>
@@ -391,7 +395,7 @@ export default function CheadleHulmePage() {
                   How fast can a mobile van reach A34 Junction 19?
                 </h3>
       <p className="text-[15px] leading-[24px] text-white/80 pl-7">
-                  Our strategic positioning in Cheshire allows our rapid mobile vans to reach the A34 J19 Tabley roundabout and adjoining slips in an average of 25 to 40 minutes, depending on active highway conditions.
+                  Our strategic positioning in Cheshire allows our rapid mobile vans to reach the A34 J19 Tabley roundabout and adjoining slips in an average of 20 to 30 minutes, depending on active highway conditions.
                 </p>
       </div>
       {/* FAQ 2 */}
@@ -427,30 +431,7 @@ export default function CheadleHulmePage() {
       </div>
       </div>
       </section>
-      {/* FINAL CTA (FULL-WIDTH FLAT BAR) */}
-      <section className="w-full bg-primary/80 py-16">
-      <div className="max-w-7xl mx-auto px-margin-mobile lg:px-margin">
-      <div className="flex flex-col lg:flex-row items-center justify-between gap-8 text-center lg:text-left">
-      <div>
-      <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-widest text-secondary mb-2 block">Cheshire Emergency Dispatch</span>
-      <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white">Need a Mobile Tyre Unit in Cheadle Hulme Now?</h2>
-      <p className="text-[15px] leading-[24px] text-white/85 mt-2 max-w-xl">
-                  Avg 25–40 min dispatch • A34, A555, M60, A34 coverage • All tyre brands and sizes in stock for immediate on-site fitting.
-                </p>
-      </div>
-      <div className="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase hover:bg-secondary transition-all duration-200 shadow-xl active:scale-95 group" href="tel:07955266077">
-      <PhoneCall className="text-primary group-hover:animate-bounce h-5 w-5" fill="currentColor" strokeWidth={0} />
-                  Call 07955 266 077
-                </a>
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-primary text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold hover:bg-primary transition-all duration-200 shadow-lg active:scale-95" href="https://wa.me/447955266077?text=I%20need%20urgent%20mobile%20tyre%20assistance%20in%20Knutsford" rel="noopener noreferrer" target="_blank">
-      <MessageCircle className="text-secondary h-5 w-5" />
-                  WhatsApp Dispatch
-                </a>
-      </div>
-      </div>
-      </div>
-      </section>
+
       <LocationMap areaLabel="Cheadle Hulme" />
     </main>
   );

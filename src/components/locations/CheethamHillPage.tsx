@@ -1,5 +1,7 @@
+import DispatchBadge from "@/components/conversion/DispatchBadge";
+import WhatsAppLink from "@/components/conversion/WhatsAppLink";
+import HeroCaptions from "@/components/conversion/HeroCaptions";
 import Image from "next/image";
-import Link from "next/link";
 import {
   Star,
   PhoneCall,
@@ -45,29 +47,26 @@ export default function CheethamHillPage() {
             </span>
             <span className="text-[11px] font-bold uppercase tracking-widest text-secondary">Cheetham Hill Response Hub Active</span>
             <span className="text-secondary-hover">&bull;</span>
-            <span className="text-xs text-white">Est. 20–35 Min ETA</span>
+            <span className="text-xs text-white">Est. 20–30 Min ETA</span>
           </div>
+          <div className="mb-4 flex"><DispatchBadge>Fitters on call now in Cheetham Hill</DispatchBadge></div>
           <h1 className="font-heading uppercase text-[36px] leading-[44px] md:text-[56px] md:leading-[64px] tracking-[-0.02em] md:tracking-[-0.03em] font-extrabold max-w-4xl text-white">
             24/7 Mobile Tyre Fitting in <span className="text-secondary-hover">Cheetham Hill</span>
           </h1>
           <p className="mt-5 text-lg text-white/70 max-w-2xl leading-relaxed">
-            Emergency roadside &amp; residential driveway tyre fitting dispatched across Cheetham Hill — 20–35 min arrival.
+            Emergency roadside &amp; residential driveway tyre fitting dispatched across Cheetham Hill — 20–30 min arrival.
           </p>
-          <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4 w-full max-w-md">
+          <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4 w-full max-w-xl">
             <a
-              className="w-full sm:w-auto flex items-center justify-center gap-3 px-8 py-4 rounded-xl bg-secondary hover:bg-secondary-hover text-primary font-bold shadow-[0_8px_24px_rgba(27,97,255,0.4)] transition-all hover:scale-105 active:scale-95"
+              className="w-full sm:w-auto flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-xl bg-secondary hover:bg-secondary-hover text-primary font-bold shadow-[0_8px_24px_rgba(27,97,255,0.4)] transition-all hover:scale-105 active:scale-95"
               href="tel:07955266077"
             >
-              <PhoneCall className="h-[22px] w-[22px] text-secondary" fill="currentColor" strokeWidth={0} />
+              <PhoneCall className="h-[22px] w-[22px] text-primary" fill="currentColor" strokeWidth={0} />
               <span>Call Now: 07955 266 077</span>
             </a>
-            <Link
-              className="w-full sm:w-auto flex items-center justify-center px-8 py-4 rounded-xl bg-white/15 hover:bg-white/25 text-white font-semibold backdrop-blur-md transition-all"
-              href="/#contact"
-            >
-              Get a Quote
-            </Link>
+            <WhatsAppLink className="w-full sm:w-auto flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-xl bg-white/15 hover:bg-white/25 text-white font-semibold backdrop-blur-md transition-all" />
           </div>
+          <HeroCaptions className="text-center" />
           <div className="mt-12 inline-flex items-center gap-4 px-6 py-3.5 rounded-2xl bg-primary/60 border border-white/10 text-white shadow-2xl">
             <div className="flex items-center gap-1 text-white">
               {stars.map((i) => (
@@ -76,10 +75,10 @@ export default function CheethamHillPage() {
             </div>
             <div className="h-6 w-px bg-white/10" />
             <div className="flex items-baseline gap-1.5">
-              <span className="text-[22px] leading-[28px] font-bold text-white">4.9</span>
+              <span className="text-[22px] leading-[28px] font-bold text-white">4.8</span>
               <span className="text-sm text-gray-300">/ 5.0</span>
             </div>
-            <span className="text-sm font-bold text-secondary-hover">500+ Reviews</span>
+            <span className="text-sm font-bold text-secondary-hover">244 Google Reviews</span>
           </div>
         </div>
       </section>
@@ -99,11 +98,11 @@ export default function CheethamHillPage() {
                 Why Cheetham Hill Drivers Trust Our Rapid Mobile Fleet
               </h2>
               <p className="text-base text-gray-300 leading-relaxed">
-                Navigating Cheetham Hill requires hyper-local expertise. Whether you face an unexpected puncture along the bustling wholesale district of Cheetham Hill Road (A665), need rapid driveway puncture repairs without waiting in queues across dense terraced streets, or suffer a blowout in tight commercial loading bays, Direct Tyre Solutions is stationed nearby. Stranded with evening flat tyres near Manchester Fort Shopping Park? Our equipped mobile workshop reaches you within 20–35 minutes, mounting, precision-balancing, and fitting certified tyres straight to your vehicle so your day never stalls.
+                Navigating Cheetham Hill requires hyper-local expertise. Whether you face an unexpected puncture along the bustling wholesale district of Cheetham Hill Road (A665), need rapid driveway puncture repairs without waiting in queues across dense terraced streets, or suffer a blowout in tight commercial loading bays, Direct Tyre Solutions is stationed nearby. Stranded with evening flat tyres near Manchester Fort Shopping Park? Our equipped mobile workshop reaches you within 20–30 minutes, mounting, precision-balancing, and fitting certified tyres straight to your vehicle so your day never stalls.
               </p>
               <div className="grid grid-cols-3 gap-4 pt-1">
                 {[
-                  ["20-35m", "Average Arrival", "text-secondary-hover"],
+                  ["20–30m", "Average Arrival", "text-secondary-hover"],
                   ["A665", "Direct Arterial Route", "text-white"],
                   ["365 Days", "Zero Downtime", "text-secondary"],
                 ].map(([v, l, c]) => (
@@ -194,7 +193,7 @@ export default function CheethamHillPage() {
                 <span className="w-12 h-12 rounded-xl bg-secondary flex items-center justify-center text-primary"><Zap className="h-6 w-6" /></span>
               </div>
               <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-white/10 text-secondary w-fit mb-3">
-                <span className="text-[11px] font-bold uppercase">20–35 Min Window</span>
+                <span className="text-[11px] font-bold uppercase">20–30 Min Window</span>
               </div>
               <h3 className="font-heading text-[22px] leading-[28px] font-bold text-white">Local Van Dispatched</h3>
               <p className="mt-2 text-sm text-white leading-relaxed">Our nearest mobile fitting van routes directly to your vehicle with the exact tyre dimensions and industrial tools on board.</p>
@@ -313,7 +312,7 @@ export default function CheethamHillPage() {
           </div>
           <div className="flex flex-col gap-4">
             {[
-              { q: "How do your vans navigate heavy traffic along Cheetham Hill Road (A665)?", a: "Our local mobile tyre vans are strategically stationed around north Manchester junctions. Rather than dispatching from distant depots, our units use real-time GPS routing to bypass bottlenecks along the A665 wholesale corridor, ensuring we consistently meet our 20–35 minute target." },
+              { q: "How do your vans navigate heavy traffic along Cheetham Hill Road (A665)?", a: "Our local mobile tyre vans are strategically stationed around north Manchester junctions. Rather than dispatching from distant depots, our units use real-time GPS routing to bypass bottlenecks along the A665 wholesale corridor, ensuring we consistently meet our 20–30 minute target." },
               { q: "Can your mobile workshops access tight terraced streets in Cheetham Hill?", a: "Yes. Our Mercedes Sprinter mobile units are engineered specifically for urban versatility. We safely operate on narrow residential avenues, tight rear alleyways, and restricted parallel parking bays with full roadside safety beacons and cones deployed." },
               { q: "Do you operate late at night or during bank holidays in Cheetham Hill?", a: "Direct Tyre Solutions operates 24 hours a day, 365 days a year. Whether you need emergency assistance at 2:00 AM outside Manchester Fort or on a Sunday bank holiday, our active dispatch hotline is staffed continuously." },
               { q: "How do I make payment when the technician finishes fitting?", a: "Every technician carries an encrypted contactless card terminal accepting Apple Pay, Google Pay, Visa, Mastercard, and American Express. Commercial fleet invoicing can also be arranged upon pre-approval." },
@@ -361,40 +360,6 @@ export default function CheethamHillPage() {
             </div>
             <div className="lg:col-span-7">
               <LocationMapEmbed areaLabel="Cheetham Hill" className="aspect-[16/10] h-auto" />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 10. CLOSING CTA */}
-      <section className="w-full py-16 md:py-20 bg-secondary relative overflow-hidden">
-        <div className="relative z-10 max-w-7xl mx-auto px-4 md:px-6 lg:px-8 text-center flex flex-col items-center">
-          <div className="bg-primary text-white rounded-3xl p-8 md:p-12 shadow-2xl flex flex-col items-center">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-secondary mb-4">
-              <Zap className="h-4 w-4" />
-              <span className="text-[11px] font-bold uppercase tracking-wider">Rapid Mobilisation Guaranteed</span>
-            </div>
-            <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white max-w-3xl">
-              Stuck with a tyre in Cheetham Hill? We&rsquo;re on our way.
-            </h2>
-            <p className="mt-4 text-lg text-white max-w-xl">
-              Roadside blowout, puncture, or replacement on your driveway — call our 24/7 dispatch desk right now.
-            </p>
-            <div className="mt-8 flex flex-col sm:flex-row items-center gap-4">
-              <a
-                className="flex items-center justify-center gap-3 px-10 py-5 rounded-2xl bg-secondary hover:bg-secondary-hover text-primary text-lg font-bold shadow-[0_10px_28px_rgba(27,97,255,0.45)] transition-all hover:scale-105 active:scale-95"
-                href="tel:07955266077"
-              >
-                <PhoneCall className="h-[26px] w-[26px] text-secondary" fill="currentColor" strokeWidth={0} />
-                <span>Call Now: 07955 266 077</span>
-              </a>
-            </div>
-            <div className="mt-6 flex flex-wrap items-center justify-center gap-6 text-secondary-hover text-sm">
-              {["No Tow Truck Fees", "Fitted On Location", "24/7 Availability"].map((t) => (
-                <span key={t} className="flex items-center gap-1.5">
-                  <CheckCircle2 className="h-[18px] w-[18px] text-secondary" /> {t}
-                </span>
-              ))}
             </div>
           </div>
         </div>

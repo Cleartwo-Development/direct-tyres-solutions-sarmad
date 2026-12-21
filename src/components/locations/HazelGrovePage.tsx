@@ -1,3 +1,5 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
 import { Car, ChevronDown, KeyRound, MapPin, MessageCircle, Navigation, PhoneCall, ShieldCheck, Wrench } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
@@ -12,25 +14,27 @@ export default function HazelGrovePage() {
       <div className="absolute inset-0 bg-primary-dark/85"></div>
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 flex flex-col items-center text-center">
       <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-accent/20 text-gray-300 text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase mb-6 backdrop-blur-md">
-      <span className="inline-block w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
-              Cheshire Rapid Dispatch • Average 25-45 Min Response
+      <span className="inline-block w-2 h-2 rounded-full bg-secondary"></span>
+              Cheshire Rapid Dispatch • Average 20–30 Min Response
             </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Hazel Grove</DispatchBadge></div>
       <h1 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white font-extrabold max-w-4xl mb-6">
               24/7 Mobile Tyre Fitting in <span className="text-secondary">Hazel Grove</span>
             </h1>
       <p className="text-[18px] leading-[28px] text-gray-400 max-w-2xl mb-10">
               Stranded on the Silk Road (A6), stuck in a town centre retail park, or flat on your residential driveway? Our dedicated Cheshire response units bring the tyre shop straight to your location.
             </p>
-      <div className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full max-w-md">
-      <a className="w-full sm:w-auto flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-secondary text-primary text-[14px] leading-[18px] tracking-[0.02em] font-semibold uppercase tracking-wider font-bold transition-all duration-150 hover:bg-secondary hover:scale-105 active:scale-95 shadow-xl shadow-primary-container/10" href="tel:07955266077">
+      <div className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full max-w-xl">
+      <a className="w-full sm:w-auto flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary text-primary text-[14px] leading-[18px] tracking-[0.02em] font-semibold uppercase tracking-wider font-bold transition-all duration-150 hover:bg-secondary hover:scale-105 active:scale-95 shadow-xl shadow-primary-container/10" href="tel:07955266077">
       <PhoneCall className="text-primary h-5 w-5" fill="currentColor" strokeWidth={0} />
                 Call 07955 266 077
               </a>
-      <a className="w-full sm:w-auto flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-primary/80 text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold uppercase tracking-wider font-semibold transition-all duration-150 hover:bg-primary backdrop-blur-md" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
+      <a className="w-full sm:w-auto flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-primary/80 text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold uppercase tracking-wider font-semibold transition-all duration-150 hover:bg-primary backdrop-blur-md" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
       <MessageCircle className="text-white h-5 w-5" />
                 WhatsApp Dispatch
               </a>
       </div>
+      <HeroCaptions className="text-center" />
       {/* Quick Trust Indicators */}
       <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-14 pt-8 border-t border-white/10 w-full max-w-3xl">
       <div className="text-left">
@@ -345,28 +349,7 @@ export default function HazelGrovePage() {
       </div>
       </div>
       </section>
-      {/* BAND 8: FINAL CTA (SOLID FLAT GOLD BAND) */}
-      <section className="w-full bg-secondary text-primary-dark py-16 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left">
-      <div>
-      <span className="text-xs uppercase font-extrabold tracking-widest bg-primary-dark text-secondary px-3 py-1 rounded-full inline-block mb-3">
-                Immediate Hazel Grove Dispatch
-              </span>
-      <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-primary-dark font-black">
-                Stranded with a Flat Tyre in Hazel Grove?
-              </h2>
-      <p className="text-[18px] leading-[28px] text-primary-dark/80 max-w-xl mt-2 font-medium">
-                Call our Cheshire control desk now. Our fitted vans are active 24/7 across the A6, A555, and surrounding villages.
-              </p>
-      </div>
-      <div className="flex flex-col sm:flex-row items-center gap-4 shrink-0">
-      <a className="flex items-center gap-3 px-8 py-5 rounded-full bg-primary-dark text-secondary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase font-bold transition-all duration-150 hover:bg-primary-dark hover:scale-105 active:scale-95 shadow-2xl" href="tel:07955266077">
-      <PhoneCall className="text-secondary h-5 w-5" fill="currentColor" strokeWidth={0} />
-                Call 07955 266 077
-              </a>
-      </div>
-      </div>
-      </section>
+
       <LocationMap areaLabel="Hazel Grove" />
     </main>
   );

@@ -1,3 +1,5 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
 import { ArrowRight, Building2, Car, Clock, KeyRound, MapPin, MessageCircle, Navigation, PhoneCall, TrafficCone, Wrench, Zap } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
@@ -15,35 +17,37 @@ export default function WarringtonPage() {
       <div className="lg:col-span-7 flex flex-col justify-center space-y-space-md z-10">
       <div className="flex items-center gap-space-sm flex-wrap">
       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] leading-[14px] tracking-[0.06em] font-bold bg-accent/20 text-accent border border-accent/40">
-      <span className="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
+      <span className="w-2 h-2 rounded-full bg-accent"></span>
                     24/7 Warrington Dispatch Active
                   </span>
       <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full text-[11px] leading-[14px] tracking-[0.06em] font-bold bg-primary/80 text-gray-400">
       <Zap className="h-[14px] w-[14px]" />
-                    Average ETA: 25-45 Mins
+                    Average ETA: 20–30 Mins
                   </span>
       </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Warrington</DispatchBadge></div>
       <h1 className="font-heading text-[36px] leading-[42px] tracking-[-0.01em] font-black md:text-[56px] md:leading-[64px] md:tracking-[-0.02em] md:font-black text-white uppercase font-black leading-none">
                   24/7 Mobile Tyre Fitting in <span className="text-secondary">Warrington</span>
       </h1>
       <p className="text-[15px] leading-[24px] md:text-[18px] md:leading-[28px] text-gray-400 max-w-2xl">
-                  Rapid roadside, apartment car park, and workplace mobile tyre fitting across Warrington, Regent Road corridor, Warrington town centre, and M6. 25-45 minute average response.
+                  Rapid roadside, apartment car park, and workplace mobile tyre fitting across Warrington, Regent Road corridor, Warrington town centre, and M6. 20–30 minute average response.
                 </p>
       {/* CTAs */}
       <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-space-md pt-space-xs">
-      <a className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider font-bold transition hover:bg-secondary-hover active:scale-95 shadow-lg shadow-primary-container/20" href="tel:07955266077">
+      <a className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider font-bold transition hover:bg-secondary-hover active:scale-95 shadow-lg shadow-primary-container/20" href="tel:07955266077">
       <PhoneCall className="font-bold text-[20px] leading-[26px] font-bold h-5 w-5" />
       <span>Call 07955 266 077</span>
       </a>
-      <a className="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full bg-primary/60 text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold uppercase tracking-wider border border-white/10 hover:bg-primary hover:border-white/30 active:scale-95 transition" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
+      <a className="inline-flex items-center justify-center gap-2 px-6 py-3 sm:py-4 rounded-full bg-primary/60 text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold uppercase tracking-wider border border-white/10 hover:bg-primary hover:border-white/30 active:scale-95 transition" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
       <MessageCircle className="text-gray-400 h-5 w-5" />
       <span>WhatsApp Dispatch</span>
       </a>
       </div>
+      <HeroCaptions />
       {/* Quick Metrics Bar */}
       <div className="grid grid-cols-3 gap-space-sm pt-space-md max-w-xl border-t border-white/10">
       <div>
-      <div className="font-heading text-[20px] leading-[26px] font-bold text-secondary font-black">25-45m</div>
+      <div className="font-heading text-[20px] leading-[26px] font-bold text-secondary font-black">20–30m</div>
       <div className="text-[13px] leading-[18px] text-gray-400">Urban Response</div>
       </div>
       <div>
@@ -337,7 +341,7 @@ export default function WarringtonPage() {
                   3
                 </div>
       <div className="rounded-xl p-space-md bg-primary/60 border border-white/10 w-full hover:border-white/20 transition">
-      <h3 className="font-heading text-[20px] leading-[26px] font-bold text-white font-bold mb-1">Mobile Unit Dispatched (25-45m ETA)</h3>
+      <h3 className="font-heading text-[20px] leading-[26px] font-bold text-white font-bold mb-1">Mobile Unit Dispatched (20–30m ETA)</h3>
       <p className="text-[15px] leading-[24px] text-gray-400">
                     Our nearest Warrington mobile response van routes directly to you. Real-time updates provided via phone or SMS while en route.
                   </p>
@@ -524,34 +528,7 @@ export default function WarringtonPage() {
       </div>
       </div>
       </section>
-      {/* SECTION 9: FINAL CTA BANNER (Solid flat gold bar #ffd700) */}
-      <section className="w-full bg-secondary text-primary-dark py-space-lg md:py-space-xl">
-      <div className="max-w-7xl mx-auto px-margin-mobile md:px-margin">
-      <div className="flex flex-col lg:flex-row items-center justify-between gap-space-md text-center lg:text-left">
-      <div className="space-y-1">
-      <span className="inline-block px-3 py-1 rounded-full bg-primary-dark text-secondary text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase font-black tracking-widest mb-1">
-                  24/7 Warrington Dispatch Line
-                </span>
-      <h2 className="font-heading text-[28px] leading-[34px] tracking-[-0.01em] font-extrabold md:text-[40px] md:leading-[48px] md:tracking-[-0.02em] md:font-extrabold font-black uppercase text-primary-dark">
-                  Need Emergency Tyre Fitting in Warrington Right Now?
-                </h2>
-      <p className="text-[15px] leading-[24px] md:text-[18px] md:leading-[28px] text-primary-dark/80 max-w-xl font-semibold">
-                  Vans en route across Regent Road, Warrington town centre, and M6. Immediate telephone dispatch with fixed quote.
-                </p>
-      </div>
-      <div className="flex flex-col sm:flex-row items-center gap-space-sm shrink-0">
-      <a className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-primary-dark text-secondary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider font-black hover:bg-primary-dark active:scale-95 transition shadow-xl" href="tel:07955266077">
-      <PhoneCall className="text-[20px] leading-[26px] font-bold h-5 w-5" />
-      <span>Call 07955 266 077</span>
-      </a>
-      <a className="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full bg-primary-dark/10 text-primary-dark border border-primary-dark/30 text-[14px] leading-[18px] tracking-[0.02em] font-semibold uppercase tracking-wider font-bold hover:bg-primary-dark/20 active:scale-95 transition" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
-      <MessageCircle className="h-5 w-5" />
-      <span>WhatsApp</span>
-      </a>
-      </div>
-      </div>
-      </div>
-      </section>
+
       </div>
       <LocationMap areaLabel="Warrington" />
     </main>

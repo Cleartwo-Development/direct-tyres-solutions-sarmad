@@ -1,5 +1,7 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
-import { Check, Clock, Disc, HelpCircle, Home, KeyRound, MapPin, MessageCircle, PhoneCall, RefreshCw, Route, ShieldCheck, Signpost, Timer, Wrench, Zap } from "lucide-react";
+import { Check, Clock, HelpCircle, Home, KeyRound, MapPin, MessageCircle, PhoneCall, RefreshCw, Route, ShieldCheck, Signpost, Timer, Wrench, Zap } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
 import HeroTeaserCard from "@/components/HeroTeaserCard";
 
@@ -12,14 +14,15 @@ export default function DroylsdenPage() {
       <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: "url('/hero-section-images-936x527.webp')" }}></div>
       <div className="absolute inset-0 bg-gradient-to-r from-primary-dark via-primary-dark/90 to-primary-dark/60"></div>
       <div className="absolute inset-0 bg-primary-dark/40 backdrop-blur-[2px]"></div>
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-12 sm:pt-24 sm:pb-20 flex flex-col justify-between min-h-[620px]">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-12 sm:pt-24 sm:pb-20 flex flex-col justify-between md:min-h-[620px]">
       <div className="max-w-3xl space-y-6">
       {/* Urgent Status Badge */}
       <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-accent/20 text-accent backdrop-blur-md">
-      <span className="inline-block w-2.5 h-2.5 rounded-full bg-secondary animate-pulse"></span>
+      <span className="inline-block w-2.5 h-2.5 rounded-full bg-secondary"></span>
       <span className="text-[14px] leading-[18px] tracking-[0.02em] font-semibold uppercase tracking-wider text-gray-300">Live Rapid Response Units Active in Droylsden</span>
       </div>
       {/* H1 Heading */}
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Droylsden</DispatchBadge></div>
       <h1 className="font-heading text-[56px] leading-[64px] tracking-[-0.02em] font-black text-white font-black leading-none drop-shadow-sm">
                 24/7 Mobile Tyre Fitting in <span className="text-secondary">Droylsden</span>
               </h1>
@@ -29,15 +32,16 @@ export default function DroylsdenPage() {
               </p>
       {/* CTA Cluster */}
       <div className="flex flex-wrap items-center gap-4 pt-2">
-      <a className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-secondary hover:bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider transition-all duration-150 transform active:scale-95 shadow-xl hover:shadow-primary-container/20" href="tel:07955266077">
+      <a className="inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary hover:bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider transition-all duration-150 transform active:scale-95 shadow-xl hover:shadow-primary-container/20" href="tel:07955266077">
       <PhoneCall className="h-5 w-5" fill="currentColor" strokeWidth={0} />
       <span>Call 07955 266 077</span>
       </a>
-      <a className="inline-flex items-center justify-center gap-3 px-7 py-4 rounded-full bg-primary/80 hover:bg-primary text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold transition-all duration-150 backdrop-blur-md" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
+      <a className="inline-flex items-center justify-center gap-3 px-6 sm:px-7 py-3 sm:py-4 rounded-full bg-primary/80 hover:bg-primary text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold transition-all duration-150 backdrop-blur-md" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
       <MessageCircle className="text-accent h-5 w-5" />
       <span>WhatsApp Dispatch</span>
       </a>
       </div>
+      <HeroCaptions />
       </div>
       {/* Hero 3-Stat Strip */}
       <div className="mt-12 sm:mt-16 pt-8 bg-primary/60 backdrop-blur-md rounded-2xl p-6">
@@ -47,7 +51,7 @@ export default function DroylsdenPage() {
       <Timer className="h-5 w-5" fill="currentColor" strokeWidth={0} />
       </div>
       <div>
-      <div className="font-heading text-[30px] leading-[38px] font-bold text-white tracking-tight">20-35 Min</div>
+      <div className="font-heading text-[30px] leading-[38px] font-bold text-white tracking-tight">20–30 Min</div>
       <div className="text-[13px] leading-[18px] text-gray-400">Average Arrival across Droylsden</div>
       </div>
       </div>
@@ -556,30 +560,7 @@ export default function DroylsdenPage() {
       </div>
       </div>
       </section>
-      {/* FINAL CTA: SLIM FLAT GOLD BAR */}
-      <section className="w-full bg-secondary py-6 px-4 sm:px-6 lg:px-8 shadow-2xl">
-      <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
-      <div className="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
-      <div className="w-12 h-12 rounded-full bg-primary-dark text-secondary flex items-center justify-center flex-shrink-0">
-      <Disc className="h-6 w-6" fill="currentColor" strokeWidth={0} />
-      </div>
-      <div>
-      <div className="font-heading text-[20px] leading-[26px] font-bold text-primary tracking-tight font-extrabold uppercase">
-                  24/7 Mobile Tyre Fitting Droylsden
-                </div>
-      <div className="text-[13px] leading-[18px] text-primary font-medium">
-                  Emergency technician standby on A662 J23 / J24, A635 &amp; M60 routes.
-                </div>
-      </div>
-      </div>
-      <div className="flex items-center gap-4">
-      <a className="inline-flex items-center gap-2.5 px-8 py-3.5 rounded-full bg-primary-dark hover:bg-primary/60 text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider transition-all transform active:scale-95 shadow-md" href="tel:07955266077">
-      <PhoneCall className="text-secondary h-5 w-5" fill="currentColor" strokeWidth={0} />
-      <span>Call 07955 266 077</span>
-      </a>
-      </div>
-      </div>
-      </section>
+
       </div>
       <LocationMap areaLabel="Droylsden" />
     </main>

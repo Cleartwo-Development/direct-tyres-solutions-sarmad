@@ -17,8 +17,8 @@ export default function Header3() {
   const currentSlug = locationAreas.find((area) => area.href === pathname)?.slug;
 
   return (
-    <header className="fixed top-0 w-full z-50 bg-primary-dark shadow-[0_2px_10px_rgba(0,0,0,0.35)]">
-      <div className="h-20 flex items-center justify-between w-full px-4 md:px-8 max-w-7xl mx-auto gap-4">
+    <header className="fixed top-8 w-full z-50 bg-primary-dark shadow-[0_2px_10px_rgba(0,0,0,0.35)]">
+      <div className="h-20 flex items-center justify-between w-full px-4 md:px-8 max-w-7xl mx-auto gap-2 md:gap-4">
         <Link href="/" className="flex items-center h-12 shrink-0">
           <Image
             alt={`${siteConfig3.name} Logo`}
@@ -72,15 +72,25 @@ export default function Header3() {
           </a>
         </div>
 
-        <button
-          type="button"
-          className="lg:hidden text-white p-2"
-          aria-label="Toggle menu"
-          aria-expanded={menuOpen}
-          onClick={() => setMenuOpen((open) => !open)}
-        >
-          {menuOpen ? <X className="h-7 w-7" /> : <Menu className="h-7 w-7" />}
-        </button>
+        <div className="flex items-center gap-1 lg:hidden">
+          <a
+            href={telHref}
+            aria-label={`Call ${siteConfig3.phone}`}
+            className="md:hidden inline-flex items-center gap-1.5 rounded-full bg-secondary px-3 py-2 text-[13px] font-bold leading-none text-primary whitespace-nowrap"
+          >
+            <PhoneCall className="h-4 w-4" fill="currentColor" strokeWidth={0} />
+            {siteConfig3.phone}
+          </a>
+          <button
+            type="button"
+            className="text-white p-2"
+            aria-label="Toggle menu"
+            aria-expanded={menuOpen}
+            onClick={() => setMenuOpen((open) => !open)}
+          >
+            {menuOpen ? <X className="h-7 w-7" /> : <Menu className="h-7 w-7" />}
+          </button>
+        </div>
       </div>
 
       {menuOpen && (

@@ -7,7 +7,7 @@ import { cmsMetadata, PageJsonLd } from "@/lib/cms";
 const fallbackMetadata: Metadata = {
   title: "Mobile Tyre Fitting in Saddleworth | Direct Tyre Solutions",
   description:
-    "24/7 mobile tyre fitting across Saddleworth's villages and moorland roads. All-terrain vans reaching you in 25–40 minutes.",
+    "24/7 mobile tyre fitting across Saddleworth's villages and moorland roads. All-terrain vans reaching you in 20–30 minutes.",
   alternates: {
     canonical: `${SITE_URL}/mobile-tyre-fitting-saddleworth`,
   },

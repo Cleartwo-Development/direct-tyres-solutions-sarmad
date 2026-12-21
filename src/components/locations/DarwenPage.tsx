@@ -1,3 +1,5 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
 import { Car, CheckCircle2, CreditCard, Flame, MapPin, MessageCircle, Mountain, Navigation, PhoneCall, Route, ShieldCheck, Snowflake, Unlock, Wrench, Zap } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
@@ -13,22 +15,23 @@ export default function DarwenPage() {
       <div className="lg:col-span-4 bg-primary/60 rounded-2xl p-6 sm:p-8 flex flex-col justify-between shadow-xl">
       <div className="space-y-4">
       <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent text-white text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase">
-      <span className="inline-block w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+      <span className="inline-block w-2 h-2 rounded-full bg-secondary"></span>
                   Lancashire Emergency Rapid Response
                 </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Darwen</DispatchBadge></div>
       <h1 className="text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white font-heading">
                   24/7 Mobile Tyre Fitting in <span className="text-secondary">Darwen</span>
                 </h1>
       <p className="text-[15px] leading-[24px] text-white">
-                  Rapid mobile tyre replacement across Darwen&apos;s steep valley streets, the A666 corridor, and M65 Junction 4 approaches. Direct to your home driveway or roadside within 25–45 minutes.
+                  Rapid mobile tyre replacement across Darwen&apos;s steep valley streets, the A666 corridor, and M65 Junction 4 approaches. Direct to your home driveway or roadside within 20–30 minutes.
                 </p>
       </div>
       <div className="pt-8 space-y-3">
-      <a className="w-full py-4 px-6 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold flex items-center justify-center gap-2 shadow-lg transition-transform active:scale-95 text-center" href="tel:07955266077">
+      <a className="w-full py-3 sm:py-4 px-6 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold flex items-center justify-center gap-2 shadow-lg transition-transform active:scale-95 text-center" href="tel:07955266077">
       <PhoneCall className="h-[18px] w-[18px]" />
                   Call 07955 266 077
                 </a>
-      <a className="w-full py-3.5 px-6 rounded-full bg-primary text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold flex items-center justify-center gap-2 transition-colors hover:bg-primary-light text-center" href="https://wa.me/447955266077">
+      <a className="w-full py-3 sm:py-3.5 px-6 rounded-full bg-primary text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold flex items-center justify-center gap-2 transition-colors hover:bg-primary-light text-center" href="https://wa.me/447955266077">
       <MessageCircle className="h-[18px] w-[18px] text-gray-400" />
                   WhatsApp Dispatch
                 </a>
@@ -40,6 +43,7 @@ export default function DarwenPage() {
       <span>Zero Callout Surcharge</span>
       </div>
       </div>
+      <HeroCaptions />
       </div>
       {/* Hero Visual (2/3 desktop) */}
       <div className="lg:col-span-8 relative min-h-[380px] lg:min-h-[520px] rounded-2xl overflow-hidden shadow-2xl bg-primary/60">
@@ -205,7 +209,7 @@ export default function DarwenPage() {
       <span className="text-[56px] leading-[64px] tracking-[-0.02em] font-black text-white font-heading leading-none">03</span>
       <div>
       <h4 className="text-[16px] leading-[22px] tracking-[0.01em] font-bold text-white font-heading">Van En Route</h4>
-      <p className="text-[13px] leading-[18px] text-gray-400 mt-1">Live tracking via SMS link with 25-45m ETA.</p>
+      <p className="text-[13px] leading-[18px] text-gray-400 mt-1">Live tracking via SMS link with 20–30m ETA.</p>
       </div>
       </div>
       <div className="bg-primary/60 p-6 rounded-2xl flex flex-col justify-between min-h-[160px] shadow-sm">
@@ -398,36 +402,7 @@ export default function DarwenPage() {
       </div>
       </div>
       </section>
-      {/* SECTION 8: FINAL CTA (Compact Centered Panel) */}
-      <section className="w-full bg-primary-dark px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
-      <div className="max-w-4xl mx-auto bg-primary/60 rounded-2xl p-8 sm:p-12 text-center shadow-2xl relative overflow-hidden">
-      <div className="relative z-10 space-y-6">
-      <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent text-white text-[11px] leading-[14px] tracking-[0.06em] font-bold">
-      <span className="w-2 h-2 rounded-full bg-secondary animate-ping"></span>
-                Darwen Hub Available Right Now
-              </div>
-      <h2 className="text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white font-heading max-w-xl mx-auto">
-                Need Immediate Tyre Replacement in Darwen?
-              </h2>
-      <p className="text-[18px] leading-[28px] text-white max-w-lg mx-auto">
-                Don&apos;t risk driving on a damaged tyre or waiting hours for a tow. Our local van is on standby for swift, professional roadside or driveway fitting.
-              </p>
-      <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">
-      <a className="w-full sm:w-auto py-4 px-8 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold flex items-center justify-center gap-2 shadow-xl hover:opacity-95 transition-transform active:scale-95" href="tel:07955266077">
-      <PhoneCall className="h-5 w-5" />
-                  Call 07955 266 077
-                </a>
-      <a className="w-full sm:w-auto py-4 px-8 rounded-full bg-primary text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold flex items-center justify-center gap-2 hover:bg-primary-light transition-colors" href="https://wa.me/447955266077">
-      <MessageCircle className="text-gray-400 h-5 w-5" />
-                  WhatsApp Dispatch
-                </a>
-      </div>
-      <p className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-gray-400">
-                Operates 24 Hours • 7 Days a Week • Covering BB3, Blackburn, Bolton &amp; M65 J4
-              </p>
-      </div>
-      </div>
-      </section>
+
       <LocationMap areaLabel="Darwen" />
     </main>
   );

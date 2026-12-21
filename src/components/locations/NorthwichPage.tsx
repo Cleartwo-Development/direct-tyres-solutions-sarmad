@@ -1,3 +1,5 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
 import { ArrowRight, Car, CheckCircle2, CircleDot, ClipboardCheck, Compass, CreditCard, HelpCircle, Info, MapPin, MessageCircle, Navigation, PhoneCall, ShieldCheck, Tractor, TrafficCone } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
@@ -7,34 +9,36 @@ export default function NorthwichPage() {
   return (
     <main className="w-full pt-20 bg-primary-dark">
       {/* 1. HERO SECTION */}
-      <section className="relative w-full overflow-hidden bg-cover bg-center min-h-[580px] lg:min-h-[660px] flex items-center justify-center" data-alt="High contrast emergency mobile tyre fitting van with bright flashing amber beacon bar parked along wet Cheshire roadside near Northwich M56 at dusk, technician servicing wheel with impact wrench on asphalt, deep navy ambient atmosphere" style={{ backgroundImage: "url('/hero-section-images-936x527.webp')" }}>
+      <section className="relative w-full overflow-hidden bg-cover bg-center md:min-h-[580px] lg:min-h-[660px] flex items-center justify-center" data-alt="High contrast emergency mobile tyre fitting van with bright flashing amber beacon bar parked along wet Cheshire roadside near Northwich M56 at dusk, technician servicing wheel with impact wrench on asphalt, deep navy ambient atmosphere" style={{ backgroundImage: "url('/hero-section-images-936x527.webp')" }}>
       {/* Gradient Scrim: clear top transitioning to dark navy base */}
       <div className="absolute inset-0 bg-gradient-to-b from-primary-dark/60 via-primary-dark/85 to-primary-dark"></div>
       <div className="relative z-10 max-w-5xl mx-auto px-margin-mobile md:px-margin text-center flex flex-col items-center pt-space-xl pb-space-lg">
       {/* Fast Dispatch Alert Badge */}
       <div className="inline-flex items-center gap-space-xs px-space-md py-1 rounded-full bg-accent/20 text-accent text-[14px] leading-[18px] tracking-[0.02em] font-semibold mb-space-md shadow-sm">
-      <span className="w-2.5 h-2.5 rounded-full bg-secondary animate-pulse"></span>
+      <span className="w-2.5 h-2.5 rounded-full bg-secondary"></span>
       <span>NORTHWICH RAPID ROADSIDE RESPONSE • 24/7/365</span>
       </div>
       {/* H1 */}
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Northwich</DispatchBadge></div>
       <h1 className="font-heading text-[36px] leading-[42px] tracking-[-0.01em] font-black md:text-[56px] md:leading-[64px] md:tracking-[-0.02em] md:font-black text-white uppercase max-w-4xl">
               24/7 Mobile Tyre Fitting in <span className="text-secondary">Northwich</span>
       </h1>
       {/* Subheading */}
       <p className="mt-space-md text-[15px] leading-[24px] md:text-[18px] md:leading-[28px] text-gray-400 max-w-3xl">
-              Emergency motorway approach and residential mobile tyre replacement across Northwich, M56 Junction 17, and the A556 corridor. Direct mobile workshops on-scene within 25–40 minutes.
+              Emergency motorway approach and residential mobile tyre replacement across Northwich, M56 Junction 17, and the A556 corridor. Direct mobile workshops on-scene within 20–30 minutes.
             </p>
       {/* CTAs */}
-      <div className="mt-space-lg flex flex-col sm:flex-row items-center justify-center gap-space-md w-full max-w-md sm:max-w-none">
-      <a className="w-full sm:w-auto px-space-lg py-3.5 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider flex items-center justify-center gap-space-xs hover:brightness-105 active:scale-95 transition-all shadow-lg" href="tel:07955266077">
+      <div className="mt-space-lg flex flex-col sm:flex-row items-center justify-center gap-space-md w-full max-w-xl sm:max-w-none">
+      <a className="w-full sm:w-auto px-space-lg py-3 sm:py-3.5 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider flex items-center justify-center gap-space-xs hover:brightness-105 active:scale-95 transition-all shadow-lg" href="tel:07955266077">
       <PhoneCall className="h-[20px] w-[20px]" />
       <span>Call 07955 266 077</span>
       </a>
-      <a className="w-full sm:w-auto px-space-lg py-3.5 rounded-full bg-primary text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold uppercase tracking-wider flex items-center justify-center gap-space-xs hover:bg-primary-light active:scale-95 transition-all shadow-md" href="https://wa.me/447955266077">
+      <a className="w-full sm:w-auto px-space-lg py-3 sm:py-3.5 rounded-full bg-primary text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold uppercase tracking-wider flex items-center justify-center gap-space-xs hover:bg-primary-light active:scale-95 transition-all shadow-md" href="https://wa.me/447955266077">
       <MessageCircle className="h-[20px] w-[20px] text-accent" />
       <span>WhatsApp Dispatch</span>
       </a>
       </div>
+      <HeroCaptions className="text-center" />
       {/* Micro metadata trust markers */}
       <div className="mt-space-lg flex flex-wrap items-center justify-center gap-y-2 gap-x-space-lg text-gray-400 text-[11px] leading-[14px] tracking-[0.06em] font-bold">
       <span className="inline-flex items-center gap-1">
@@ -61,7 +65,7 @@ export default function NorthwichPage() {
       <div className="bg-primary/60 p-space-md rounded-2xl flex flex-col justify-between shadow-sm">
       <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-gray-400 uppercase tracking-wider">Avg Arrival Time</span>
       <div className="mt-space-xs flex items-baseline gap-1">
-      <span className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-secondary">25–35</span>
+      <span className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-secondary">20–30</span>
       <span className="font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-white">Mins</span>
       </div>
       <span className="text-[13px] leading-[18px] text-gray-400 mt-1">Direct from local J17 post</span>
@@ -147,11 +151,11 @@ export default function NorthwichPage() {
       </div>
       <div className="flex items-center justify-between p-space-sm rounded-xl bg-primary-dark">
       <span className="text-[13px] leading-[18px] text-white">Elworth &amp; Ettiley Heath</span>
-      <span className="text-[14px] leading-[18px] tracking-[0.02em] font-semibold text-secondary">25–35 min ETA</span>
+      <span className="text-[14px] leading-[18px] tracking-[0.02em] font-semibold text-secondary">20–30 min ETA</span>
       </div>
       <div className="flex items-center justify-between p-space-sm rounded-xl bg-primary-dark">
       <span className="text-[13px] leading-[18px] text-white">A533 to Winsford / Northwich Heath</span>
-      <span className="text-[14px] leading-[18px] tracking-[0.02em] font-semibold text-secondary">25–35 min ETA</span>
+      <span className="text-[14px] leading-[18px] tracking-[0.02em] font-semibold text-secondary">20–30 min ETA</span>
       </div>
       </div>
       <a className="w-full py-3 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase text-center tracking-wider hover:brightness-105 active:scale-95 transition-all shadow-md mt-space-xs" href="tel:07955266077">
@@ -360,7 +364,7 @@ export default function NorthwichPage() {
                   </div>
       <h3 className="font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-white uppercase">Van Dispatched</h3>
       <p className="text-[13px] leading-[18px] text-gray-400 mt-1">
-                    Closest response van rolls out with 25–40 minute ETA directly to your vehicle.
+                    Closest response van rolls out with 20–30 minute ETA directly to your vehicle.
                   </p>
       </div>
       {/* Step 04 */}
@@ -503,50 +507,7 @@ export default function NorthwichPage() {
       </div>
       </div>
       </section>
-      {/* 9. FINAL CTA: FULL-WIDTH FLAT BAR */}
-      <section className="w-full bg-primary/80 py-space-xl">
-      <div className="max-w-7xl mx-auto px-margin-mobile md:px-margin">
-      <div className="bg-primary/60 p-space-lg md:p-space-xl rounded-2xl shadow-2xl flex flex-col lg:flex-row items-center justify-between gap-space-lg">
-      {/* Text & Stats Summary */}
-      <div className="max-w-2xl text-center lg:text-left">
-      <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/20 text-accent text-[11px] leading-[14px] tracking-[0.06em] font-bold mb-space-xs">
-      <span className="w-2 h-2 rounded-full bg-secondary animate-ping"></span>
-      <span>CREWS STANDING BY • NORTHWICH, CHESHIRE</span>
-      </div>
-      <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white">
-                  Stranded with a puncture? We come to you.
-                </h2>
-      <p className="text-[15px] leading-[24px] text-gray-400 mt-space-xs">
-                  Average 25–40 minute arrival across Northwich, M56 J17, and the A556. Complete wheel balancing, new valve, and disposal of your old casing included in all emergency dispatches.
-                </p>
-      <div className="mt-space-md flex flex-wrap justify-center lg:justify-start gap-space-md text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold">
-      <span className="flex items-center gap-1.5">
-      <CheckCircle2 className="h-[18px] w-[18px] text-secondary" />
-                    Sub-40 Min Arrival
-                  </span>
-      <span className="flex items-center gap-1.5">
-      <CheckCircle2 className="h-[18px] w-[18px] text-secondary" />
-                    All Major Tyre Brands
-                  </span>
-      <span className="flex items-center gap-1.5">
-      <CheckCircle2 className="h-[18px] w-[18px] text-secondary" />
-                    No Membership Needed
-                  </span>
-      </div>
-      </div>
-      {/* Action Button */}
-      <div className="flex flex-col sm:flex-row lg:flex-col items-center gap-space-sm w-full lg:w-auto shrink-0">
-      <a className="w-full sm:w-auto px-space-xl py-4 rounded-full bg-secondary text-primary font-heading text-[20px] leading-[26px] font-bold uppercase tracking-wider flex items-center justify-center gap-space-xs hover:brightness-105 active:scale-95 transition-all shadow-xl" href="tel:07955266077">
-      <PhoneCall className="h-[24px] w-[24px]" />
-      <span>Call 07955 266 077</span>
-      </a>
-      <span className="text-gray-400 text-[11px] leading-[14px] tracking-[0.06em] font-bold text-center">
-                  Direct Line • 24 Hours • Priority Dispatch
-                </span>
-      </div>
-      </div>
-      </div>
-      </section>
+
       <LocationMap areaLabel="Northwich" />
     </main>
   );

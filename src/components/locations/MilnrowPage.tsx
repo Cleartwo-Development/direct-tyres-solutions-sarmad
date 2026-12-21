@@ -1,3 +1,5 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
 import { ArrowRight, Car, ChevronDown, Clock, Home, KeyRound, MapPin, MessageCircle, Navigation, PhoneCall, Route, ShieldCheck, Truck, Wrench } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
@@ -17,6 +19,7 @@ export default function MilnrowPage() {
       <span className="w-2 h-2 rounded-full bg-secondary animate-ping"></span>
                   24/7 Rapid Response Unit
                 </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Milnrow</DispatchBadge></div>
       <h1 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white font-extrabold">
                   24/7 Mobile Tyre Fitting in <span className="text-secondary">Milnrow</span>
                 </h1>
@@ -34,6 +37,7 @@ export default function MilnrowPage() {
                   WhatsApp
                 </a>
       </div>
+      <HeroCaptions />
       </div>
       {/* Box 2 (Prominent full-bleed visual): col-span-2 row-span-2 */}
       <div className="md:col-span-2 lg:col-span-2 lg:row-span-2 rounded-2xl overflow-hidden relative min-h-[380px] lg:min-h-[500px] shadow-2xl group">
@@ -41,7 +45,7 @@ export default function MilnrowPage() {
       <div className="absolute inset-0 bg-gradient-to-t from-primary-dark via-primary-dark/40 to-transparent"></div>
       {/* Live telemetry badge */}
       <div className="absolute top-5 right-5 backdrop-blur-md bg-primary-dark/80 rounded-xl px-4 py-2.5 flex items-center gap-3">
-      <div className="w-3 h-3 rounded-full bg-secondary animate-pulse"></div>
+      <div className="w-3 h-3 rounded-full bg-secondary"></div>
       <div>
       <span className="block text-[11px] leading-[14px] tracking-[0.06em] font-bold text-gray-400 uppercase">Standby Location</span>
       <span className="block font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-white">M62 J21 / Kingsway Link</span>
@@ -69,7 +73,7 @@ export default function MilnrowPage() {
       <Clock className="text-accent h-[32px] w-[32px]" />
       </div>
       <div>
-      <div className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white font-black leading-none">25-35m</div>
+      <div className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white font-black leading-none">20–30m</div>
       <div className="text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase text-gray-400 tracking-wider mt-1">Average Rapid Arrival</div>
       <p className="text-[13px] leading-[18px] text-gray-400 mt-0.5">Priority reach across M62 J21 &amp; Kingsway Business Park.</p>
       </div>
@@ -297,7 +301,7 @@ export default function MilnrowPage() {
       </div>
       <div className="mt-4 pt-3 flex items-center gap-1.5 text-gray-400 text-[11px] leading-[14px] tracking-[0.06em] font-bold">
       <span className="w-2 h-2 rounded-full bg-secondary"></span>
-                  25-35 min avg ETA
+                  20–30 min avg ETA
                 </div>
       </div>
       </div>
@@ -473,7 +477,7 @@ export default function MilnrowPage() {
                 </p>
       </div>
       <div className="mt-6 pt-4 flex items-center justify-between text-[11px] leading-[14px] tracking-[0.06em] font-bold">
-      <span className="text-secondary font-bold">ETA: 25-35 MINS</span>
+      <span className="text-secondary font-bold">ETA: 20–30 MINS</span>
       <span className="text-gray-400 group-hover:text-white transition flex items-center gap-1">
                   Dispatch Van <ArrowRight className="h-[14px] w-[14px]" />
       </span>
@@ -499,34 +503,7 @@ export default function MilnrowPage() {
       </div>
       </div>
       </section>
-      {/* SECTION 9: FINAL HIGH-IMPACT CTA BANNER */}
-      <section className="w-full bg-primary-dark py-16 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-[1280px] mx-auto rounded-3xl bg-gradient-to-r from-primary/60 to-primary/80 p-8 sm:p-12 shadow-2xl relative overflow-hidden">
-      <div className="absolute -right-20 -bottom-20 w-80 h-80 bg-secondary/10 rounded-full blur-3xl pointer-events-none"></div>
-      <div className="relative z-10 max-w-3xl space-y-4">
-      <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent text-white text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase">
-      <span className="w-2 h-2 rounded-full bg-secondary animate-ping"></span>
-                Emergency Fitters on Road Now
-              </div>
-      <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white font-black">
-                Stranded in Milnrow? Van Dispatched in Minutes.
-              </h2>
-      <p className="text-[18px] leading-[28px] text-gray-400">
-                Call direct to lock in our nearest rapid mobile tyre vehicle. We confirm your sizing, provide an accurate arrival estimate, and fix your tyre roadside or at home.
-              </p>
-      <div className="pt-6 flex flex-col sm:flex-row gap-4">
-      <a className="inline-flex items-center justify-center gap-3 rounded-full bg-secondary hover:bg-secondary-hover text-primary font-heading text-[20px] leading-[26px] font-bold py-4 px-8 transition duration-200 transform active:scale-95 shadow-xl" href="tel:07955266077">
-      <PhoneCall className="h-[24px] w-[24px]" />
-                  Call Milnrow 24/7 Fitter: 07955 266 077
-                </a>
-      <a className="inline-flex items-center justify-center gap-2 rounded-full bg-primary-dark hover:bg-primary text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold py-4 px-8 transition duration-200" href="https://wa.me/447955266077">
-      <MessageCircle className="h-[22px] w-[22px] text-accent" />
-                  WhatsApp Controller
-                </a>
-      </div>
-      </div>
-      </div>
-      </section>
+
       <LocationMap areaLabel="Milnrow" />
     </main>
   );

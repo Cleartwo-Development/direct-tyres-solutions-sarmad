@@ -1,29 +1,29 @@
 import Image from "next/image";
 import Link from "next/link";
-import {
-  ChevronDown,
-  Clock,
-  MapPin,
-  MessageCircle,
-  Phone,
-  ShieldCheck,
-  Star,
-} from "lucide-react";
+import { ChevronDown, Clock, MapPin, Phone, ShieldCheck, Star } from "lucide-react";
 import ServiceJsonLd from "@/components/services/ServiceJsonLd";
 import { PageJsonLd } from "@/lib/cms";
 import { archivo } from "@/components/services/fonts";
 import { BadgeCheck, CircleCheck } from "@/components/services/icons";
 import { otherServiceLinks, type ServicePageData } from "@/lib/services-data";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
+import HeroCtas from "@/components/conversion/HeroCtas";
+import {
+  ARRIVAL_TIME_SHORT,
+  GOOGLE_RATING,
+  GOOGLE_REVIEW_COUNT,
+  PHONE_DISPLAY as PHONE_DISPLAY_C,
+} from "@/lib/contact";
 
-const PHONE_DISPLAY = "07955 266 077";
+const PHONE_DISPLAY = PHONE_DISPLAY_C;
 const PHONE_TEL = "tel:07955266077";
 const WHATSAPP = "https://wa.me/447955266077";
 
 const trustItems = [
   { icon: ShieldCheck, label: "Fully Insured" },
   { icon: BadgeCheck, label: "Certified Technicians" },
-  { icon: Clock, label: "30–45 Min Response" },
-  { icon: Star, label: "4.9★ · 500+ Reviews" },
+  { icon: Clock, label: `${ARRIVAL_TIME_SHORT} Response` },
+  { icon: Star, label: `${GOOGLE_RATING}★ · ${GOOGLE_REVIEW_COUNT} Google Reviews` },
 ];
 
 const CONTACT_LINK =
@@ -94,41 +94,39 @@ export default function ServicePage({ data }: { data: ServicePageData }) {
               "linear-gradient(100deg, oklch(18% .05 265/.95) 35%, oklch(18% .05 265/.55))",
           }}
         />
-        <div className="relative mx-auto max-w-6xl px-5 py-24 md:py-32">
-          <p className="mb-4 text-sm opacity-80">
+        <div className="relative mx-auto max-w-6xl px-5 py-6 md:py-32">
+          <p className="mb-3 text-xs opacity-80 md:mb-4 md:text-sm">
             <Link href="/" className="transition-colors hover:text-svc-yellow">Home</Link> / Services /{" "}
             <span className="text-svc-yellow">{data.shortLabel}</span>
           </p>
-          <span className="inline-flex items-center gap-2 rounded-full bg-svc-yellow/15 px-4 py-1.5 text-sm font-medium text-svc-yellow">
-            <Clock className="h-4 w-4" />
-            {data.badge}
-          </span>
-          <h1 className="font-svc mt-5 break-words text-[40px] font-extrabold uppercase leading-[48px] tracking-[-0.02em] lg:text-[56px] lg:font-black lg:leading-[64px]">
+          <DispatchBadge />
+          <h1 className="font-svc mt-3 break-words text-[26px] font-extrabold uppercase leading-[32px] tracking-[-0.02em] min-[390px]:text-[29px] min-[390px]:leading-[35px] sm:mt-5 sm:text-[40px] sm:leading-[48px] lg:text-[56px] lg:font-black lg:leading-[64px]">
             {data.h1Line1}
             <br />
             <span className="text-svc-yellow">{data.h1Line2}</span>
           </h1>
-          <p className="mt-6 max-w-2xl text-[18px] leading-[28px] opacity-85">{data.intro}</p>
-          <div className="mt-8 flex flex-wrap gap-4">
-            <a
-              href={PHONE_TEL}
-              className="inline-flex items-center gap-2 rounded-full bg-svc-yellow px-7 py-4 font-semibold text-svc-deep transition hover:brightness-95"
-            >
-              <Phone className="h-5 w-5" />
-              CALL NOW: {PHONE_DISPLAY}
-            </a>
-            <a
-              href={WHATSAPP}
-              className="inline-flex items-center gap-2 rounded-full border-2 border-svc-yellow px-7 py-4 font-semibold text-svc-yellow transition hover:bg-svc-yellow hover:text-svc-deep"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <MessageCircle className="h-5 w-5" />
-              WhatsApp Us
-            </a>
+          <p className="mt-3 max-w-2xl text-[15px] leading-[22px] opacity-85 md:mt-6 md:text-[18px] md:leading-[28px]">
+            {data.intro}
+          </p>
+          <div className="mt-5 md:mt-8">
+            <HeroCtas variant="service" />
           </div>
+          <p className="mt-4 text-xs font-semibold opacity-90 md:text-sm">
+            Fast response · Upfront pricing · No obligation
+          </p>
         </div>
       </section>
+
+      {data.safetyNote && (
+        <section className="bg-svc-deep text-svc-light" aria-label="Safety notice">
+          <div className="mx-auto flex max-w-6xl items-start gap-3 px-5 py-4 md:items-center">
+            <span className="mt-0.5 text-xl md:mt-0" aria-hidden="true">⚠️</span>
+            <p className="rounded-lg border-l-4 border-svc-yellow bg-svc-light/5 py-2 pl-4 pr-3 text-[15px] font-semibold leading-[22px] md:text-base">
+              {data.safetyNote}
+            </p>
+          </div>
+        </section>
+      )}
 
       {/* Trust strip */}
       <section className="bg-svc-yellow">
@@ -286,34 +284,6 @@ export default function ServicePage({ data }: { data: ServicePageData }) {
             {PHONE_DISPLAY}
           </a>
         </aside>
-      </section>
-
-      {/* CTA band */}
-      <section className="bg-svc-yellow">
-        <div className="mx-auto flex max-w-6xl flex-col items-center gap-6 px-5 py-16 text-center text-svc-deep">
-          <h2 className="font-svc text-[28px] font-black uppercase leading-[36px] md:text-[40px] md:leading-[48px]">
-            {data.ctaHeading}
-          </h2>
-          <p className="max-w-2xl text-lg"><RichText text={data.ctaText} /></p>
-          <div className="flex flex-wrap justify-center gap-4">
-            <a
-              href={PHONE_TEL}
-              className="inline-flex items-center gap-2 rounded-full bg-svc-deep px-7 py-4 font-semibold text-svc-light transition hover:bg-svc-navy"
-            >
-              <Phone className="h-5 w-5" />
-              CALL NOW: {PHONE_DISPLAY}
-            </a>
-            <a
-              href={WHATSAPP}
-              className="inline-flex items-center gap-2 rounded-full border-2 border-svc-deep px-7 py-4 font-semibold transition hover:bg-svc-deep hover:text-svc-light"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <MessageCircle className="h-5 w-5" />
-              WhatsApp Us
-            </a>
-          </div>
-        </div>
       </section>
     </main>
   );

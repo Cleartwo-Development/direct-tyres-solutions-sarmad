@@ -1,5 +1,7 @@
+import DispatchBadge from "@/components/conversion/DispatchBadge";
+import WhatsAppLink from "@/components/conversion/WhatsAppLink";
+import HeroCaptions from "@/components/conversion/HeroCaptions";
 import Image from "next/image";
-import Link from "next/link";
 import {
   Star,
   PhoneCall,
@@ -28,32 +30,32 @@ export default function NewtonHeathPage() {
                       <Star key={i} className="h-[18px] w-[18px]" fill="currentColor" strokeWidth={0} />
                     ))}
                   </div>
-                  <span className="text-sm font-bold text-white">4.9</span>
-                  <span className="text-sm text-gray-300">(500+ Verified Reviews)</span>
+                  <span className="text-sm font-bold text-white">4.8</span>
+                  <span className="text-sm text-gray-300">(244 Google Reviews)</span>
                 </div>
                 <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-secondary/15/60">
-                  <span className="w-2.5 h-2.5 rounded-full bg-secondary animate-pulse" />
+                  <span className="w-2.5 h-2.5 rounded-full bg-secondary" />
                   <span className="text-secondary-hover text-[11px] font-bold uppercase tracking-wider">Newton Heath Unit Active</span>
                 </div>
               </div>
+              <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Newton Heath</DispatchBadge></div>
               <h1 className="font-heading uppercase text-[36px] leading-[40px] md:text-[56px] md:leading-[62px] text-white mb-4 tracking-tight font-extrabold">
                 24/7 Mobile Tyre Fitting in <span className="text-secondary">Newton Heath</span>
               </h1>
               <p className="text-lg text-gray-300 mb-8 max-w-2xl leading-relaxed">
-                On-demand mobile tyre fitting directly to your driveway, workplace, or roadside in Newton Heath — 20–35 min arrival.
+                On-demand mobile tyre fitting directly to your driveway, workplace, or roadside in Newton Heath — 20–30 min arrival.
               </p>
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 w-full sm:w-auto">
-                <a className="flex items-center justify-center gap-3 px-6 py-4 rounded-xl bg-secondary hover:bg-secondary-hover text-primary font-bold shadow-md hover:scale-[1.02] transition-all" href="tel:07955266077">
-                  <PhoneCall className="h-[22px] w-[22px] text-secondary" />
+                <a className="flex items-center justify-center gap-3 px-6 py-3 sm:py-4 rounded-xl bg-secondary hover:bg-secondary-hover text-primary font-bold shadow-md hover:scale-[1.02] transition-all" href="tel:07955266077">
+                  <PhoneCall className="h-[22px] w-[22px] text-primary" />
                   Call Now: 07955 266 077
                 </a>
-                <Link className="flex items-center justify-center gap-2 px-6 py-4 rounded-xl bg-white text-primary-dark font-bold shadow-sm hover:bg-primary transition-all" href="/#contact">
-                  Get a Quote
-                </Link>
+                <WhatsAppLink className="flex items-center justify-center gap-2 px-6 py-3 sm:py-4 rounded-xl bg-white text-primary-dark font-bold shadow-sm hover:bg-primary transition-all" />
               </div>
+              <HeroCaptions />
               <div className="grid grid-cols-3 gap-4 mt-12 pt-6 w-full">
                 {[
-                  ["20–35m", "Avg Newton Heath SLA"],
+                  ["20–30m", "Avg Newton Heath SLA"],
                   ["£0", "Call-Out Fee Guarantee"],
                   ["365 Days", "Roadside Dispatch"],
                 ].map(([v, l]) => (
@@ -115,7 +117,7 @@ export default function NewtonHeathPage() {
                 Rooted in Newton Heath: Urgent Tyres Without the Tow Truck
               </h2>
               <p className="text-lg text-gray-300 leading-relaxed">
-                Newton Heath&rsquo;s rich industrial heritage and bustling logistics corridors demand immediate roadside reliability. Whether your commercial delivery van suffers a severe puncture along the high-traffic Oldham Road (A62), a distribution truck halts near Ten Acres Lane, or a family commuter catches a rim puncture by Brookdale Park, Direct Tyre Solutions eliminates the cost and delay of recovery flatbeds. Our mobile workshop vans carry commercial-grade bead breakers, nitrogen inflation, and hundreds of OEM tyre references directly to your exact spot within 20–35 minutes.
+                Newton Heath&rsquo;s rich industrial heritage and bustling logistics corridors demand immediate roadside reliability. Whether your commercial delivery van suffers a severe puncture along the high-traffic Oldham Road (A62), a distribution truck halts near Ten Acres Lane, or a family commuter catches a rim puncture by Brookdale Park, Direct Tyre Solutions eliminates the cost and delay of recovery flatbeds. Our mobile workshop vans carry commercial-grade bead breakers, nitrogen inflation, and hundreds of OEM tyre references directly to your exact spot within 20–30 minutes.
               </p>
               <div className="flex flex-wrap items-center gap-4 pt-1">
                 <div className="flex items-center gap-2">
@@ -177,13 +179,13 @@ export default function NewtonHeathPage() {
             <span className="text-secondary-hover text-[11px] font-bold uppercase tracking-wider">Fast Turnaround Protocol</span>
             <h2 className="font-heading text-[30px] leading-[38px] text-white font-bold">Three Simple Steps to Get Rolling Again</h2>
             <div className="inline-flex items-center gap-2 mt-2 px-3 py-1 rounded-full bg-primary/60 border border-white/10 shadow-sm">
-              <span className="text-white text-[11px] font-bold uppercase">Arrival SLA: 20–35 minutes in Newton Heath</span>
+              <span className="text-white text-[11px] font-bold uppercase">Arrival SLA: 20–30 minutes in Newton Heath</span>
             </div>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
               { n: "1", icon: PhoneCall, title: "Call or Request Online", body: "Share your vehicle registration or tyre dimensions along with your location in Newton Heath (roadside, residential street, or warehouse bay)." },
-              { n: "2", icon: Truck, title: "Rapid Dispatch (20–35m)", body: "Our nearest mobile service van navigates directly to you via Oldham Road or Ten Acres Lane with the right tyres and calibration tools onboard." },
+              { n: "2", icon: Truck, title: "Rapid Dispatch (20–30m)", body: "Our nearest mobile service van navigates directly to you via Oldham Road or Ten Acres Lane with the right tyres and calibration tools onboard." },
               { n: "3", icon: CheckCircle2, title: "Fitted, Balanced & Cleared", body: "We mount, digitally balance, check valve stems, torque wheel bolts to factory specs, and responsibly dispose of old casings. You pay safely on card." },
             ].map((s) => (
               <div key={s.n} className="bg-primary/60 border border-white/10 p-6 rounded-2xl shadow-sm flex flex-col relative">
@@ -303,7 +305,7 @@ export default function NewtonHeathPage() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {[
-              { icon: "⏰", q: "How quickly can you reach me in Newton Heath?", a: "Our typical arrival window across Newton Heath and the M40 corridor is 20 to 35 minutes. With vans positioned near Oldham Road and Ten Acres Lane, we prioritize roadside emergencies immediately." },
+              { icon: "⏰", q: "How quickly can you reach me in Newton Heath?", a: "Our typical arrival window across Newton Heath and the M40 corridor is 20 to 30 minutes. With vans positioned near Oldham Road and Ten Acres Lane, we prioritize roadside emergencies immediately." },
               { icon: "🔧", q: "Can you replace commercial van and delivery tyres on-site?", a: "Yes. Our heavy-duty mobile changers handle high-load commercial tyres for Ford Transits, Mercedes Sprinters, and Vauxhall Vivaros commonly serving Newton Heath industrial estates and distribution depots." },
               { icon: "🔑", q: "What if I do not have the locking wheel nut key?", a: "Don't worry. Every response vehicle carries non-destructive reverse-threading master removal kits. We safely extract rounded, over-torqued, or missing-key locking nuts without damaging your alloy rims." },
               { icon: "💳", q: "Do you take contactless card payments at the roadside?", a: "Yes. All technicians carry mobile chip-and-pin and contactless terminals supporting Visa, Mastercard, Apple Pay, and Google Pay. You only pay after the job is completely inspected and signed off." },
@@ -341,39 +343,6 @@ export default function NewtonHeathPage() {
             </div>
             <div className="lg:col-span-7">
               <LocationMapEmbed areaLabel="Newton Heath" className="h-80 sm:h-96" />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 10. CLOSING CTA */}
-      <section className="w-full bg-secondary py-16 md:py-20 text-center relative overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 md:px-6 lg:px-8 relative z-10 flex flex-col items-center">
-          <div className="bg-primary-dark text-white rounded-3xl p-8 md:p-12 shadow-2xl flex flex-col items-center">
-            <span className="w-3 h-3 rounded-full bg-secondary animate-ping mb-3" />
-            <span className="text-secondary-hover text-[11px] font-bold uppercase tracking-wider mb-2">Instant Roadside &amp; Driveway Rescue</span>
-            <h2 className="font-heading text-[30px] leading-[38px] sm:text-[40px] sm:leading-[48px] text-white font-extrabold max-w-3xl leading-tight mb-2">
-              Stuck with a tyre in Newton Heath? We&rsquo;re on our way.
-            </h2>
-            <p className="text-lg text-white max-w-2xl mx-auto mb-8 leading-relaxed">
-              Speak directly with a local dispatch controller. We locate your exact position and send the closest mobile fitting unit immediately.
-            </p>
-            <div className="flex flex-col sm:flex-row items-center gap-4">
-              <a className="flex items-center justify-center gap-3 px-12 py-4 rounded-xl bg-secondary hover:bg-secondary-hover text-primary font-bold shadow-xl hover:scale-105 transition-all" href="tel:07955266077">
-                <PhoneCall className="h-6 w-6 text-secondary" />
-                <span>Call Now: 07955 266 077</span>
-              </a>
-              <Link className="flex items-center justify-center px-8 py-4 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold transition-colors" href="/#contact">
-                Request Online Callback
-              </Link>
-            </div>
-            <div className="flex items-center gap-6 mt-6 text-secondary-hover text-sm">
-              <span className="flex items-center gap-1.5">
-                <CheckCircle2 className="h-4 w-4 text-secondary" /> 20–35 Min Dispatch
-              </span>
-              <span className="flex items-center gap-1.5">
-                <CheckCircle2 className="h-4 w-4 text-secondary" /> Card Paid on Site
-              </span>
             </div>
           </div>
         </div>

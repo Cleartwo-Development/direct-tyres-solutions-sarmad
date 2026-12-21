@@ -1,5 +1,7 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
-import { ChevronRight, Clock, HelpCircle, Info, MapPin, MessageCircle, PhoneCall, Route, Shield, ShieldCheck, Timer, Truck, Zap } from "lucide-react";
+import { ChevronRight, Clock, HelpCircle, Info, MapPin, MessageCircle, PhoneCall, Route, Shield, ShieldCheck, Timer, Truck } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
 import HeroTeaserCard from "@/components/HeroTeaserCard";
 
@@ -13,7 +15,7 @@ export default function ChorleyPage() {
       {/* Top Status Cluster */}
       <div className="flex flex-wrap items-center gap-3 mb-6">
       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-accent text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold">
-      <span className="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
+      <span className="w-2 h-2 rounded-full bg-accent"></span>
                 24/7 Rapid Response Unit
               </span>
       <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-primary/80 text-gray-400 text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider">
@@ -22,7 +24,7 @@ export default function ChorleyPage() {
               </span>
       <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-primary/80 text-gray-400 text-[11px] leading-[14px] tracking-[0.06em] font-bold">
       <Clock className="h-[15px] w-[15px] text-secondary" />
-                Avg. Arrival: 25-45 Mins
+                Avg. Arrival: 20–30 Mins
               </span>
       </div>
       {/* Main Typographic Split */}
@@ -33,6 +35,7 @@ export default function ChorleyPage() {
       <span className="block text-secondary-hover font-heading uppercase tracking-widest mb-3">
                     Chorley Emergency Roadside &amp; Mobile Service
                   </span>
+      <div className="mb-4 flex"><DispatchBadge>Fitters on call now in Chorley</DispatchBadge></div>
       <h1 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold md:text-[56px] md:leading-[64px] md:tracking-[-0.02em] md:font-black uppercase text-white leading-none">
                     24/7 Mobile Tyre <br className="hidden sm:inline"/>
       Fitting in <span className="text-secondary underline decoration-accent/40">Chorley</span>
@@ -45,16 +48,17 @@ export default function ChorleyPage() {
       <div className="mt-8 pt-6">
       <div className="flex flex-wrap items-center gap-4">
       {/* Primary Action: Click-to-call #1 */}
-      <a className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-secondary hover:bg-secondary-hover text-primary font-heading transition-all duration-200 active:scale-95 shadow-xl shadow-primary-container/20" href="tel:07955266077">
+      <a className="inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary hover:bg-secondary-hover text-primary font-heading transition-all duration-200 active:scale-95 shadow-xl shadow-primary-container/20" href="tel:07955266077">
       <PhoneCall className="font-bold h-[22px] w-[22px]" fill="currentColor" strokeWidth={0} />
       <span>CALL DISPATCH: 07955 266 077</span>
       </a>
       {/* Secondary WhatsApp Trigger */}
-      <a className="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full bg-primary/80 hover:bg-primary text-white transition-colors active:scale-95" href="https://wa.me/447955266077?text=Emergency%20Tyre%20Assistance%20Chorley" rel="noopener noreferrer" target="_blank">
+      <a className="inline-flex items-center justify-center gap-2 px-6 py-3 sm:py-4 rounded-full bg-primary/80 hover:bg-primary text-white transition-colors active:scale-95" href="https://wa.me/447955266077?text=Emergency%20Tyre%20Assistance%20Chorley" rel="noopener noreferrer" target="_blank">
       <MessageCircle className="text-accent h-5 w-5" />
       <span>Send WhatsApp Location</span>
       </a>
       </div>
+      <HeroCaptions />
       {/* Urgent Motorway Advisory */}
       <div className="mt-6 p-4 rounded-xl bg-primary/60 flex items-center gap-3 max-w-xl">
       <Shield className="text-secondary h-[24px] w-[24px]" />
@@ -486,40 +490,7 @@ export default function ChorleyPage() {
       </div>
       </div>
       </section>
-      {/* 9. FINAL CTA: FULL-WIDTH PHOTO WITH MASSIVE HEADLINE IN NEGATIVE SPACE */}
-      <section className="relative w-full min-h-[520px] flex items-center bg-primary-dark overflow-hidden">
-      {/* Background Image Asset */}
-      <div className="relative absolute inset-0">
-      <Image src="/mobile-tyre-fitting-3-1536x1024.webp" alt="Mobile tyre fitting response van parked at roadside at dusk in Lancashire" fill sizes="(max-width: 1024px) 100vw, 50vw" className="w-full h-full object-cover object-left md:object-center opacity-40 mix-blend-luminosity" />
-      <div className="absolute inset-0 bg-gradient-to-r from-primary-dark via-primary-dark/80 to-primary-dark/60"></div>
-      </div>
-      {/* Negative Space Content */}
-      <div className="relative max-w-[1280px] mx-auto px-4 md:px-8 py-20 w-full z-10">
-      <div className="max-w-3xl">
-      <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold mb-4">
-      <Zap className="h-[16px] w-[16px]" />
-      <span>Chorley On-Call Units Standing By</span>
-      </div>
-      <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold md:text-[56px] md:leading-[64px] md:tracking-[-0.02em] md:font-black uppercase text-white leading-none mb-6">
-                Stranded in Chorley? <br/>
-      <span className="text-secondary">We Are Ready to Roll.</span>
-      </h2>
-      <p className="text-[18px] leading-[28px] text-white mb-8 max-w-xl">
-                Don&apos;t wait hours for a breakdown recovery truck. Talk straight to our emergency Lancashire control room and have an equipped tyre fitting van dispatched to your exact GPS pin now.
-              </p>
-      {/* Final Primary Call Action: Click-to-call #2 */}
-      <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
-      <a className="inline-flex items-center justify-center gap-3 px-10 py-5 rounded-full bg-secondary hover:bg-secondary-hover text-primary font-heading tracking-wide transition-all duration-200 active:scale-95 shadow-2xl shadow-primary-container/30" href="tel:07955266077">
-      <PhoneCall className="font-bold h-[24px] w-[24px]" fill="currentColor" strokeWidth={0} />
-      <span>07955 266 077</span>
-      </a>
-      <span className="text-[14px] leading-[18px] tracking-[0.02em] font-semibold text-gray-400 text-center sm:text-left">
-                  Average local arrival: 25-45 minutes • Open 24/7/365
-                </span>
-      </div>
-      </div>
-      </div>
-      </section>
+
       </div>
       <LocationMap areaLabel="Chorley" />
     </main>

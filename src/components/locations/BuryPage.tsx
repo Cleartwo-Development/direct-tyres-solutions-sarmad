@@ -1,3 +1,5 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
 import { ArrowLeft, ArrowRight, Car, CheckCircle2, CreditCard, HelpCircle, MapPin, MessageCircle, MessageSquare, PhoneCall, ShieldCheck, Star, Timer, Truck, Wrench } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
@@ -12,25 +14,27 @@ export default function BuryPage() {
       <div className="max-w-[1280px] mx-auto px-margin-mobile md:px-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
       <div className="lg:col-span-7 flex flex-col gap-space-md">
       <div className="inline-flex items-center gap-2 self-start bg-primary/80 px-3 py-1.5 rounded-full">
-      <span className="inline-block w-2.5 h-2.5 rounded-full bg-secondary animate-pulse"></span>
+      <span className="inline-block w-2.5 h-2.5 rounded-full bg-secondary"></span>
       <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase text-secondary tracking-wider">Direct Tyre Solutions UK • Bury Tier 1 Response</span>
       </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Bury</DispatchBadge></div>
       <h1 className="font-heading text-[36px] leading-[42px] tracking-[-0.01em] font-black md:text-[56px] md:leading-[64px] md:tracking-[-0.02em] md:font-black text-white">
                 24/7 Mobile Tyre Fitting in <span className="text-secondary">Bury</span>
               </h1>
       <p className="text-[18px] leading-[28px] text-gray-400 max-w-2xl">
-                Rapid roadside, car park, and driveway dispatch covering The Rock shopping district, Moorgate, Pilsworth Retail Park, and the heavy M66 &amp; A56 arterial corridors. Standard 30–45 minute on-scene response with fully equipped workshop vans.
+                Rapid roadside, car park, and driveway dispatch covering The Rock shopping district, Moorgate, Pilsworth Retail Park, and the heavy M66 &amp; A56 arterial corridors. Standard 20–30 minute on-scene response with fully equipped workshop vans.
               </p>
       <div className="flex flex-wrap items-center gap-space-md pt-2">
-      <a className="inline-flex items-center gap-3 bg-secondary hover:bg-secondary-hover text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold px-8 py-4 rounded-full transition-transform active:scale-95 shadow-lg" href="tel:07955266077">
+      <a className="inline-flex items-center gap-3 bg-secondary hover:bg-secondary-hover text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold px-6 sm:px-8 py-3 sm:py-4 rounded-full transition-transform active:scale-95 shadow-lg" href="tel:07955266077">
       <PhoneCall className="text-[20px] leading-[26px] font-bold h-5 w-5" fill="currentColor" strokeWidth={0} />
       <span>Call 07955 266 077</span>
       </a>
-      <a className="inline-flex items-center gap-3 bg-primary/80 hover:bg-primary-light text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold px-7 py-4 rounded-full transition-colors" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
+      <a className="inline-flex items-center gap-3 bg-primary/80 hover:bg-primary-light text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold px-6 sm:px-7 py-3 sm:py-4 rounded-full transition-colors" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
       <MessageCircle className="text-accent h-5 w-5" />
       <span>WhatsApp Us</span>
       </a>
       </div>
+      <HeroCaptions />
       <div className="flex items-center gap-space-md pt-2">
       <div className="flex items-center text-secondary">
       <Star className="text-[16px] leading-[22px] tracking-[0.01em] font-bold h-5 w-5" fill="currentColor" strokeWidth={0} />
@@ -39,7 +43,7 @@ export default function BuryPage() {
       <Star className="text-[16px] leading-[22px] tracking-[0.01em] font-bold h-5 w-5" fill="currentColor" strokeWidth={0} />
       <Star className="text-[16px] leading-[22px] tracking-[0.01em] font-bold h-5 w-5" fill="currentColor" strokeWidth={0} />
       </div>
-      <span className="text-[13px] leading-[18px] text-gray-400">4.9/5 rated across Greater Manchester • <strong className="text-white">24/7 Available</strong></span>
+      <span className="text-[13px] leading-[18px] text-gray-400">4.8/5 rated across Greater Manchester • <strong className="text-white">24/7 Available</strong></span>
       </div>
       </div>
       <div className="lg:col-span-5 relative">
@@ -86,7 +90,7 @@ export default function BuryPage() {
       <MessageSquare className="text-white h-5 w-5" />
       </div>
       <div className="flex flex-col min-w-0">
-      <span className="font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-white truncate">4.9 / 5.0 TrustScore</span>
+      <span className="font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-white truncate">4.8 / 5.0 on Google</span>
       <span className="text-[13px] leading-[18px] text-gray-400">Over 1,200 Reviews</span>
       </div>
       </div>
@@ -150,7 +154,7 @@ export default function BuryPage() {
       <Car className="text-[15px] leading-[24px] text-white h-5 w-5" />
       </div>
       <span className="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-primary-dark/80 backdrop-blur-sm text-secondary text-[11px] leading-[14px] tracking-[0.06em] font-bold font-bold">
-                    30-45 Min ETA
+                    20–30 Min ETA
                   </span>
       </div>
       <div className="p-6 flex flex-col flex-1 justify-between gap-4">
@@ -500,31 +504,7 @@ export default function BuryPage() {
       </div>
       </div>
       </section>
-      {/* FINAL CTA (SOLID GOLD BANNER, CRITICAL END POINT) */}
-      <section className="w-full bg-primary-dark pb-space-xl">
-      <div className="max-w-[1280px] mx-auto px-margin-mobile md:px-margin">
-      <div className="w-full rounded-2xl bg-secondary p-8 md:p-12 flex flex-col md:flex-row items-center justify-between gap-6 text-primary shadow-2xl">
-      <div className="flex flex-col gap-2 text-center md:text-left">
-      <div className="inline-flex items-center gap-2 justify-center md:justify-start">
-      <span className="w-3 h-3 rounded-full bg-primary animate-ping"></span>
-      <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider font-bold">Bury Mobile Tyre Team on Standby</span>
-      </div>
-      <h2 className="font-heading text-[28px] leading-[34px] tracking-[-0.01em] font-extrabold md:text-[40px] md:leading-[48px] md:tracking-[-0.02em] md:font-extrabold font-black">
-                  Emergency Breakdown? We Are 30 Mins Away.
-                </h2>
-      <p className="text-[15px] leading-[24px] opacity-90 max-w-xl">
-                  Direct roadside and on-site tyre fitting throughout Bury and adjacent motorways. Zero membership required. Pay roadside when satisfied.
-                </p>
-      </div>
-      <div className="flex flex-col sm:flex-row items-center gap-4 shrink-0">
-      <a className="inline-flex items-center gap-3 bg-primary-dark hover:bg-primary/60 text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold px-8 py-5 rounded-full transition-transform active:scale-95 shadow-xl" href="tel:07955266077">
-      <PhoneCall className="text-[20px] leading-[26px] font-bold text-secondary h-5 w-5" fill="currentColor" strokeWidth={0} />
-      <span>07955 266 077</span>
-      </a>
-      </div>
-      </div>
-      </div>
-      </section>
+
       </div>
       <LocationMap areaLabel="Bury" />
     </main>

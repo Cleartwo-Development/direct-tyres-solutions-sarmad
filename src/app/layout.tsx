@@ -1,9 +1,12 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Chivo, Inter, JetBrains_Mono } from "next/font/google";
 import Header3 from "@/components/home3/Header3";
 import Footer3 from "@/components/home3/Footer3";
 import OrganizationJsonLd from "@/components/OrganizationJsonLd";
 import FloatingContactButtons from "@/components/FloatingContactButtons";
+import EmergencyBar from "@/components/conversion/EmergencyBar";
+import NavyCallBand from "@/components/conversion/NavyCallBand";
+import StickyContactBar from "@/components/conversion/StickyContactBar";
 import { SITE_URL } from "@/lib/seo";
 import "./globals.css";
 import { SiteJsonLd } from "@/lib/cms";
@@ -59,6 +62,13 @@ export const metadata: Metadata = {
   },
 };
 
+// viewport-fit=cover lets the sticky bar respect the iPhone bottom safe area (env(safe-area-inset-bottom)).
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+};
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
@@ -78,7 +88,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         />
         {/* End Google Tag Manager */}
       </head>
-      <body className="bg-surface text-text-main font-sans antialiased overflow-x-hidden selection:bg-secondary selection:text-primary">
+      <body className="bg-surface text-text-main font-sans antialiased overflow-x-hidden pt-8 max-md:pb-[calc(4rem+env(safe-area-inset-bottom))] selection:bg-secondary selection:text-primary">
         {/* Google Tag Manager (noscript) */}
         <noscript>
           <iframe
@@ -90,10 +100,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </noscript>
         {/* End Google Tag Manager (noscript) */}
         <SiteJsonLd fallback={<OrganizationJsonLd />} />
+        <EmergencyBar />
         <Header3 />
         {children}
+        <NavyCallBand />
         <Footer3 />
         <FloatingContactButtons />
+        <StickyContactBar />
       </body>
     </html>
   );

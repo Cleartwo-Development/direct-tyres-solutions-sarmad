@@ -1,3 +1,6 @@
+import DispatchBadge from "@/components/conversion/DispatchBadge";
+import WhatsAppLink from "@/components/conversion/WhatsAppLink";
+import HeroCaptions from "@/components/conversion/HeroCaptions";
 import Image from "next/image";
 import { ArrowRight, Car, CheckCircle2, ChevronRight, Clock, CreditCard, Disc, HelpCircle, Navigation, Package, PhoneCall, Route, Search, Shield, ShieldCheck, Siren, Star, Timer, Truck, Unlock, Wrench, Zap } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
@@ -14,9 +17,10 @@ export default function HuddersfieldPage() {
       <div className="md:col-span-7 lg:col-span-7 bg-secondary text-primary p-6 sm:p-8 lg:p-10 rounded-2xl flex flex-col justify-between shadow-xl relative overflow-hidden">
       <div className="space-y-4 relative z-10">
       <div className="inline-flex items-center gap-2 bg-primary/10 px-3 py-1 rounded-full w-max">
-      <span className="w-2.5 h-2.5 rounded-full bg-accent animate-pulse"></span>
+      <span className="w-2.5 h-2.5 rounded-full bg-accent"></span>
       <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider text-primary font-bold">West Yorkshire Rapid Response</span>
       </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Huddersfield</DispatchBadge></div>
       <h1 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold lg:text-[56px] lg:leading-[64px] lg:tracking-[-0.02em] lg:font-black uppercase text-primary font-black leading-[1.05]">
                   24/7 Mobile Tyre Fitting in <span className="text-secondary">Huddersfield</span>
                 </h1>
@@ -25,15 +29,17 @@ export default function HuddersfieldPage() {
                 </p>
       </div>
       <div className="pt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-4 relative z-10">
-      <a className="inline-flex items-center justify-center gap-3 bg-primary-dark text-secondary px-8 py-4 rounded-full font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase hover:bg-primary/60 transition-all transform active:scale-95 shadow-lg group" href="tel:07955266077">
+      <a className="inline-flex items-center justify-center gap-3 bg-primary-dark text-secondary px-6 sm:px-8 py-3 sm:py-4 rounded-full font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase hover:bg-primary/60 transition-all transform active:scale-95 shadow-lg group" href="tel:07955266077">
       <PhoneCall className="text-secondary group-hover:rotate-12 transition-transform h-5 w-5" />
       <span>07955 266 077</span>
       </a>
+<WhatsAppLink className="inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase transition-all transform active:scale-95 shadow-lg group bg-[#25D366] text-white hover:brightness-95" />
       <div className="flex items-center gap-2 text-primary/90 text-[14px] leading-[18px] tracking-[0.02em] font-semibold">
       <Zap className="text-accent h-5 w-5" fill="currentColor" strokeWidth={0} />
       <span>Immediate Unit Dispatch • No Tow Required</span>
       </div>
       </div>
+      <HeroCaptions />
       </div>
       {/* Bento 2: Hero Visual Action Cell */}
       <div className="md:col-span-5 lg:col-span-5 min-h-[300px] lg:min-h-[420px] rounded-2xl overflow-hidden relative group bg-primary/60 shadow-xl">
@@ -55,7 +61,7 @@ export default function HuddersfieldPage() {
       <Timer className="text-secondary h-5 w-5" />
       </div>
       <div className="my-4">
-      <div className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold lg:text-[56px] lg:leading-[64px] lg:tracking-[-0.02em] lg:font-black text-secondary font-black">20–35</div>
+      <div className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold lg:text-[56px] lg:leading-[64px] lg:tracking-[-0.02em] lg:font-black text-secondary font-black">20–30</div>
       <div className="font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-white uppercase">Minutes Average Arrival</div>
       </div>
       <p className="text-[13px] leading-[18px] text-gray-400">Continuous tracking across A62, Bradley, Waterloo &amp; town centre.</p>
@@ -333,7 +339,7 @@ export default function HuddersfieldPage() {
       <div>
       <h3 className="font-heading text-[20px] leading-[26px] font-bold text-white font-bold mb-2">Van Deployed En Route</h3>
       <p className="text-[15px] leading-[24px] text-gray-400">
-                  Technician assigned with accurate live GPS tracking. Typical arrival within 20–35 minutes across Huddersfield.
+                  Technician assigned with accurate live GPS tracking. Typical arrival within 20–30 minutes across Huddersfield.
                 </p>
       </div>
       </div>
@@ -535,45 +541,7 @@ export default function HuddersfieldPage() {
       </div>
       </div>
       </section>
-      {/* 9. FINAL CTA: FULL-WIDTH BENTO CELL */}
-      <section className="w-full max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-16">
-      <div className="bg-gradient-to-br from-primary/80 via-primary/60 to-primary-dark p-8 sm:p-12 lg:p-16 rounded-3xl shadow-2xl relative overflow-hidden text-center flex flex-col items-center">
-      {/* Subtle glow orb backdrop */}
-      <div className="absolute -top-24 -left-24 w-96 h-96 bg-secondary/10 rounded-full blur-3xl pointer-events-none"></div>
-      <div className="absolute -bottom-24 -right-24 w-96 h-96 bg-accent/15 rounded-full blur-3xl pointer-events-none"></div>
-      <div className="relative z-10 max-w-3xl space-y-6">
-      <div className="inline-flex items-center gap-2 bg-accent/20 text-gray-300 px-3 py-1 rounded-full text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider font-bold">
-      <span className="w-2 h-2 rounded-full bg-secondary"></span> Huddersfield Standby Unit Live
-              </div>
-      <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold sm:text-[40px] sm:leading-[48px] sm:tracking-[-0.02em] sm:font-extrabold lg:text-[56px] lg:leading-[64px] lg:tracking-[-0.02em] lg:font-black text-white font-black">
-                Stranded In Huddersfield? Let Us Bring The Garage To You.
-              </h2>
-      <p className="text-[18px] leading-[28px] text-white max-w-2xl mx-auto">
-                No tow trucks. No tyre shop queues. Our fully kitted mobile workshop replaces your puncture at home, work, or roadside in 30 minutes.
-              </p>
-      <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-secondary text-primary px-10 py-5 rounded-full font-heading text-[20px] leading-[26px] font-bold uppercase tracking-wider hover:bg-secondary-hover transition-all transform active:scale-95 shadow-xl font-black group" href="tel:07955266077">
-      <PhoneCall className="h-[26px] w-[26px] group-hover:rotate-12 transition-transform" />
-      <span>Call 07955 266 077 Now</span>
-      </a>
-      </div>
-      <div className="pt-4 flex flex-wrap justify-center items-center gap-6 text-[14px] leading-[18px] tracking-[0.02em] font-semibold text-gray-400">
-      <div className="flex items-center gap-1.5">
-      <ShieldCheck className="text-secondary h-[18px] w-[18px]" />
-      <span>24/7 Immediate Dispatch</span>
-      </div>
-      <div className="flex items-center gap-1.5">
-      <ShieldCheck className="text-secondary h-[18px] w-[18px]" />
-      <span>All Major Brands Stocked</span>
-      </div>
-      <div className="flex items-center gap-1.5">
-      <ShieldCheck className="text-secondary h-[18px] w-[18px]" />
-      <span>Direct Roadside Assistance</span>
-      </div>
-      </div>
-      </div>
-      </div>
-      </section>
+
       </div>
       <LocationMap areaLabel="Huddersfield" />
     </main>

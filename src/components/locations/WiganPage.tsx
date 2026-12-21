@@ -1,3 +1,5 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
 import { ArrowRight, Briefcase, ClipboardCheck, CreditCard, HelpCircle, MapPin, MessageCircle, PhoneCall, Route, ShieldCheck, Star, Timer, Truck } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
@@ -7,18 +9,19 @@ export default function WiganPage() {
   return (
     <main className="w-full pt-20 bg-primary-dark">
       {/* HERO SECTION */}
-      <section className="relative w-full overflow-hidden bg-primary-dark min-h-[580px] lg:min-h-[640px] flex items-end">
+      <section className="relative w-full overflow-hidden bg-primary-dark md:min-h-[580px] lg:min-h-[640px] flex items-end">
       <div className="relative absolute inset-0 z-0">
       <Image src="/hero-section-images-936x527.webp" alt="Motorway roadside emergency tyre replacement" fill sizes="(max-width: 1024px) 100vw, 50vw" className="w-full h-full object-cover object-center brightness-75 scale-105" />
       <div className="absolute inset-0 bg-gradient-to-t from-primary-dark via-primary-dark/80 to-transparent"></div>
       <div className="absolute inset-0 bg-primary-dark/40 backdrop-blur-[2px]"></div>
       </div>
-      <div className="relative z-10 w-full max-w-7xl mx-auto px-6 lg:px-8 pt-24 pb-16">
+      <div className="relative z-10 w-full max-w-7xl mx-auto px-6 lg:px-8 pt-8 md:pt-24 pb-16">
       <div className="max-w-3xl">
       <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary/20 text-secondary text-[11px] leading-[14px] tracking-[0.06em] font-bold mb-4">
-      <span className="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+      <span className="w-2 h-2 rounded-full bg-secondary"></span>
                 24/7 RAPID DISPATCH ACROSS GREATER MANCHESTER &amp; WIGAN
               </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Wigan</DispatchBadge></div>
       <h1 className="text-[36px] leading-[42px] tracking-[-0.01em] font-black lg:text-[56px] lg:leading-[64px] lg:tracking-[-0.02em] lg:font-black font-heading text-white mb-4">
                 24/7 Mobile Tyre Fitting in <span className="text-secondary">Wigan</span>
               </h1>
@@ -26,15 +29,16 @@ export default function WiganPage() {
                 Immediate roadside, retail park, and residential emergency tyre fitting across Wigan, Robin Park Retail Park, M6 Junctions 25–27, and the A49 corridor. Vans equipped with laser balancing and high-capacity tyre changers ready for immediate deployment.
               </p>
       <div className="flex flex-wrap items-center gap-4">
-      <a className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-secondary text-primary text-[14px] leading-[18px] tracking-[0.02em] font-semibold hover:bg-secondary-hover transition-all shadow-lg active:scale-95" href="tel:07955266077">
+      <a className="inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary text-primary text-[14px] leading-[18px] tracking-[0.02em] font-semibold hover:bg-secondary-hover transition-all shadow-lg active:scale-95" href="tel:07955266077">
       <PhoneCall className="h-[20px] w-[20px]" fill="currentColor" strokeWidth={0} />
                   Call 07955 266 077
                 </a>
-      <a className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-primary/80 text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold hover:bg-primary transition-all shadow-md active:scale-95" href="https://wa.me/447955266077">
+      <a className="inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-primary/80 text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold hover:bg-primary transition-all shadow-md active:scale-95" href="https://wa.me/447955266077">
       <MessageCircle className="text-gray-400 h-[20px] w-[20px]" />
                   WhatsApp Instant Quote
                 </a>
       </div>
+      <HeroCaptions />
       </div>
       </div>
       </section>
@@ -48,7 +52,7 @@ export default function WiganPage() {
       <Timer className="text-secondary h-[20px] w-[20px]" />
       <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase text-gray-400">Avg Arrival</span>
       </div>
-      <div className="text-[30px] leading-[38px] font-bold font-heading text-white">25–35 Mins</div>
+      <div className="text-[30px] leading-[38px] font-bold font-heading text-white">20–30 Mins</div>
       <p className="text-[13px] leading-[18px] text-gray-400/80 mt-1">Live traffic routing</p>
       </div>
       <div className="bg-primary/60 rounded-2xl p-5 shadow-sm">
@@ -72,8 +76,8 @@ export default function WiganPage() {
       <Star className="text-secondary h-[20px] w-[20px]" fill="currentColor" strokeWidth={0} />
       <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase text-gray-400">Rating</span>
       </div>
-      <div className="text-[30px] leading-[38px] font-bold font-heading text-white">4.9 / 5.0</div>
-      <p className="text-[13px] leading-[18px] text-gray-400/80 mt-1">Verified TrustScore</p>
+      <div className="text-[30px] leading-[38px] font-bold font-heading text-white">4.8 / 5.0</div>
+      <p className="text-[13px] leading-[18px] text-gray-400/80 mt-1">Verified on Google</p>
       </div>
       </div>
       </div>
@@ -376,7 +380,7 @@ export default function WiganPage() {
                   How quickly can a van reach Robin Park or M6?
                 </h3>
       <p className="text-[13px] leading-[18px] text-gray-400">
-                  Our average arrival window across central Wigan, Robin Park, and M6 Junctions 25–27 is 25 to 35 minutes. Our dispatch operators track live motorway flow to ensure the fastest response vehicle reaches your coordinates without delay.
+                  Our average arrival window across central Wigan, Robin Park, and M6 Junctions 25–27 is 20 to 30 minutes. Our dispatch operators track live motorway flow to ensure the fastest response vehicle reaches your coordinates without delay.
                 </p>
       </div>
       <div className="bg-primary/60 rounded-2xl p-6 shadow-sm">
@@ -409,35 +413,7 @@ export default function WiganPage() {
       </div>
       </div>
       </section>
-      {/* FINAL CTA (SOLID GOLD FULL-WIDTH BAR) */}
-      <section className="w-full bg-secondary text-primary-dark py-14">
-      <div className="max-w-7xl mx-auto px-6 lg:px-8">
-      <div className="flex flex-col lg:flex-row items-center justify-between gap-8 text-center lg:text-left">
-      <div>
-      <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary-dark/10 text-primary-dark text-[11px] leading-[14px] tracking-[0.06em] font-bold font-bold uppercase mb-3">
-      <span className="w-2 h-2 rounded-full bg-primary-dark animate-ping"></span>
-                  Vans Available Now In Wigan &amp; Surrounding Towns
-                </div>
-      <h2 className="text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold font-heading text-primary-dark mb-2">
-                  Stranded with a Flat Tyre in Wigan?
-                </h2>
-      <p className="text-[18px] leading-[28px] text-primary-dark/80 max-w-xl">
-                  24/7 emergency dispatch to Robin Park, M6 J25–J27, Standish, Leigh, and your home driveway. Instant tyre arrival in under 35 minutes.
-                </p>
-      </div>
-      <div className="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-primary-dark text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold hover:bg-primary-dark transition-all shadow-xl active:scale-95" href="tel:07955266077">
-      <PhoneCall className="h-[20px] w-[20px]" fill="currentColor" strokeWidth={0} />
-                  Call 07955 266 077
-                </a>
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-white/20 hover:bg-white/30 text-primary-dark text-[14px] leading-[18px] tracking-[0.02em] font-semibold transition-all border border-primary-dark/20 active:scale-95" href="https://wa.me/447955266077">
-      <MessageCircle className="h-[20px] w-[20px]" />
-                  WhatsApp Quote
-                </a>
-      </div>
-      </div>
-      </div>
-      </section>
+
       <LocationMap areaLabel="Wigan" />
     </main>
   );

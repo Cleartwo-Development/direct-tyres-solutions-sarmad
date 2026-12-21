@@ -1,4 +1,6 @@
-import { ArrowRight, Check, CircleDot, Clock, Compass, Headphones, HelpCircle, MapPin, MessageCircle, Navigation, PhoneCall, Route, ShieldCheck, Siren, Truck } from "lucide-react";
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
+import { ArrowRight, Check, CircleDot, Clock, Compass, HelpCircle, MapPin, MessageCircle, Navigation, PhoneCall, Route, ShieldCheck, Siren, Truck } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
 import HeroTeaserCard from "@/components/HeroTeaserCard";
 
@@ -19,6 +21,7 @@ export default function HeywoodPage() {
       <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider text-gray-400">24/7 Rapid Response Unit • Heywood &amp; M62 Corridor</span>
       </div>
       {/* H1 Page Title */}
+      <div className="mb-4 flex"><DispatchBadge>Fitters on call now in Heywood</DispatchBadge></div>
       <h1 className="text-[36px] leading-[42px] tracking-[-0.01em] font-black md:text-[56px] md:leading-[64px] md:tracking-[-0.02em] md:font-black font-heading text-white max-w-4xl uppercase">
               24/7 Mobile Tyre Fitting in <span className="text-secondary">Heywood</span>
             </h1>
@@ -28,15 +31,16 @@ export default function HeywoodPage() {
             </p>
       {/* Tactical CTAs */}
       <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
-      <a className="inline-flex items-center gap-3 rounded-full bg-secondary px-8 py-4 text-[16px] leading-[22px] tracking-[0.01em] font-bold font-heading uppercase text-white shadow-xl hover:bg-secondary-hover active:scale-95 transition-all" href="tel:07955266077">
+      <a className="inline-flex items-center gap-3 rounded-full bg-secondary px-6 sm:px-8 py-3 sm:py-4 text-[16px] leading-[22px] tracking-[0.01em] font-bold font-heading uppercase text-white shadow-xl hover:bg-secondary-hover active:scale-95 transition-all" href="tel:07955266077">
       <PhoneCall className="h-[24px] w-[24px]" />
       <span>Call 07955 266 077</span>
       </a>
-      <a className="inline-flex items-center gap-3 rounded-full bg-primary/80 px-8 py-4 text-[16px] leading-[22px] tracking-[0.01em] font-bold font-heading uppercase text-white shadow-lg hover:bg-primary transition-all" href="https://wa.me/447955266077">
+      <a className="inline-flex items-center gap-3 rounded-full bg-primary/80 px-6 sm:px-8 py-3 sm:py-4 text-[16px] leading-[22px] tracking-[0.01em] font-bold font-heading uppercase text-white shadow-lg hover:bg-primary transition-all" href="https://wa.me/447955266077">
       <MessageCircle className="h-[24px] w-[24px] text-accent" />
       <span>WhatsApp Fitter</span>
       </a>
       </div>
+      <HeroCaptions className="text-center" />
       {/* Live Notification Strip */}
       <div className="mt-8 inline-flex items-center gap-2 rounded-lg bg-primary-dark/80 px-4 py-2 text-[11px] leading-[14px] tracking-[0.06em] font-bold text-gray-400">
       <ShieldCheck className="h-[18px] w-[18px] text-secondary" />
@@ -429,7 +433,7 @@ export default function HeywoodPage() {
       <div>
       <h4 className="text-[16px] leading-[22px] tracking-[0.01em] font-bold font-heading text-white">How quickly can a fitter reach me on the M62 near Junction 19?</h4>
       <p className="text-[13px] leading-[18px] text-gray-400/70 mt-2">
-                      Our active patrol units typically reach stranded vehicles on M62 J19 slip roads and nearby laybys within 25 to 35 minutes depending on live motorway traffic conditions.
+                      Our active patrol units typically reach stranded vehicles on M62 J19 slip roads and nearby laybys within 20 to 30 minutes depending on live motorway traffic conditions.
                     </p>
       </div>
       </div>
@@ -543,36 +547,7 @@ export default function HeywoodPage() {
       </div>
       </div>
       </section>
-      {/* FINAL CTA: Full-width Flat Bar with Key Stats */}
-      <section className="w-full bg-primary-dark py-10 shadow-inner">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-      <div className="flex flex-col lg:flex-row items-center justify-between gap-6 bg-primary/80 rounded-2xl p-6 lg:p-8">
-      <div className="flex flex-col sm:flex-row items-center gap-4 sm:gap-6 text-center sm:text-left">
-      <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-secondary text-white">
-      <Headphones className="h-[32px] w-[32px]" />
-      </div>
-      <div>
-      <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2 text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider text-gray-400">
-      <span>30-Min Avg Dispatch</span>
-      <span>•</span>
-      <span>No Towing Required</span>
-      <span>•</span>
-      <span>24/7/365 On Call</span>
-      </div>
-      <h3 className="text-[20px] leading-[26px] font-bold md:text-[30px] md:leading-[38px] md:font-bold font-heading text-white mt-1">
-                    Stranded in Heywood or M62 J19? We are on standby.
-                  </h3>
-      </div>
-      </div>
-      <div className="flex flex-wrap items-center justify-center gap-4 shrink-0">
-      <a className="inline-flex items-center gap-3 rounded-full bg-secondary px-8 py-4 text-[16px] leading-[22px] tracking-[0.01em] font-bold font-heading uppercase text-white shadow-2xl hover:bg-secondary-hover active:scale-95 transition-all" href="tel:07955266077">
-      <PhoneCall className="h-[24px] w-[24px]" />
-      <span>Call 07955 266 077 Now</span>
-      </a>
-      </div>
-      </div>
-      </div>
-      </section>
+
       <LocationMap areaLabel="Heywood" />
     </main>
   );

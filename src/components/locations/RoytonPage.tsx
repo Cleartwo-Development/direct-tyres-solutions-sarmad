@@ -1,3 +1,6 @@
+import DispatchBadge from "@/components/conversion/DispatchBadge";
+import WhatsAppLink from "@/components/conversion/WhatsAppLink";
+import HeroCaptions from "@/components/conversion/HeroCaptions";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -37,13 +40,14 @@ export default function RoytonPage() {
               </span>
               <span className="text-[11px] font-bold uppercase tracking-[0.06em] text-secondary-hover">Royton Rapid Response Unit</span>
               <span className="text-white/40">/</span>
-              <span className="text-xs font-bold text-secondary">20-35 Min ETA</span>
+              <span className="text-xs font-bold text-secondary">20–30 Min ETA</span>
             </div>
+            <div className="mb-4 flex"><DispatchBadge>Fitters on call now in Royton</DispatchBadge></div>
             <h1 className="font-heading uppercase text-[36px] leading-[44px] md:text-[56px] md:leading-[64px] tracking-[-0.02em] md:tracking-[-0.03em] font-extrabold mb-4">
               24/7 Mobile Tyre Fitting in <span className="text-secondary-hover">Royton</span>
             </h1>
             <p className="text-lg text-white/70 max-w-2xl mb-6 leading-relaxed">
-              Workshop-grade mobile tyre changes direct to your location in Royton in 20–35 minutes. Professional roadside recovery, doorstep fitting, and puncture solutions on-demand.
+              Workshop-grade mobile tyre changes direct to your location in Royton in 20–30 minutes. Professional roadside recovery, doorstep fitting, and puncture solutions on-demand.
             </p>
             <div className="flex items-center gap-3 px-4 py-2 rounded-full bg-white/5 mb-8">
               <div className="flex items-center text-secondary">
@@ -51,24 +55,26 @@ export default function RoytonPage() {
                   <Star key={i} className="h-[18px] w-[18px]" fill="currentColor" strokeWidth={0} />
                 ))}
               </div>
-              <span className="text-sm font-bold text-white">4.9 / 5.0</span>
+              <span className="text-sm font-bold text-white">4.8 / 5.0</span>
               <span className="text-sm text-white/70 hidden sm:inline">• 180+ Local Royton Callouts</span>
             </div>
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full sm:w-auto">
               <a
-                className="inline-flex items-center justify-center gap-2 px-8 py-3 rounded-lg bg-secondary text-primary hover:bg-secondary-hover text-lg font-semibold shadow-xl transition-all"
+                className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 rounded-lg bg-secondary text-primary hover:bg-secondary-hover text-base sm:text-lg font-semibold shadow-xl transition-all"
                 href="tel:07955266077"
               >
                 <PhoneCall className="h-[22px] w-[22px]" />
                 <span>Call Now: 07955 266 077</span>
               </a>
+<WhatsAppLink className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 rounded-lg text-base sm:text-lg font-semibold shadow-xl transition-all bg-[#25D366] text-white hover:brightness-95" />
               <Link
                 className="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-white/10 hover:bg-white/20 text-white text-sm font-semibold transition-colors"
-                href="/#contact"
+                href="#contact"
               >
                 Get an Instant Quote
               </Link>
             </div>
+            <HeroCaptions />
           </div>
           <div className="lg:col-span-5 relative">
             <div className="relative rounded-2xl overflow-hidden shadow-2xl bg-primary/60 border border-white/10">
@@ -148,7 +154,7 @@ export default function RoytonPage() {
                 </p>
               </div>
               <div className="mt-6 flex items-center justify-between z-10 pt-4">
-                <span className="text-sm font-bold text-secondary">Guaranteed 20–35 min rapid dispatch window</span>
+                <span className="text-sm font-bold text-secondary">Guaranteed 20–30 min rapid dispatch window</span>
                 <a className="inline-flex items-center gap-1 text-secondary-hover hover:text-white text-sm font-semibold transition-colors" href="tel:07955266077">
                   Request Urgent Van →
                 </a>
@@ -231,7 +237,7 @@ export default function RoytonPage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
               { n: "01", icon: Smartphone, title: "Call or Request Online", body: "Share your location in Royton and tyre specifications (or registration plate). We confirm transparent fixed quotes instantly on the line.", note: "INSTANT TELEPHONE DISPATCH" },
-              { n: "02", icon: MapPin, title: "Rapid Royton Arrival", body: "Our mobile fitting unit arrives at your roadside breakdown or private driveway within 20–35 minutes with tyres pre-loaded.", note: "LIVE GPS ARRIVAL UPDATES" },
+              { n: "02", icon: MapPin, title: "Rapid Royton Arrival", body: "Our mobile fitting unit arrives at your roadside breakdown or private driveway within 20–30 minutes with tyres pre-loaded.", note: "LIVE GPS ARRIVAL UPDATES" },
               { n: "03", icon: CheckCircle2, title: "Fitted, Balanced & Driven", body: "We mount, electronically balance, replace rubber valves, and torque check your bolts. Contactless card payment accepted on the spot.", note: "100% ROADSIDE RECOVERY" },
             ].map((step) => (
               <div key={step.n} className="bg-primary/60 border border-white/10 rounded-2xl p-6 shadow-sm flex flex-col justify-between">
@@ -343,7 +349,7 @@ export default function RoytonPage() {
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 mt-4 text-white">
                 <div>
                   <p className="text-[11px] font-bold uppercase text-white">Response Time</p>
-                  <p className="text-lg font-semibold text-white">20–35 Mins</p>
+                  <p className="text-lg font-semibold text-white">20–30 Mins</p>
                 </div>
                 <div>
                   <p className="text-[11px] font-bold uppercase text-white">Callout Windows</p>
@@ -385,7 +391,7 @@ export default function RoytonPage() {
           </div>
           <div className="space-y-3">
             {[
-              { q: "How quickly can your tyre van reach me in Royton?", a: "Our typical arrival window across Royton is 20 to 35 minutes. We strategically position mobile vans near major arterial links including the A671 Rochdale Road and A663 Broadway, ensuring rapid dispatch directly to your home, roadside stop, or work premises." },
+              { q: "How quickly can your tyre van reach me in Royton?", a: "Our typical arrival window across Royton is 20 to 30 minutes. We strategically position mobile vans near major arterial links including the A671 Rochdale Road and A663 Broadway, ensuring rapid dispatch directly to your home, roadside stop, or work premises." },
               { q: "Can you repair my puncture roadside, or will I need a new tyre?", a: "We adhere strictly to British Standard BS AU 159. If the puncture occurs in the central three-quarters of the tread and the tyre structure or sidewall is undamaged, we can perform a permanent vulcanized patch repair roadside. We also carry a replacement tyre in your vehicle's specific size in case the tyre cannot safely be repaired." },
               { q: "Can your mobile workshop service steep residential driveways or hills?", a: "Yes. Many properties around Tandle Hill and High Barn feature steep incline driveways. Our technicians carry specialized low-profile commercial hydraulic jacks, wheel chocks, and leveling safety equipment to safely lift and secure your vehicle on gradients or roadside curbs." },
               { q: "Do you responsibly dispose of my damaged or old tyres?", a: "Absolutely. Old tyre casing disposal is handled in an environmentally certified manner. We remove your scrap casing and ensure it is sent to registered UK tyre recycling facilities to be repurposed into playground surfaces, safety crumb rubber, or retreads." },
@@ -419,7 +425,7 @@ export default function RoytonPage() {
               <div className="flex items-center gap-4">
                 <div className="flex items-center gap-1">
                   <span className="w-3 h-3 rounded-full bg-secondary inline-block" />
-                  <span className="text-sm text-white">Average Reach: 20–35 Mins</span>
+                  <span className="text-sm text-white">Average Reach: 20–30 Mins</span>
                 </div>
                 <div className="flex items-center gap-1">
                   <span className="w-3 h-3 rounded-full bg-secondary inline-block" />
@@ -428,47 +434,6 @@ export default function RoytonPage() {
               </div>
             </div>
             <LocationMapEmbed areaLabel="Royton" />
-          </div>
-        </div>
-      </section>
-
-      {/* 10. CLOSING CTA */}
-      <section className="w-full bg-secondary py-16 relative overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 md:px-6 lg:px-8 relative z-10 text-center">
-          <div className="bg-primary text-white rounded-3xl p-8 md:p-12 shadow-2xl">
-            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary/30 text-secondary-hover text-[11px] font-bold uppercase tracking-[0.06em] mb-4">
-              <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75" />
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-secondary" />
-              </span>
-              On-Call Dispatchers Ready
-            </span>
-            <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-bold text-white max-w-3xl mx-auto">
-              Stuck with a flat tyre in Royton? We&rsquo;re on our way.
-            </h2>
-            <p className="text-lg text-white/70 max-w-2xl mx-auto mt-2 leading-relaxed">
-              Don&rsquo;t let a flat tyre strand you on Rochdale Road or trap your car on your driveway. Call our rapid roadside squad now for immediate dispatch.
-            </p>
-            <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
-              <a
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-12 py-4 rounded-lg bg-secondary text-primary hover:bg-secondary-hover text-lg font-semibold shadow-2xl transition-all"
-                href="tel:07955266077"
-              >
-                <PhoneCall className="h-6 w-6" />
-                <span>Call 07955 266 077</span>
-              </a>
-              <Link
-                className="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-lg bg-white/10 hover:bg-white/20 text-white text-lg font-semibold transition-colors"
-                href="/#contact"
-              >
-                Request Online Callback
-              </Link>
-            </div>
-            <div className="mt-6 flex flex-wrap items-center justify-center gap-4 text-white/70 text-sm">
-              <span>• No membership required</span>
-              <span>• Fixed pricing upfront</span>
-              <span>• All major credit cards taken</span>
-            </div>
           </div>
         </div>
       </section>

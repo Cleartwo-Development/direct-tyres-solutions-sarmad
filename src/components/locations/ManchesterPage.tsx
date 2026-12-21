@@ -1,3 +1,6 @@
+import DispatchBadge from "@/components/conversion/DispatchBadge";
+import WhatsAppLink from "@/components/conversion/WhatsAppLink";
+import HeroCaptions from "@/components/conversion/HeroCaptions";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -43,14 +46,15 @@ export default function ManchesterPage() {
                   <Star key={i} className="h-[18px] w-[18px]" fill="currentColor" strokeWidth={0} />
                 ))}
               </div>
-              <span className="text-sm font-bold text-white">4.9 / 5.0</span>
+              <span className="text-sm font-bold text-white">4.8 / 5.0</span>
               <span className="text-white/70 text-xs">• Over 1,400+ Verified Greater Manchester Callouts</span>
             </div>
+            <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Manchester</DispatchBadge></div>
             <h1 className="font-heading uppercase text-[40px] leading-none md:text-[56px] tracking-tight font-extrabold text-white">
               24/7 Mobile Tyre Fitting in <span className="text-secondary-hover">Manchester</span>
             </h1>
             <p className="text-lg text-white max-w-2xl leading-relaxed">
-              Greater Manchester&rsquo;s premier emergency mobile tyre fitting fleet — 20–35 minute dispatch to your roadside, office, or driveway.
+              Greater Manchester&rsquo;s premier emergency mobile tyre fitting fleet — 20–30 minute dispatch to your roadside, office, or driveway.
             </p>
             <div className="flex flex-wrap items-center gap-3 text-white">
               <div className="flex items-center gap-2 bg-primary-dark/60 px-3 py-1.5 rounded-lg">
@@ -66,21 +70,23 @@ export default function ManchesterPage() {
                 <span className="text-[11px] font-bold uppercase tracking-wider text-white">Heavy Commercial &amp; Runflat Ready</span>
               </div>
             </div>
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2 w-full sm:w-auto">
+            <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-4 pt-2 w-full sm:w-auto">
               <a
-                className="inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-lg bg-secondary text-primary hover:bg-secondary-hover transition-all shadow-md font-bold"
+                className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-3.5 rounded-lg bg-secondary text-primary hover:bg-secondary-hover transition-all shadow-md font-bold"
                 href="tel:07955266077"
               >
-                <PhoneCall className="h-5 w-5 text-secondary" />
-                <span>Call Now: 07955 266 077</span>
+                <PhoneCall className="h-5 w-5 text-primary" />
+                <span className="whitespace-nowrap">Call Now: 07955 266 077</span>
               </a>
+              <WhatsAppLink className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-3.5 rounded-lg bg-[#25D366] text-white hover:brightness-95 transition-all shadow-md font-bold" />
               <a
-                className="inline-flex items-center justify-center px-6 py-3.5 rounded-lg bg-white/15 text-white hover:bg-white/25 transition-all text-sm font-semibold"
+                className="inline-flex items-center justify-center px-6 py-3 sm:py-3.5 rounded-lg bg-white/15 text-white hover:bg-white/25 transition-all text-sm font-semibold"
                 href="#services"
               >
                 View Services &amp; Pricing
               </a>
             </div>
+            <HeroCaptions />
           </div>
           <div className="lg:col-span-5">
             <div className="bg-primary/60 border border-white/10 rounded-xl p-6 shadow-xl">
@@ -194,7 +200,7 @@ export default function ManchesterPage() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { icon: Disc, title: "Rapid Mobile Tyre Fitting in Manchester", body: "Emergency roadside or driveway tyre replacements. We stock Michelin, Goodyear, Pirelli, and budget options with rim diameters from 14\" to 23\" ready for dispatch across Manchester.", note: "Dispatch: 20-35 mins", cta: "Request Van" },
+              { icon: Disc, title: "Rapid Mobile Tyre Fitting in Manchester", body: "Emergency roadside or driveway tyre replacements. We stock Michelin, Goodyear, Pirelli, and budget options with rim diameters from 14\" to 23\" ready for dispatch across Manchester.", note: "Dispatch: 20–30 mins", cta: "Request Van" },
               { icon: Target, title: "On-Site Wheel Balancing in Manchester", body: "Eliminate motorway vibrations after hard pothole impacts on the Mancunian Way. Our vans carry mobile dynamic computer spin balancers for mirror-smooth high-speed driving.", note: "Precision Calibrated", cta: "Book Balance" },
               { icon: Wrench, title: "Fast Roadside Puncture Repairs in Manchester", body: "Safe, British Standard (BS AU 159) internal combi-plug repairs wherever you are parked. If the tread is safely patchable, we repair it directly and save you purchasing a replacement.", note: "BS AU 159 Standard", cta: "Repair Tyre" },
               { icon: Unlock, title: "24/7 Locking Wheel Nut Removal in Manchester", body: "Lost your security key or rounded off locking nuts? Our mobile crews utilize specialized non-destructive extractor tooling to free wheels without scratching premium alloy rims.", note: "No Rim Damage", cta: "Free Wheels" },
@@ -231,13 +237,13 @@ export default function ManchesterPage() {
             </div>
             <div className="bg-primary/60 border border-white/10 px-4 py-2 rounded-full shadow-sm flex items-center gap-2">
               <span className="w-2.5 h-2.5 rounded-full bg-secondary animate-ping" />
-              <span className="text-secondary-hover text-[11px] font-bold uppercase tracking-wider">RESPONSE WINDOW: 20-35 MINS ACROSS MANCHESTER</span>
+              <span className="text-secondary-hover text-[11px] font-bold uppercase tracking-wider">RESPONSE WINDOW: 20–30 MINS ACROSS MANCHESTER</span>
             </div>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
               { n: "01", icon: PhoneCall, title: "Call or Send Reg", body: "Provide your location (postcode, street name, or motorway marker) and tyre size or registration plate. We give you a fixed quote immediately.", bg: "bg-primary" },
-              { n: "02", icon: Wrench, title: "Technician Dispatched", body: "Our nearest mobile service van navigates via live traffic routes directly to your car. Average Manchester arrival stands at 20–35 minutes.", bg: "bg-secondary" },
+              { n: "02", icon: Wrench, title: "Technician Dispatched", body: "Our nearest mobile service van navigates via live traffic routes directly to your car. Average Manchester arrival stands at 20–30 minutes.", bg: "bg-secondary" },
               { n: "03", icon: CheckCircle2, title: "Fitted & Rolling", body: "We change, precision-balance, torque the lug nuts to manufacturer specifications, and safely scrap the blown casing. Pay via card on-site.", bg: "bg-primary" },
             ].map((step) => (
               <div key={step.n} className="bg-primary/60 border border-white/10 rounded-xl p-6 shadow-sm relative flex flex-col">
@@ -399,7 +405,7 @@ export default function ManchesterPage() {
                 <span className="text-[11px] uppercase">Live Response Grid</span>
               </div>
               <h3 className="font-heading text-[30px] leading-[38px] font-bold text-white">
-                20–35 Minute Service Perimeter Around Manchester
+                20–30 Minute Service Perimeter Around Manchester
               </h3>
               <p className="text-base text-gray-300">
                 Stationed centrally with quick access to the Mancunian Way, M60 ring, and Regent Road corridor. Vans loop constantly to bypass rush-hour gridlock.
@@ -407,39 +413,6 @@ export default function ManchesterPage() {
             </div>
             <div className="lg:col-span-7">
               <LocationMapEmbed areaLabel="Manchester" />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 10. CLOSING CTA */}
-      <section className="w-full bg-secondary py-16 relative overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 md:px-6 lg:px-8 relative z-10 text-center">
-          <div className="bg-primary text-white rounded-3xl p-8 md:p-12 shadow-2xl">
-            <div className="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-white/10 text-secondary text-[11px] font-bold uppercase tracking-[0.06em] mb-4">
-              <span className="h-2 w-2 rounded-full bg-secondary animate-pulse" />
-              Immediate 24/7 Mobile Assistance
-            </div>
-            <h2 className="font-heading text-[40px] leading-[48px] md:text-[56px] md:leading-[64px] tracking-[-0.02em] md:tracking-[-0.03em] font-bold text-white mb-4 max-w-3xl mx-auto">
-              Stuck with a tyre in Manchester? We&rsquo;re on our way.
-            </h2>
-            <p className="text-lg text-white max-w-2xl mx-auto mb-8">
-              Don&rsquo;t risk driving on a flat across the city. Our nearest available technician can be with you in 20–35 minutes.
-            </p>
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <a
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-lg bg-secondary text-primary hover:bg-secondary-hover transition-all shadow-2xl text-lg font-semibold"
-                href="tel:07955266077"
-              >
-                <PhoneCall className="h-6 w-6" />
-                <span>Call 07955 266 077</span>
-              </a>
-              <Link
-                className="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-lg bg-white/10 hover:bg-white/20 text-white text-sm font-semibold transition-colors"
-                href="/#contact"
-              >
-                Book Online Appointment
-              </Link>
             </div>
           </div>
         </div>

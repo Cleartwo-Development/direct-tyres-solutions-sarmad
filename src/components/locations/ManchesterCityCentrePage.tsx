@@ -1,3 +1,6 @@
+import DispatchBadge from "@/components/conversion/DispatchBadge";
+import WhatsAppLink from "@/components/conversion/WhatsAppLink";
+import HeroCaptions from "@/components/conversion/HeroCaptions";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -39,11 +42,12 @@ export default function ManchesterCityCentrePage() {
                 </div>
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 backdrop-blur-md">
                   <Star className="h-[18px] w-[18px] text-secondary" fill="currentColor" strokeWidth={0} />
-                  <span className="text-sm font-bold text-white">4.9 / 5.0</span>
+                  <span className="text-sm font-bold text-white">4.8 / 5.0</span>
                   <span className="text-sm text-secondary-hover hidden sm:inline">(840+ City Centre Drivers Rescued)</span>
                 </div>
               </div>
               <div className="space-y-2">
+                <div className="mb-4 flex"><DispatchBadge>Fitters on call now in Manchester City Centre</DispatchBadge></div>
                 <h1 className="font-heading uppercase text-[40px] leading-[1.08] md:text-[56px] tracking-tight">
                   24/7 Mobile Tyre Fitting in{" "}
                   <span className="text-secondary">Manchester City Centre</span>
@@ -55,20 +59,22 @@ export default function ManchesterCityCentrePage() {
               <div className="h-1 w-28 bg-gradient-to-r from-secondary via-secondary/15 to-transparent rounded-full shadow-[0_0_12px_rgba(27,97,255,0.7)]" />
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
                 <a
-                  className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-lg bg-secondary text-primary hover:bg-secondary-hover transition-all shadow-[0_0_24px_rgba(27,97,255,0.45)] hover:shadow-[0_0_32px_rgba(27,97,255,0.6)] text-lg font-semibold"
+                  className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 rounded-lg bg-secondary text-primary hover:bg-secondary-hover transition-all shadow-[0_0_24px_rgba(27,97,255,0.45)] hover:shadow-[0_0_32px_rgba(27,97,255,0.6)] text-base sm:text-lg font-semibold"
                   href="tel:07955266077"
                 >
-                  <PhoneCall className="h-[22px] w-[22px] text-secondary" />
+                  <PhoneCall className="h-[22px] w-[22px] text-primary" />
                   <span>Call 07955 266 077</span>
                 </a>
+<WhatsAppLink className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 rounded-lg transition-all shadow-[0_0_24px_rgba(27,97,255,0.45)] hover:shadow-[0_0_32px_rgba(27,97,255,0.6)] text-base sm:text-lg font-semibold bg-[#25D366] text-white hover:brightness-95" />
                 <Link
-                  className="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-lg bg-white/10 hover:bg-white/15 backdrop-blur-md text-white text-sm font-semibold transition-colors"
-                  href="/#contact"
+                  className="inline-flex items-center justify-center gap-2 px-6 py-3 sm:py-4 rounded-lg bg-white/10 hover:bg-white/15 backdrop-blur-md text-white text-sm font-semibold transition-colors"
+                  href="#contact"
                 >
                   <span>Get Immediate Quote</span>
                   <ArrowRight className="h-[18px] w-[18px]" />
                 </Link>
               </div>
+              <HeroCaptions />
               <div className="grid grid-cols-3 gap-4 max-w-xl">
                 {[
                   ["15-30m", "Avg City Centre ETA"],
@@ -366,38 +372,6 @@ export default function ManchesterCityCentrePage() {
             </div>
             <div className="lg:col-span-7">
               <LocationMapEmbed areaLabel="Manchester City Centre" />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 10. CLOSING CTA */}
-      <section className="bg-secondary py-16 relative overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 md:px-6 lg:px-8 relative z-10 text-center">
-          <div className="bg-primary-dark text-white rounded-3xl p-8 md:p-12 shadow-2xl">
-            <div className="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-secondary/20 text-secondary-hover mb-4">
-              <span className="text-[11px] font-bold uppercase tracking-[0.06em]">Immediate 24/7 Mobile Assistance</span>
-            </div>
-            <h2 className="font-heading text-[40px] leading-[48px] md:text-[56px] md:leading-[64px] tracking-[-0.02em] md:tracking-[-0.03em] text-white mb-4 max-w-3xl mx-auto">
-              Stuck with a tyre in Manchester City Centre? We&rsquo;re on our way.
-            </h2>
-            <p className="text-lg text-white max-w-xl mx-auto mb-8">
-              Whether you&rsquo;re on Deansgate, in a Spinningfields basement, or on level 4 of an NCP, our low-clearance vans get to you fast.
-            </p>
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <a
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-lg bg-secondary text-primary hover:bg-secondary-hover transition-all shadow-lg text-lg font-semibold"
-                href="tel:07955266077"
-              >
-                <PhoneCall className="h-6 w-6 text-secondary" />
-                <span>Call 07955 266 077</span>
-              </a>
-              <Link
-                className="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-lg bg-white/10 text-white hover:bg-white/20 transition-colors text-sm font-semibold"
-                href="/#contact"
-              >
-                Request Online Callback
-              </Link>
             </div>
           </div>
         </div>

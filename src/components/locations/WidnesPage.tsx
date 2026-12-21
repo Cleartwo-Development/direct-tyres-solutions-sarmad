@@ -1,3 +1,5 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
 import { CheckCircle2, ChevronDown, Clock, Gauge, MapPin, MessageCircle, Navigation, PhoneCall, ShieldCheck, Siren, Star, Truck } from "lucide-react";
 import LocationMapEmbed from "@/components/LocationMapEmbed";
@@ -23,6 +25,7 @@ export default function WidnesPage() {
       <span>24/7 Rapid Mobile Dispatch • Widnes &amp; Trafford</span>
       </div>
       {/* Main Headline */}
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Widnes</DispatchBadge></div>
       <h1 className="font-heading text-[36px] leading-[42px] tracking-[-0.01em] font-black sm:text-[56px] sm:leading-[64px] sm:tracking-[-0.02em] sm:font-black text-white max-w-4xl text-balance mb-space-md drop-shadow-sm">
               24/7 Mobile Tyre Fitting in <span className="text-secondary">Widnes</span>
             </h1>
@@ -32,15 +35,16 @@ export default function WidnesPage() {
             </p>
       {/* Action Buttons */}
       <div className="flex flex-col sm:flex-row items-center gap-space-md w-full sm:w-auto">
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-space-sm px-8 py-4 rounded-full bg-secondary text-primary font-heading hover:bg-secondary-hover transition-all duration-200 shadow-xl active:scale-95 group" href="tel:07955266077">
+      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-space-sm px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary text-primary font-heading hover:bg-secondary-hover transition-all duration-200 shadow-xl active:scale-95 group" href="tel:07955266077">
       <PhoneCall className="h-5 w-5 group-hover:rotate-12 transition-transform" />
       <span>Call 07955 266 077</span>
       </a>
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-space-sm px-8 py-4 rounded-full bg-primary/80 text-white hover:bg-primary transition-all duration-200 backdrop-blur-md shadow-sm" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
+      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-space-sm px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-primary/80 text-white hover:bg-primary transition-all duration-200 backdrop-blur-md shadow-sm" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
       <MessageCircle className="h-5 w-5 text-accent" />
       <span>Message on WhatsApp</span>
       </a>
       </div>
+      <HeroCaptions />
       {/* Local Quick Indicators */}
       <div className="mt-space-xl grid grid-cols-2 sm:grid-cols-3 gap-space-md text-left w-full max-w-xl pt-space-lg">
       <div className="flex items-center gap-space-xs text-gray-400">
@@ -49,7 +53,7 @@ export default function WidnesPage() {
       </div>
       <div className="flex items-center gap-space-xs text-gray-400">
       <Clock className="text-secondary h-[18px] w-[18px]" />
-      <span className="uppercase tracking-wider text-xs">25-35 Min Response</span>
+      <span className="uppercase tracking-wider text-xs">20–30 Min Response</span>
       </div>
       <div className="col-span-2 sm:col-span-1 flex items-center justify-center sm:justify-start gap-space-xs text-gray-400">
       <ShieldCheck className="text-secondary h-[18px] w-[18px]" />
@@ -346,7 +350,7 @@ export default function WidnesPage() {
       <Gauge className="h-5 w-5" />
       </div>
       <div>
-      <span className="block font-heading text-white">25-35 Min</span>
+      <span className="block font-heading text-white">20–30 Min</span>
       <span className="text-[13px] leading-[18px] text-gray-400">Average Arrival Time</span>
       </div>
       </div>
@@ -356,7 +360,7 @@ export default function WidnesPage() {
       <Star className="h-5 w-5" />
       </div>
       <div>
-      <span className="block font-heading text-white">4.9 / 5.0</span>
+      <span className="block font-heading text-white">4.8 / 5.0</span>
       <span className="text-[13px] leading-[18px] text-gray-400">Customer Trust Score</span>
       </div>
       </div>
@@ -410,26 +414,7 @@ export default function WidnesPage() {
       </div>
       </div>
       </section>
-      {/* FINAL CTA: Full-Width Gold Banner */}
-      <section className="w-full bg-secondary text-primary py-space-xl sm:py-16 relative overflow-hidden">
-      <div className="max-w-5xl mx-auto px-margin-mobile sm:px-gutter flex flex-col sm:flex-row items-center justify-between gap-space-lg text-center sm:text-left relative z-10">
-      <div className="space-y-2">
-      <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-widest text-primary block">No Waiting. No Tow Trucks.</span>
-      <h2 className="font-heading text-[28px] leading-[34px] tracking-[-0.01em] font-extrabold sm:text-[40px] sm:leading-[48px] sm:tracking-[-0.02em] sm:font-extrabold text-primary font-black">
-                Stranded in Widnes with a Flat Tyre?
-              </h2>
-      <p className="text-primary/80 max-w-xl">
-                Call our emergency response van directly. We arrive within 35 minutes with the correct spec tyres ready to fit.
-              </p>
-      </div>
-      <div className="flex flex-col sm:flex-row items-center gap-space-sm shrink-0">
-      <a className="inline-flex items-center justify-center gap-space-sm px-8 py-4 rounded-full bg-primary-dark text-white font-heading hover:bg-primary/60 transition-all duration-200 shadow-2xl active:scale-95" href="tel:07955266077">
-      <PhoneCall className="h-5 w-5 text-secondary" />
-      <span>Call 07955 266 077</span>
-      </a>
-      </div>
-      </div>
-      </section>
+
       </div>
     </main>
   );

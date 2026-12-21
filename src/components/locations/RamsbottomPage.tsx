@@ -1,3 +1,5 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
 import { Car, ChevronDown, Clock, MapPin, MessageCircle, Moon, Navigation, PhoneCall, Route, ShieldCheck, Wrench } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
@@ -15,9 +17,10 @@ export default function RamsbottomPage() {
       </div>
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28 flex flex-col justify-center">
       <div className="inline-flex items-center gap-2 self-start rounded-full bg-primary/80 px-3.5 py-1 mb-6">
-      <span className="inline-block w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+      <span className="inline-block w-2 h-2 rounded-full bg-secondary"></span>
       <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider text-white">Rossendale Valley Coverage</span>
       </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Ramsbottom</DispatchBadge></div>
       <h1 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold sm:text-[56px] sm:leading-[64px] sm:tracking-[-0.02em] sm:font-black text-white max-w-4xl mb-4">
               24/7 Mobile Tyre Fitting in <span className="text-secondary">Ramsbottom</span>
             </h1>
@@ -25,19 +28,20 @@ export default function RamsbottomPage() {
               Immediate roadside and driveway deployment across the Pennine corridor and Rossendale Valley. On-scene tyre replacement for severe rural inclines, Holcombe Hill approaches, and the M66/A56 trunk route.
             </p>
       <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 max-w-xl">
-      <a className="flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider shadow-lg hover:bg-secondary-hover transition-all active:scale-95 text-center" href="tel:07955266077">
+      <a className="flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider shadow-lg hover:bg-secondary-hover transition-all active:scale-95 text-center" href="tel:07955266077">
       <PhoneCall className="h-[20px] w-[20px]" />
       <span>Call 07955 266 077</span>
       </a>
-      <a className="flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-primary/80 text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold hover:bg-primary transition-all active:scale-95 text-center" href="https://wa.me/447955266077">
+      <a className="flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-primary/80 text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold hover:bg-primary transition-all active:scale-95 text-center" href="https://wa.me/447955266077">
       <MessageCircle className="h-[20px] w-[20px] text-accent" />
       <span>WhatsApp Us</span>
       </a>
       </div>
+      <HeroCaptions />
       <div className="mt-12 flex flex-wrap items-center gap-6 text-gray-400 text-[14px] leading-[18px] tracking-[0.02em] font-semibold">
       <div className="flex items-center gap-2">
       <ShieldCheck className="text-secondary h-[18px] w-[18px]" />
-      <span>Average Arrival 30-45 Mins</span>
+      <span>Average Arrival 20–30 Mins</span>
       </div>
       <div className="flex items-center gap-2">
       <Clock className="text-secondary h-[18px] w-[18px]" />
@@ -349,7 +353,7 @@ export default function RamsbottomPage() {
       <ChevronDown className="transition-transform duration-200 group-open:rotate-180 text-secondary h-5 w-5" />
       </summary>
       <p className="mt-3 text-[13px] leading-[18px] text-gray-400">
-                  Our average arrival window for Ramsbottom, Shuttleworth, and Holcombe is 30 to 45 minutes. Due to our regular patrol units stationed near the A56 and M66 junction, urgent breakdowns receive priority routing.
+                  Our average arrival window for Ramsbottom, Shuttleworth, and Holcombe is 20 to 30 minutes. Due to our regular patrol units stationed near the A56 and M66 junction, urgent breakdowns receive priority routing.
                 </p>
       </details>
       {/* Q2 */}
@@ -411,34 +415,7 @@ export default function RamsbottomPage() {
       </div>
       </div>
       </section>
-      {/* SECTION 9: FINAL CTA (Split Bar) */}
-      <section className="w-full bg-primary-dark py-12 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-4xl mx-auto rounded-2xl bg-primary/60 p-6 sm:p-10 shadow-2xl flex flex-col items-center text-center">
-      <span className="inline-block px-3 py-1 rounded-full bg-secondary/15 text-secondary text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider mb-4">
-              24/7 Rapid Emergency Response Active
-            </span>
-      <h2 className="font-heading text-[30px] leading-[38px] font-bold sm:text-[40px] sm:leading-[48px] sm:tracking-[-0.02em] sm:font-extrabold text-white mb-3">
-              Stranded in Ramsbottom? We Are En Route.
-            </h2>
-      <p className="text-[15px] leading-[24px] text-gray-400 max-w-lg mb-8">
-              Speak directly with an on-duty technician now for immediate vehicle clearance, price quotation, and confirmed ETA.
-            </p>
-      {/* Split Bar: Equal-Width Buttons */}
-      <div className="w-full grid grid-cols-1 sm:grid-cols-2 gap-4">
-      <a className="flex items-center justify-center gap-3 w-full py-4 px-6 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider shadow-lg hover:bg-secondary-hover transition-all active:scale-95 text-center" href="tel:07955266077">
-      <PhoneCall className="h-[20px] w-[20px]" />
-      <span>Call 07955 266 077</span>
-      </a>
-      <a className="flex items-center justify-center gap-3 w-full py-4 px-6 rounded-full bg-accent text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider shadow-lg hover:bg-blue-600 transition-all active:scale-95 text-center" href="https://wa.me/447955266077">
-      <MessageCircle className="h-[20px] w-[20px]" />
-      <span>WhatsApp Technician</span>
-      </a>
-      </div>
-      <p className="text-[13px] leading-[18px] text-gray-400 mt-4">
-              Zero recovery fees required • Direct mobile roadside repair on scene
-            </p>
-      </div>
-      </section>
+
       <LocationMap areaLabel="Ramsbottom" />
     </main>
   );

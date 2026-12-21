@@ -1,3 +1,6 @@
+import DispatchBadge from "@/components/conversion/DispatchBadge";
+import WhatsAppLink from "@/components/conversion/WhatsAppLink";
+import HeroCaptions from "@/components/conversion/HeroCaptions";
 import Image from "next/image";
 import { ArrowRight, ChevronRight, HelpCircle, MapPin, Navigation, PhoneCall, ShieldCheck, Timer, Wrench } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
@@ -53,11 +56,13 @@ export default function WhitefieldPage() {
       <PhoneCall className="h-5 w-5" />
                     Call Technician 24/7
                   </a>
+      <WhatsAppLink className="w-full flex items-center justify-center bg-[#25D366] text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold py-3.5 px-6 rounded-full hover:brightness-95 active:scale-95 transition-all shadow-md" />
+      <HeroCaptions className="text-center" />
       {/* Quick Operational Stats */}
       <div className="grid grid-cols-3 gap-2 pt-2">
       <div className="bg-primary/80 p-2.5 rounded-xl text-center">
       <Timer className="text-secondary h-5 w-5" />
-      <p className="font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-white mt-1">25-35m</p>
+      <p className="font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-white mt-1">20–30m</p>
       <p className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-gray-400">Arrival Time</p>
       </div>
       <div className="bg-primary/80 p-2.5 rounded-xl text-center">
@@ -115,6 +120,7 @@ export default function WhitefieldPage() {
       <Wrench className="h-4 w-4" />
                     Home • Workplace • Roadside Mobile Units
                   </div>
+      <div className="mb-4 flex"><DispatchBadge>Fitters on call now in Whitefield</DispatchBadge></div>
       <h1 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white font-black max-w-2xl">
                     24/7 Mobile Tyre Fitting in <span className="text-secondary">Whitefield</span>
                   </h1>
@@ -327,7 +333,7 @@ export default function WhitefieldPage() {
                       How quickly can a van arrive at my location in Whitefield?
                     </h3>
       <p className="text-[15px] leading-[24px] text-gray-400 pl-7">
-                      Our average emergency response time for Whitefield and adjacent M60 junctions is 25 to 35 minutes, depending on traffic along the A56 and Simister Island corridor.
+                      Our average emergency response time for Whitefield and adjacent M60 junctions is 20 to 30 minutes, depending on traffic along the A56 and Simister Island corridor.
                     </p>
       </div>
       <div className="bg-primary/60 p-space-md rounded-xl space-y-2">
@@ -402,29 +408,6 @@ export default function WhitefieldPage() {
                 All Mobile Tyre Services →
               </a>
       </div>
-      </div>
-      {/* Final High-Impact CTA Strip */}
-      <div className="mt-space-lg bg-primary/60 rounded-2xl p-space-lg md:p-space-xl text-center space-y-space-md shadow-2xl relative overflow-hidden">
-      <div className="max-w-2xl mx-auto space-y-space-xs">
-      <span className="inline-block bg-secondary text-primary text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase font-black px-3 py-1 rounded-full mb-1">
-                Instant Roadside Assistance
-              </span>
-      <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white font-black">
-                Stranded with a Puncture in Whitefield?
-              </h2>
-      <p className="text-[18px] leading-[28px] text-gray-300">
-                Our rapid response mobile fitting technicians are standing by across M45, Unsworth, and Bury Old Road. Call now for priority arrival.
-              </p>
-      </div>
-      <div className="pt-space-xs flex flex-col sm:flex-row items-center justify-center gap-space-md">
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-secondary text-primary font-heading text-[20px] leading-[26px] font-bold font-bold px-8 py-4 rounded-full hover:bg-secondary-hover active:scale-95 transition-all shadow-xl" href="tel:07955266077">
-      <PhoneCall className="h-6 w-6" />
-                Call Whitefield Dispatch: 07955 266 077
-              </a>
-      </div>
-      <p className="text-[13px] leading-[18px] text-gray-400 pt-1">
-              24 Hours • 7 Days a Week • Bank Holidays • Zero Membership Required
-            </p>
       </div>
       </div>
       <LocationMap areaLabel="Whitefield" />

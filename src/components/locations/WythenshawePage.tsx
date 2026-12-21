@@ -1,3 +1,5 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
 import { ArrowUpRight, CheckCircle2, Clock, HelpCircle, KeyRound, MapPin, MessageCircle, PhoneCall, Route, ShieldCheck, Wrench, Zap } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
@@ -16,6 +18,7 @@ export default function WythenshawePage() {
       <span className="inline-block w-2.5 h-2.5 rounded-full bg-secondary animate-ping"></span>
       <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider text-secondary">Time-Critical Emergency Response</span>
       </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Wythenshawe</DispatchBadge></div>
       <h1 className="text-[36px] leading-[42px] tracking-[-0.01em] font-black lg:text-[56px] lg:leading-[64px] lg:tracking-[-0.02em] lg:font-black font-heading text-white">
                   24/7 Mobile Tyre Fitting in <span className="text-secondary">Wythenshawe</span>
                 </h1>
@@ -24,15 +27,16 @@ export default function WythenshawePage() {
                 </p>
       {/* CTAs */}
       <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
-      <a className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-secondary hover:bg-secondary-hover text-primary font-bold text-[14px] leading-[18px] tracking-[0.02em] font-semibold transition-transform active:scale-95 shadow-xl" href="tel:07955266077">
+      <a className="inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary hover:bg-secondary-hover text-primary font-bold text-[14px] leading-[18px] tracking-[0.02em] font-semibold transition-transform active:scale-95 shadow-xl" href="tel:07955266077">
       <PhoneCall className="h-6 w-6" fill="currentColor" strokeWidth={0} />
       <span>Call Now 07955 266 077</span>
       </a>
-      <a className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-[14px] leading-[18px] tracking-[0.02em] font-semibold transition-all active:scale-95 shadow-lg" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
+      <a className="inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-[14px] leading-[18px] tracking-[0.02em] font-semibold transition-all active:scale-95 shadow-lg" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
       <MessageCircle className="h-6 w-6" />
       <span>WhatsApp Dispatch</span>
       </a>
       </div>
+      <HeroCaptions />
       {/* Trust Badges */}
       <div className="pt-4 grid grid-cols-2 sm:grid-cols-3 gap-4 border-t border-white/10">
       <div className="flex items-center gap-3">
@@ -40,7 +44,7 @@ export default function WythenshawePage() {
       <Zap className="h-5 w-5" />
       </div>
       <div>
-      <p className="text-[16px] leading-[22px] tracking-[0.01em] font-bold font-heading text-white">30–45 Mins</p>
+      <p className="text-[16px] leading-[22px] tracking-[0.01em] font-bold font-heading text-white">20–30 Mins</p>
       <p className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-slate-400">Average Arrival</p>
       </div>
       </div>
@@ -92,7 +96,7 @@ export default function WythenshawePage() {
       <span className="relative inline-flex rounded-full h-3 w-3 bg-emerald-500"></span>
       </span>
       <p className="text-[13px] leading-[18px] text-slate-200">
-      <strong className="text-white font-semibold">Live Status:</strong> Mobile technician patrolling M56 / M60 &amp; Manchester Airport corridor now • Typical arrival 30-40 mins
+      <strong className="text-white font-semibold">Live Status:</strong> Mobile technician patrolling M56 / M60 &amp; Manchester Airport corridor now • Typical arrival 20–30 mins
               </p>
       </div>
       <a className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-secondary hover:underline whitespace-nowrap" href="tel:07955266077">
@@ -526,29 +530,7 @@ export default function WythenshawePage() {
       </div>
       </div>
       </section>
-      {/* FINAL CTA: FULL-WIDTH FLAT GOLD BANNER */}
-      <section className="w-full px-4 sm:px-6 lg:px-8 py-8 bg-primary-dark">
-      <div className="max-w-[1280px] mx-auto bg-secondary text-primary py-12 px-6 sm:px-12 rounded-2xl shadow-2xl flex flex-col md:flex-row items-center justify-between gap-8">
-      <div className="text-center md:text-left space-y-2">
-      <div className="inline-flex items-center gap-1.5 text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase font-extrabold tracking-wider bg-primary/10 px-3 py-1 rounded-full">
-      <MapPin className="h-[14px] w-[14px]" />
-      <span>Wythenshawe &amp; M56 On-Demand Service</span>
-      </div>
-      <h2 className="text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold font-heading text-primary">
-                Need an Immediate Tyre Fitter in Wythenshawe?
-              </h2>
-      <p className="text-[18px] leading-[28px] text-primary/90 max-w-xl font-medium">
-                Our mobile workshop is nearby. Call our 24/7 central control desk right now to get an accurate arrival time and upfront fixed quote.
-              </p>
-      </div>
-      <div className="flex flex-col sm:flex-row items-center gap-4 shrink-0 w-full sm:w-auto">
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-5 rounded-full bg-primary hover:bg-primary-dark text-white font-bold text-[16px] leading-[22px] tracking-[0.01em] font-bold transition-transform active:scale-95 shadow-xl" href="tel:07955266077">
-      <PhoneCall className="h-6 w-6 text-secondary" />
-      <span>Call Dispatch: 07955 266 077</span>
-      </a>
-      </div>
-      </div>
-      </section>
+
       <LocationMap areaLabel="Wythenshawe" />
     </main>
   );

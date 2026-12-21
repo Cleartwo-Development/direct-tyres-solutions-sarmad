@@ -1,6 +1,5 @@
 import { CheckCircle2, MapPin, PhoneCall, ShieldCheck, Star, Timer, UserCheck } from "lucide-react";
 import Reveal from "../Reveal";
-import CTA3 from "./CTA3";
 import { heroChecklist3, siteConfig3, trustBar3 } from "@/lib/site-data3";
 
 const icons = {
@@ -92,7 +91,7 @@ export default function AboutUsPage3() {
             <p className="text-gray-400 leading-relaxed">
               Our vans run dispatch routes across Greater Manchester,
               Cheshire, Lancashire and West Yorkshire — from city centres to
-              rural villages — with an average response time of 30–45
+              rural villages — with an average response time of 20–30
               minutes.
             </p>
             <div className="flex items-start gap-3 bg-primary/60 border border-white/10 rounded-2xl p-5">
@@ -133,7 +132,6 @@ export default function AboutUsPage3() {
         </div>
       </section>
 
-      <CTA3 />
     </main>
   );
 }

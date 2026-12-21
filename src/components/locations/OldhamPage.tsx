@@ -1,3 +1,6 @@
+import DispatchBadge from "@/components/conversion/DispatchBadge";
+import WhatsAppLink from "@/components/conversion/WhatsAppLink";
+import HeroCaptions from "@/components/conversion/HeroCaptions";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -25,7 +28,7 @@ export default function OldhamPage() {
   return (
     <main className="w-full pt-20 bg-primary-dark">
       {/* 1. HERO */}
-      <section className="relative w-full bg-primary text-white overflow-hidden min-h-[640px] flex items-center justify-center">
+      <section className="relative w-full bg-primary text-white overflow-hidden md:min-h-[640px] flex items-center justify-center">
         <div className="absolute inset-0 z-0">
           <Image
             src="/hero-section-images-936x527.webp"
@@ -39,40 +42,37 @@ export default function OldhamPage() {
         <div className="absolute inset-0 z-0 bg-primary/85" />
         <div className="absolute -top-32 -left-32 w-96 h-96 bg-secondary/20 rounded-full blur-3xl pointer-events-none" />
         <div className="absolute bottom-0 right-0 w-80 h-80 bg-secondary-hover/15 rounded-full blur-2xl pointer-events-none" />
-        <div className="relative z-10 max-w-7xl mx-auto px-4 md:px-6 lg:px-8 pt-32 pb-18 flex flex-col items-center text-center">
+        <div className="relative z-10 max-w-7xl mx-auto px-4 md:px-6 lg:px-8 pt-8 md:pt-32 pb-18 flex flex-col items-center text-center">
           <div className="mb-6 inline-flex items-center gap-3 px-4 py-2 rounded-full bg-white/10 backdrop-blur-md shadow-md text-white">
             <div className="flex items-center text-secondary">
               {stars.map((i) => (
                 <Star key={i} className="h-[18px] w-[18px]" fill="currentColor" strokeWidth={0} />
               ))}
             </div>
-            <span className="text-sm font-semibold">4.9 / 5.0</span>
+            <span className="text-sm font-semibold">4.8 / 5.0</span>
             <span className="w-1 h-1 rounded-full bg-white/40" />
-            <span className="text-sm text-gray-400">500+ Verified Oldham Drivers</span>
+            <span className="text-sm text-gray-400">244 Google Reviews</span>
           </div>
+          <div className="mb-4 flex"><DispatchBadge>Fitters on call now in Oldham</DispatchBadge></div>
           <h1 className="font-heading uppercase text-[36px] leading-[44px] md:text-[56px] md:leading-[64px] tracking-[-0.02em] md:tracking-[-0.03em] font-extrabold max-w-4xl text-white mb-4">
             24/7 Mobile Tyre Fitting in <span className="text-secondary">Oldham</span>
           </h1>
           <p className="text-lg leading-relaxed text-gray-400 max-w-2xl mx-auto mb-8">
-            Rapid response mobile workshops dispatched across Oldham within 20–35 minutes — we fit, balance, and repair tyres directly at your home, workplace, or roadside.
+            Rapid response mobile workshops dispatched across Oldham within 20–30 minutes — we fit, balance, and repair tyres directly at your home, workplace, or roadside.
           </p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full max-w-md">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full max-w-xl">
             <a
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-lg bg-secondary text-primary hover:bg-secondary-hover transition-all shadow-lg hover:shadow-xl text-lg font-semibold"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 rounded-lg bg-secondary text-primary hover:bg-secondary-hover transition-all shadow-lg hover:shadow-xl text-base sm:text-lg font-semibold"
               href="tel:07955266077"
             >
-              <PhoneCall className="h-[22px] w-[22px] text-secondary" />
+              <PhoneCall className="h-[22px] w-[22px] text-primary" />
               <span>Call Now: 07955 266 077</span>
             </a>
-            <Link
-              className="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-lg bg-white/10 hover:bg-white/20 text-white backdrop-blur-sm transition-colors text-lg font-semibold"
-              href="/#contact"
-            >
-              Get a Quote
-            </Link>
+            <WhatsAppLink className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-lg bg-white/10 hover:bg-white/20 text-white backdrop-blur-sm transition-colors text-base sm:text-lg font-semibold" />
           </div>
+          <HeroCaptions className="text-center" />
           <div className="mt-8 flex items-center gap-2 text-gray-400 text-[11px] font-bold uppercase tracking-[0.06em]">
-            <span className="h-2.5 w-2.5 rounded-full bg-emerald-500 animate-pulse inline-block" />
+            <span className="h-2.5 w-2.5 rounded-full bg-emerald-500 inline-block" />
             <span>Dedicated Technicians Patrolling OL1 – OL9 Right Now</span>
           </div>
         </div>
@@ -103,7 +103,7 @@ export default function OldhamPage() {
               <div className="pt-1 flex flex-wrap items-center gap-6 text-white">
                 <div className="flex items-center gap-2">
                   <Zap className="h-5 w-5 text-secondary" />
-                  <span className="text-sm font-semibold">20-35 Min Average Arrival</span>
+                  <span className="text-sm font-semibold">20–30 Min Average Arrival</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <ShieldCheck className="h-5 w-5 text-secondary" />
@@ -209,7 +209,7 @@ export default function OldhamPage() {
             {[
               {
                 n: 1,
-                bg: "bg-primary text-white",
+                bg: "bg-secondary-hover text-white",
                 title: "Contact Us",
                 body: "Call our live 24/7 hotline or submit your vehicle registration and tyre specifications. We provide an exact upfront quote immediately.",
                 icon: Headset,
@@ -219,7 +219,7 @@ export default function OldhamPage() {
                 n: 2,
                 bg: "bg-secondary text-white",
                 title: "Local Van Dispatched",
-                body: "A fully-stocked mobile fitting van is assigned to your coordinates in Oldham, reaching your driveway or roadside within 20–35 minutes.",
+                body: "A fully-stocked mobile fitting van is assigned to your coordinates in Oldham, reaching your driveway or roadside within 20–30 minutes.",
                 icon: Navigation2,
                 note: "Live GPS ETA Updates",
               },
@@ -357,7 +357,7 @@ export default function OldhamPage() {
             <div className="flex flex-col sm:flex-row items-center gap-4 shrink-0 w-full md:w-auto">
               <Link
                 className="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-lg bg-secondary text-primary hover:bg-secondary-hover text-sm font-semibold transition-colors shadow-md"
-                href="/#contact"
+                href="#contact"
               >
                 Get Online Quote
               </Link>
@@ -385,7 +385,7 @@ export default function OldhamPage() {
             {[
               {
                 q: "What is your typical arrival time in Oldham?",
-                a: "Our average mobile response time across all Oldham postcodes (OL1 through OL9) is between 20 to 35 minutes. Because our vans are constantly stationed throughout Greater Manchester, we can immediately route the nearest technician directly to your exact GPS coordinates.",
+                a: "Our average mobile response time across all Oldham postcodes (OL1 through OL9) is between 20 to 30 minutes. Because our vans are constantly stationed throughout Greater Manchester, we can immediately route the nearest technician directly to your exact GPS coordinates.",
               },
               {
                 q: "Can you replace tyres on my driveway in Oldham?",
@@ -444,45 +444,6 @@ export default function OldhamPage() {
             <div className="lg:col-span-7">
               <LocationMapEmbed areaLabel="Oldham" />
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 10. CLOSING CTA */}
-      <section className="w-full py-18 bg-primary text-white relative overflow-hidden">
-        <div className="absolute -right-20 -bottom-20 w-96 h-96 bg-secondary/20 rounded-full blur-3xl pointer-events-none" />
-        <div className="max-w-7xl mx-auto px-4 md:px-6 lg:px-8 relative z-10 text-center flex flex-col items-center">
-          <div className="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-white/10 text-secondary text-[11px] font-bold uppercase tracking-[0.06em] mb-4">
-            <span className="h-2 w-2 rounded-full bg-secondary animate-pulse" />
-            Immediate 24/7 Mobile Assistance
-          </div>
-          <h2 className="font-heading text-[40px] leading-[48px] md:text-[56px] md:leading-[64px] tracking-[-0.02em] md:tracking-[-0.03em] font-bold text-white max-w-3xl mb-4">
-            Stuck with a Flat Tyre in Oldham? We&rsquo;re on Our Way.
-          </h2>
-          <p className="text-lg leading-relaxed text-gray-400 max-w-xl mb-8">
-            Don&rsquo;t damage your alloy wheels driving on a flat or wait hours for a recovery lorry. Our Oldham mobile fitter will arrive fully prepared with the correct tyre size.
-          </p>
-          <div className="flex flex-col sm:flex-row items-center gap-4">
-            <a
-              className="inline-flex items-center gap-3 px-8 py-4 rounded-lg bg-secondary text-primary hover:bg-secondary-hover text-lg font-semibold transition-all shadow-xl"
-              href="tel:07955266077"
-            >
-              <PhoneCall className="h-[26px] w-[26px] text-secondary" />
-              <span>Call 07955 266 077</span>
-            </a>
-            <Link
-              className="inline-flex items-center justify-center px-8 py-4 rounded-lg bg-white/10 hover:bg-white/20 text-white text-lg font-semibold transition-colors"
-              href="/#contact"
-            >
-              Book Online Appointment
-            </Link>
-          </div>
-          <div className="mt-8 text-gray-400 text-sm">
-            Serving Oldham, Chadderton, Royton, Shaw, Lees, and Moorside 24 hours a day, 365 days a year.
-          </div>
-          <div className="flex items-center gap-2 mt-2 text-gray-400 text-sm">
-            <CheckCircle2 className="h-4 w-4 text-secondary" />
-            <span>No Hidden Callout Fees</span>
           </div>
         </div>
       </section>

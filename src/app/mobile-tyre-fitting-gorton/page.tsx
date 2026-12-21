@@ -7,7 +7,7 @@ import { cmsMetadata, PageJsonLd } from "@/lib/cms";
 const fallbackMetadata: Metadata = {
   title: "Mobile Tyre Fitting in Gorton | Direct Tyre Solutions",
   description:
-    "24/7 mobile tyre fitting in Gorton, East Manchester. Fast roadside and doorstep tyre replacement within 20–35 minutes.",
+    "24/7 mobile tyre fitting in Gorton, East Manchester. Fast roadside and doorstep tyre replacement within 20–30 minutes.",
   alternates: {
     canonical: `${SITE_URL}/mobile-tyre-fitting-gorton`,
   },

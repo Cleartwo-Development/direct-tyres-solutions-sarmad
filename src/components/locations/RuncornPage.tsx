@@ -1,3 +1,5 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
 import { ArrowRight, Car, CheckCircle2, ChevronDown, Clock, MapPin, MessageCircle, PhoneCall, ShieldCheck, TrafficCone, Wrench, Zap } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
@@ -16,7 +18,7 @@ export default function RuncornPage() {
       <Image src="/hero-section-images-936x527.webp" alt="Runcorn emergency mobile tyre fitting unit parked on local roadside" fill sizes="(max-width: 1024px) 100vw, 50vw" className="w-full h-full object-cover" />
       <div className="absolute inset-0 bg-gradient-to-t from-primary/60 via-primary/60 to-transparent"></div>
       <div className="absolute top-3 left-3 bg-accent text-white px-3 py-1 rounded-full text-[11px] leading-[14px] tracking-[0.06em] font-bold tracking-wider uppercase flex items-center gap-1.5 shadow-md">
-      <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+      <span className="w-2 h-2 rounded-full bg-emerald-400"></span>
                     Live Dispatch Unit
                   </div>
       <div className="absolute bottom-3 left-3 right-3 text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold">
@@ -38,7 +40,7 @@ export default function RuncornPage() {
       {/* Quick Telemetry Stats */}
       <div className="grid grid-cols-3 gap-2 bg-primary-dark p-3 rounded-xl">
       <div className="text-center">
-      <div className="font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-secondary">25-40m</div>
+      <div className="font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-secondary">20–30m</div>
       <div className="text-[11px] leading-tight text-gray-400 mt-0.5">Avg ETA</div>
       </div>
       <div className="text-center">
@@ -85,6 +87,7 @@ export default function RuncornPage() {
       <MapPin className="h-[16px] w-[16px]" />
                     Trafford Borough Rapid Response Zone
                   </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Runcorn</DispatchBadge></div>
       <h1 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold md:text-[56px] md:leading-[64px] md:tracking-[-0.02em] md:font-black text-white leading-[1.08]">
                     24/7 Mobile Tyre Fitting in <span className="text-secondary">Runcorn</span>
       </h1>
@@ -92,15 +95,16 @@ export default function RuncornPage() {
                     Driveway puncture repairs and roadside tyre replacement across Chester Road (A533), Edge Lane, and Runcorn residential avenues. Fast van dispatch equipped with precision electronic balancing and commercial mounting gear.
                   </p>
       <div className="flex flex-wrap gap-4 pt-2">
-      <a className="bg-secondary hover:bg-yellow-400 text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold px-7 py-3.5 rounded-full shadow-lg flex items-center gap-2 transition-all transform hover:-translate-y-0.5" href="tel:07955266077">
+      <a className="bg-secondary hover:bg-yellow-400 text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold px-6 sm:px-7 py-3 sm:py-3.5 rounded-full shadow-lg flex items-center gap-2 transition-all transform hover:-translate-y-0.5" href="tel:07955266077">
       <PhoneCall className="h-[20px] w-[20px]" />
                       Call 07955 266 077
                     </a>
-      <a className="bg-primary/80 hover:bg-primary-light text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold px-6 py-3.5 rounded-full shadow flex items-center gap-2 transition-colors" href="https://wa.me/447955266077">
+      <a className="bg-primary/80 hover:bg-primary-light text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold px-6 py-3 sm:py-3.5 rounded-full shadow flex items-center gap-2 transition-colors" href="https://wa.me/447955266077">
       <MessageCircle className="text-emerald-400 h-[20px] w-[20px]" />
                       WhatsApp Dispatch
                     </a>
       </div>
+      <HeroCaptions />
       {/* Hero Real Photo Card */}
       <div className="pt-4">
       <div className="relative rounded-xl overflow-hidden aspect-[16/9] shadow-lg">
@@ -160,7 +164,7 @@ export default function RuncornPage() {
       <p className="text-gray-400 text-[13px] leading-[18px]">Immediate on-scene intervention along the M56 J7/J8 slipways and Chester Road with beacon-lit safety perimeter.</p>
       <div className="pt-1 flex items-center gap-1.5 text-secondary text-[11px] leading-[14px] tracking-[0.06em] font-bold">
       <Zap className="h-[16px] w-[16px]" />
-                        25-40 Min Priority Response
+                        20–30 Min Priority Response
                       </div>
       </div>
       </div>
@@ -233,7 +237,7 @@ export default function RuncornPage() {
       <div className="w-9 h-9 rounded-full bg-primary/80 text-gray-400 font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold flex items-center justify-center shrink-0">3</div>
       <div className="space-y-1">
       <div className="text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold">Patrol Van En Route</div>
-      <p className="text-gray-400 text-[13px] leading-[18px]">The nearest Trafford mobile workshop is locked to your callout with real-time ETA updates (average arrival 25–40 minutes).</p>
+      <p className="text-gray-400 text-[13px] leading-[18px]">The nearest Trafford mobile workshop is locked to your callout with real-time ETA updates (average arrival 20–30 minutes).</p>
       </div>
       </div>
       <div className="flex gap-4 items-start">
@@ -359,29 +363,7 @@ export default function RuncornPage() {
       </div>
       </div>
       </section>
-      {/* FINAL CTA BANNER (GOLD BAR) */}
-      <section className="w-full bg-secondary text-primary py-10 px-4 md:px-8 shadow-2xl">
-      <div className="max-w-[1280px] mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
-      <div className="space-y-1 text-center md:text-left">
-      <div className="inline-flex items-center gap-1.5 bg-primary text-secondary px-3 py-1 rounded-full text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider font-bold">
-      <span className="w-2 h-2 rounded-full bg-secondary animate-ping"></span>
-                24/7 Runcorn Emergency Line
-              </div>
-      <h2 className="font-heading text-[30px] leading-[38px] font-bold md:text-[40px] md:leading-[48px] md:tracking-[-0.02em] md:font-extrabold text-primary font-black">
-                Stranded With a Punctured Tyre in Runcorn?
-              </h2>
-      <p className="text-[15px] leading-[24px] text-primary/80 max-w-xl">
-                Don&apos;t wait hours for a breakdown recovery flatbed. Our mobile tyre workshops replace or repair tyres on the spot wherever you are.
-              </p>
-      </div>
-      <div className="flex flex-col sm:flex-row items-center gap-3 shrink-0 w-full sm:w-auto">
-      <a className="w-full sm:w-auto bg-primary-dark hover:bg-black text-white font-heading text-[20px] leading-[26px] font-bold font-bold px-8 py-4 rounded-full shadow-2xl flex items-center justify-center gap-3 transition-transform active:scale-95" href="tel:07955266077">
-      <PhoneCall className="text-secondary h-[24px] w-[24px]" />
-                07955 266 077
-              </a>
-      </div>
-      </div>
-      </section>
+
       </div>
       <LocationMap areaLabel="Runcorn" />
     </main>

@@ -1,5 +1,7 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
-import { AlarmClockCheck, Clock, Headphones, KeyRound, MapPin, MessageCircle, Moon, PhoneCall, ShieldCheck, ShoppingCart, TrafficCone, TrainFront, Truck, Unlock, Warehouse, Wrench, Zap } from "lucide-react";
+import { AlarmClockCheck, Clock, KeyRound, MapPin, MessageCircle, Moon, PhoneCall, ShieldCheck, ShoppingCart, TrafficCone, TrainFront, Truck, Unlock, Warehouse, Wrench, Zap } from "lucide-react";
 import LocationMapEmbed from "@/components/LocationMapEmbed";
 import HeroTeaserCard from "@/components/HeroTeaserCard";
 
@@ -13,9 +15,10 @@ export default function CrewePage() {
       {/* Left Content (7 Cols) */}
       <div className="lg:col-span-7 flex flex-col justify-center z-10">
       <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-accent/20 text-accent w-fit mb-6">
-      <span className="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
-      <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider">Cheshire Fast Rapid Dispatch • Avg ETA 30-45m</span>
+      <span className="w-2 h-2 rounded-full bg-accent"></span>
+      <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider">Cheshire Fast Rapid Dispatch • Avg ETA 20–30m</span>
       </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Crewe</DispatchBadge></div>
       <h1 className="font-heading text-[36px] leading-[42px] tracking-[-0.01em] font-black lg:text-[56px] lg:leading-[64px] lg:tracking-[-0.02em] lg:font-black text-white font-black leading-none mb-6">
                   24/7 Mobile Tyre Fitting in <span className="text-secondary">Crewe</span>
                 </h1>
@@ -27,15 +30,16 @@ export default function CrewePage() {
       </div>
       {/* CTAs */}
       <div className="flex flex-wrap items-center gap-4">
-      <a className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold font-bold hover:bg-secondary-hover transition-transform duration-150 active:scale-95 shadow-xl" href="tel:07955266077">
+      <a className="inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold font-bold hover:bg-secondary-hover transition-transform duration-150 active:scale-95 shadow-xl" href="tel:07955266077">
       <PhoneCall className="text-primary font-bold h-5 w-5" />
       <span>Call 07955 266 077</span>
       </a>
-      <a className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-primary/60 text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold font-semibold hover:bg-primary-light transition-all duration-150" href="https://wa.me/447955266077?text=Emergency%20tyre%20fitting%20dispatch%20Crewe" rel="noopener" target="_blank">
+      <a className="inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-primary/60 text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold font-semibold hover:bg-primary-light transition-all duration-150" href="https://wa.me/447955266077?text=Emergency%20tyre%20fitting%20dispatch%20Crewe" rel="noopener" target="_blank">
       <MessageCircle className="text-accent h-5 w-5" />
       <span>WhatsApp Dispatch</span>
       </a>
       </div>
+      <HeroCaptions />
       {/* Quick Metrics Bar */}
       <div className="grid grid-cols-3 gap-4 pt-10 mt-10 border-t-0 bg-primary/60 p-4 rounded-2xl backdrop-blur-md">
       <div>
@@ -375,7 +379,7 @@ export default function CrewePage() {
       <Clock className="text-secondary h-5 w-5" />
       </h3>
       <p className="text-[15px] leading-[24px] text-gray-400">
-                  Our vans are stationed near primary access corridors including the A500 and Weston Road. Average arrival times across central Crewe, the rail station, and Grand Junction Retail Park sit between 30 to 45 minutes for urgent roadside calls.
+                  Our vans are stationed near primary access corridors including the A500 and Weston Road. Average arrival times across central Crewe, the rail station, and Grand Junction Retail Park sit between 20 to 30 minutes for urgent roadside calls.
                 </p>
       </div>
       {/* FAQ Item 2 */}
@@ -430,35 +434,6 @@ export default function CrewePage() {
       <span className="text-gray-400/40">•</span>
       <a className="text-white font-bold hover:text-secondary transition-colors underline decoration-secondary underline-offset-4" href="#">Mobile Tyre Fitting Cheshire</a>
       </div>
-      </div>
-      </div>
-      </section>
-      {/* SECTION 9: FINAL CTA (Compact Centered Panel) */}
-      <section className="w-full bg-primary-dark py-16 lg:py-20">
-      <div className="max-w-5xl mx-auto px-6">
-      <div className="p-8 lg:p-12 rounded-3xl bg-primary/60 text-center flex flex-col items-center shadow-2xl relative overflow-hidden">
-      <div className="w-16 h-16 rounded-full bg-secondary text-primary flex items-center justify-center mb-6">
-      <Headphones className="h-[30px] w-[30px] font-black" />
-      </div>
-      <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white font-black mb-3">
-                Stranded in Crewe with a Flat Tyre?
-              </h2>
-      <p className="text-[18px] leading-[28px] text-gray-400 max-w-xl mb-8">
-                Our rapid response mobile technicians are on standby right now. Give our Cheshire dispatch team a call and we&apos;ll send a van straight to your location.
-              </p>
-      <div className="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-10 py-5 rounded-full bg-secondary text-primary font-heading text-[20px] leading-[26px] font-bold font-black tracking-wide hover:bg-secondary-hover transition-transform duration-150 active:scale-95 shadow-xl" href="tel:07955266077">
-      <PhoneCall className="font-black h-5 w-5" />
-      <span>Call 07955 266 077</span>
-      </a>
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-5 rounded-full bg-primary text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold font-semibold hover:bg-primary-light transition-colors" href="https://wa.me/447955266077?text=I%20need%20a%20mobile%20tyre%20fitting%20in%20Crewe" rel="noopener" target="_blank">
-      <MessageCircle className="text-accent h-5 w-5" />
-      <span>Send Location on WhatsApp</span>
-      </a>
-      </div>
-      <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-gray-400 uppercase tracking-wider mt-6">
-                Zero Membership Required • 24/7 Pay-As-You-Go Response
-              </span>
       </div>
       </div>
       </section>

@@ -1,3 +1,5 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
 import { AlertTriangle, Car, Clock, CreditCard, Disc, Gauge, KeyRound, MessageCircle, Moon, Package, PhoneCall, Route, Search, Shield, ShieldCheck, SlidersHorizontal, Timer, Unlock, Wrench } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
@@ -14,9 +16,10 @@ export default function CheadlePage() {
       <div className="absolute -right-16 -top-16 w-44 h-44 rounded-full bg-secondary/5 blur-2xl pointer-events-none"></div>
       <div>
       <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent text-white text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider mb-5">
-      <span className="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+      <span className="w-2 h-2 rounded-full bg-secondary"></span>
                   Cheshire Rapid Response
                 </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Cheadle</DispatchBadge></div>
       <h1 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white mb-4">
                   24/7 Mobile Tyre Fitting in <span className="text-secondary">Cheadle</span>
                 </h1>
@@ -36,20 +39,21 @@ export default function CheadlePage() {
       </div>
       <div className="flex items-center justify-between text-[11px] leading-[14px] tracking-[0.06em] font-bold text-slate-400 mt-2 px-1">
       <span>Run-flat Stock Verified</span>
-      <span className="text-secondary font-semibold">25–35m ETA</span>
+      <span className="text-secondary font-semibold">20–30m ETA</span>
       </div>
       </div>
       </div>
       <div className="space-y-3 pt-2">
-      <a className="w-full py-4 px-6 rounded-full bg-secondary hover:bg-secondary-hover text-primary text-[14px] leading-[18px] tracking-[0.02em] font-semibold uppercase tracking-wider flex items-center justify-center gap-3 transition-all duration-200 active:scale-95 shadow-lg shadow-[#ffd700]/20 font-bold" href="tel:07955266077">
+      <a className="w-full py-3 sm:py-4 px-6 rounded-full bg-secondary hover:bg-secondary-hover text-primary text-[14px] leading-[18px] tracking-[0.02em] font-semibold uppercase tracking-wider flex items-center justify-center gap-3 transition-all duration-200 active:scale-95 shadow-lg shadow-[#ffd700]/20 font-bold" href="tel:07955266077">
       <PhoneCall className="h-[22px] w-[22px]" />
                   Call 07955 266 077
                 </a>
-      <a className="w-full py-3.5 px-6 rounded-full bg-white/5 hover:bg-white/10 text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold flex items-center justify-center gap-3 transition-colors duration-200" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
+      <a className="w-full py-3 sm:py-3.5 px-6 rounded-full bg-white/5 hover:bg-white/10 text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold flex items-center justify-center gap-3 transition-colors duration-200" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
       <MessageCircle className="text-green-400 h-[20px] w-[20px]" />
                   WhatsApp Instant Dispatch
                 </a>
       </div>
+      <HeroCaptions />
       </div>
       {/* Right 2/3 (8 Cols) Asymmetric Photo Hero Stage */}
       <div className="lg:col-span-8 relative min-h-[420px] lg:min-h-full rounded-2xl overflow-hidden shadow-2xl flex flex-col justify-end p-6 sm:p-8">
@@ -61,7 +65,7 @@ export default function CheadlePage() {
       <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
       <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
       </span>
-      <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-white">Cheadle Rapid Response • 25-35 Min ETA</span>
+      <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-white">Cheadle Rapid Response • 20–30 Min ETA</span>
       </div>
       {/* Bottom Overlay Specs Card */}
       <div className="relative z-10 grid grid-cols-2 sm:grid-cols-3 gap-3 bg-primary/85 backdrop-blur-md p-4 sm:p-5 rounded-xl shadow-lg">
@@ -396,7 +400,7 @@ export default function CheadlePage() {
       <div>
       <h3 className="font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-white mb-2">What is your realistic arrival time in Cheadle &amp; Didsbury Hulme?</h3>
       <p className="text-[13px] leading-[18px] text-slate-300">
-                      Our Cheshire response vans typically reach locations in Cheadle town centre, Stockport, and Didsbury Hulme within 25 to 35 minutes. If traffic bottlenecks occur along the M60 or M56 junctions, your technician will maintain real-time phone contact with updated live ETAs.
+                      Our Cheshire response vans typically reach locations in Cheadle town centre, Stockport, and Didsbury Hulme within 20 to 30 minutes. If traffic bottlenecks occur along the M60 or M56 junctions, your technician will maintain real-time phone contact with updated live ETAs.
                     </p>
       </div>
       </div>
@@ -466,34 +470,7 @@ export default function CheadlePage() {
       </div>
       </div>
       </section>
-      {/* SECTION 9: FINAL CTA (COMPACT CENTERED PANEL) */}
-      <section className="w-full bg-primary-dark text-white py-16 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-[840px] mx-auto text-center bg-primary rounded-2xl p-8 sm:p-12 shadow-2xl relative overflow-hidden">
-      {/* Glow ambient background */}
-      <div className="absolute -bottom-20 left-1/2 -translate-x-1/2 w-96 h-96 rounded-full bg-secondary/10 blur-3xl pointer-events-none"></div>
-      <div className="relative z-10">
-      <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary/15 text-secondary text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider mb-4 font-bold">
-      <span className="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
-                24/7 Cheshire Dispatch On Duty
-              </div>
-      <h2 className="font-heading text-[30px] leading-[38px] font-bold text-white mb-4">
-                Stranded in Cheadle or Stockport?
-              </h2>
-      <p className="text-[15px] leading-[24px] text-slate-300 max-w-xl mx-auto mb-8">
-                Don&apos;t wait hours for a tow truck. Speak straight to an emergency technician now for an instant quote and 25-minute response to your driveway or roadside.
-              </p>
-      <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-      <a className="w-full sm:w-auto px-8 py-4 rounded-full bg-secondary hover:bg-secondary-hover text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase flex items-center justify-center gap-3 transition-transform active:scale-95 shadow-xl font-bold" href="tel:07955266077">
-      <PhoneCall className="h-[24px] w-[24px]" />
-                  Call 07955 266 077
-                </a>
-      </div>
-      <p className="text-[13px] leading-[18px] text-slate-400 mt-5">
-                Guaranteed OEM Fitments • No Call-Out Deposit Required • All Major Cards &amp; Apple Pay Accepted
-              </p>
-      </div>
-      </div>
-      </section>
+
       <LocationMap areaLabel="Cheadle" />
     </main>
   );

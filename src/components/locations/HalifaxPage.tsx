@@ -1,5 +1,7 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
-import { CheckCircle2, ChevronDown, CreditCard, Headphones, MapPin, MessageCircle, PhoneCall, ShieldCheck } from "lucide-react";
+import { CheckCircle2, ChevronDown, MapPin, MessageCircle, PhoneCall } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
 import HeroTeaserCard from "@/components/HeroTeaserCard";
 
@@ -9,15 +11,16 @@ export default function HalifaxPage() {
       <div className="flex flex-col w-full">
       {/* 1. HERO: TALL EDITORIAL VERTICAL STORY HERO */}
       <section className="relative w-full bg-primary-dark overflow-hidden">
-      <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-20 min-h-[850px] flex items-center">
+      <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-20 md:min-h-[850px] flex items-center">
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 w-full items-stretch">
       {/* Left Column: Giant Stacked Typography & Emergency Dispatch CTAs */}
       <div className="lg:col-span-7 flex flex-col justify-between z-10 space-y-8">
       <div>
       <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/20 text-gray-400 border border-accent/30 mb-6 shadow-sm">
       <span className="inline-block w-2.5 h-2.5 rounded-full bg-secondary animate-ping"></span>
-      <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider text-white">Calderdale Rapid Response Dispatch • 25-45 Min Avg</span>
+      <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider text-white">Calderdale Rapid Response Dispatch • 20–30 Min Avg</span>
       </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Halifax</DispatchBadge></div>
       <h1 className="font-heading text-[56px] leading-[64px] tracking-[-0.02em] font-black uppercase tracking-tighter text-white leading-[0.88] select-none flex flex-col">
       <span className="text-secondary drop-shadow-sm">24/7</span>
       <span>MOBILE</span>
@@ -31,7 +34,7 @@ export default function HalifaxPage() {
       </div>
       {/* Quick Action Buttons & Status */}
       <div className="pt-4 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
-      <a className="group inline-flex items-center justify-center gap-3 px-8 py-5 rounded-full bg-secondary hover:bg-secondary-hover text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold transition-all duration-200 transform active:scale-95 shadow-xl shadow-primary-container/10" href="tel:07955266077">
+      <a className="group inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-5 rounded-full bg-secondary hover:bg-secondary-hover text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold transition-all duration-200 transform active:scale-95 shadow-xl shadow-primary-container/10" href="tel:07955266077">
       <PhoneCall className="text-primary group-hover:rotate-12 transition-transform h-5 w-5" />
       <span>CALL DISPATCH 07955 266 077</span>
       </a>
@@ -40,10 +43,11 @@ export default function HalifaxPage() {
       <span>Send WhatsApp Location</span>
       </a>
       </div>
+      <HeroCaptions />
       {/* Bottom Micro Metrics Strip */}
       <div className="grid grid-cols-3 gap-4 pt-6 border-t border-white/10 text-left">
       <div>
-      <div className="font-heading text-[20px] leading-[26px] font-bold text-secondary">30–45m</div>
+      <div className="font-heading text-[20px] leading-[26px] font-bold text-secondary">20–30m</div>
       <div className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-gray-400 uppercase">Arrival Window</div>
       </div>
       <div>
@@ -422,44 +426,7 @@ export default function HalifaxPage() {
       </div>
       </div>
       </section>
-      {/* 9. FINAL CTA: TALL PHOTO PANEL WITH STACKED BOLD HEADLINE */}
-      <section className="relative w-full bg-primary-dark overflow-hidden min-h-[600px] flex items-center">
-      {/* Full-Bleed Atmospheric Background */}
-      <div className="relative absolute inset-0 z-0">
-      <Image src="/gallery-precision-care.webp" alt="Cinematic night roadside perspective of emergency vehicle support amber beacons lighting up asphalt road in Halifax Yorkshire with tyre technician working safely" fill sizes="(max-width: 1024px) 100vw, 50vw" className="w-full h-full object-cover opacity-30" />
-      <div className="absolute inset-0 bg-gradient-to-t from-primary-dark via-primary-dark/80 to-transparent"></div>
-      </div>
-      <div className="relative z-10 max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center flex flex-col items-center">
-      <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent/20 text-gray-400 border border-accent/40 mb-6">
-      <Headphones className="h-[18px] w-[18px] text-secondary" />
-      <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase text-white">HALIFAX ON-CALL VAN READY FOR DISPATCH</span>
-      </div>
-      <h2 className="font-heading text-[56px] leading-[64px] tracking-[-0.02em] font-black uppercase tracking-tighter text-white leading-none max-w-4xl mb-6">
-              STRANDED IN CALDERDALE?<br/>
-      <span className="text-secondary">WE’RE ROLLING TO YOU.</span>
-      </h2>
-      <p className="text-[18px] leading-[28px] text-gray-300 max-w-2xl mb-10">
-              Don’t wait for a tow truck on the A58 or struggle with a scissor jack on a steep hill. Tap to speak directly with an emergency technician.
-            </p>
-      {/* Click-to-call visible twice (Hero + CTA) */}
-      <div className="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-10 py-6 rounded-full bg-secondary hover:bg-secondary-hover text-primary font-heading text-[20px] leading-[26px] font-bold transition-all duration-200 transform active:scale-95 shadow-2xl shadow-primary-container/20" href="tel:07955266077">
-      <PhoneCall className="text-primary h-[28px] w-[28px]" />
-      <span>DISPATCH TYRE VAN: 07955 266 077</span>
-      </a>
-      </div>
-      <div className="mt-8 flex items-center justify-center gap-6 text-gray-400 text-[14px] leading-[18px] tracking-[0.02em] font-semibold">
-      <span className="flex items-center gap-1.5">
-      <ShieldCheck className="text-secondary h-[18px] w-[18px]" />
-                No Hidden Callout Fees
-              </span>
-      <span className="flex items-center gap-1.5">
-      <CreditCard className="text-secondary h-[18px] w-[18px]" />
-                Card Paid On Completion
-              </span>
-      </div>
-      </div>
-      </section>
+
       </div>
       <LocationMap areaLabel="Halifax" />
     </main>

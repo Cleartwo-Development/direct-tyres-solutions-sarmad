@@ -7,7 +7,7 @@ import { cmsMetadata, PageJsonLd } from "@/lib/cms";
 const fallbackMetadata: Metadata = {
   title: "Mobile Tyre Fitting in Uppermill | Direct Tyre Solutions",
   description:
-    "24/7 mobile tyre fitting in Uppermill, Saddleworth. Rapid roadside and driveway tyre replacement within 25–40 minutes.",
+    "24/7 mobile tyre fitting in Uppermill, Saddleworth. Rapid roadside and driveway tyre replacement within 20–30 minutes.",
   alternates: {
     canonical: `${SITE_URL}/mobile-tyre-fitting-uppermill`,
   },

@@ -1,5 +1,8 @@
+import DispatchBadge from "@/components/conversion/DispatchBadge";
+import WhatsAppLink from "@/components/conversion/WhatsAppLink";
+import HeroCaptions from "@/components/conversion/HeroCaptions";
 import Image from "next/image";
-import { CheckCircle2, ChevronDown, Disc, Home, PhoneCall, Route, ShieldCheck, Truck, Unlock, Wrench, Zap } from "lucide-react";
+import { CheckCircle2, ChevronDown, Disc, Home, PhoneCall, Route, ShieldCheck, Unlock, Wrench, Zap } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
 import HeroTeaserCard from "@/components/HeroTeaserCard";
 
@@ -14,19 +17,21 @@ export default function FarnworthPage() {
       </div>
       <div className="relative z-10 max-w-[640px] mx-auto text-center flex flex-col items-center">
       <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-accent text-white mb-6 shadow-sm">
-      <span className="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+      <span className="w-2 h-2 rounded-full bg-secondary"></span>
       <span className="text-[14px] leading-[18px] tracking-[0.02em] font-semibold">24/7 Rapid Response Unit</span>
       </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Farnworth</DispatchBadge></div>
       <h1 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold sm:text-[56px] sm:leading-[64px] sm:tracking-[-0.02em] sm:font-black text-white font-extrabold uppercase mb-4 text-balance">
               24/7 Mobile Tyre Fitting in <span className="text-secondary">Farnworth</span>
             </h1>
       <p className="text-[18px] leading-[28px] text-gray-400 max-w-lg mb-8">
               On-demand mobile tyre repairs and replacements across Farnworth, Ellesmere Centre, and surrounding commuter routes.
             </p>
-      <a className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider transition-transform duration-150 active:scale-95 shadow-xl hover:bg-secondary-hover" href="tel:07955266077">
+      <a className="inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider transition-transform duration-150 active:scale-95 shadow-xl hover:bg-secondary-hover" href="tel:07955266077">
       <PhoneCall className="text-primary h-5 w-5" fill="currentColor" strokeWidth={0} />
       <span>Call 07955 266 077</span>
       </a>
+<WhatsAppLink className="inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider transition-transform duration-150 active:scale-95 shadow-xl bg-[#25D366] text-white hover:brightness-95" />
       <div className="mt-6 flex items-center justify-center gap-6 text-gray-400">
       <div className="flex items-center gap-1.5 text-[14px] leading-[18px] tracking-[0.02em] font-semibold">
       <ShieldCheck className="text-secondary h-[18px] w-[18px]" />
@@ -38,6 +43,7 @@ export default function FarnworthPage() {
       </div>
       </div>
       </div>
+      <HeroCaptions className="text-center" />
       </section>
       <HeroTeaserCard />
       <div className="w-full bg-primary-dark py-16 px-4 sm:px-6">
@@ -188,7 +194,7 @@ export default function FarnworthPage() {
       <span>How fast can a technician reach Farnworth?</span>
       <ChevronDown className="text-secondary transition-transform duration-200 group-open:rotate-180 h-5 w-5" />
       </summary><div className="px-4 pb-4 text-[15px] leading-[24px] text-gray-400">
-                    Our average emergency arrival window in Farnworth, Little Hulton, and the A666 corridor is 30 to 45 minutes, depending on live traffic conditions.
+                    Our average emergency arrival window in Farnworth, Little Hulton, and the A666 corridor is 20 to 30 minutes, depending on live traffic conditions.
                   </div></details>
       <details className="rounded-xl bg-primary/60 overflow-hidden group"><summary className="w-full p-4 text-left flex items-center justify-between gap-4 font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-white focus:outline-none cursor-pointer list-none">
       <span>Can you fix punctures at my home address?</span>
@@ -211,20 +217,7 @@ export default function FarnworthPage() {
       </div>
       </section>
       <div className="w-full h-px bg-primary"></div>
-      <section className="flex flex-col items-center text-center p-8 rounded-2xl bg-primary/80 shadow-xl gap-4">
-      <div className="p-3 rounded-full bg-accent text-white">
-      <Truck className="h-[28px] w-[28px]" />
-      </div>
-      <h2 className="font-heading text-[30px] leading-[38px] font-bold text-white">Need Emergency Assistance Right Now?</h2>
-      <p className="text-[15px] leading-[24px] text-gray-400 max-w-md">
-                24/7 Mobile Van Dispatched Across Farnworth, the A666 East Lancs, and surrounding Greater Manchester links.
-              </p>
-      <a className="mt-2 inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase tracking-wider transition-transform duration-150 active:scale-95 shadow-lg hover:bg-secondary-hover" href="tel:07955266077">
-      <PhoneCall className="text-primary h-5 w-5" fill="currentColor" strokeWidth={0} />
-      <span>Call 07955 266 077</span>
-      </a>
-      <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-gray-400 mt-1">Live operators on call 24 hours a day, 7 days a week</span>
-      </section>
+
       </div>
       </div>
       </div>

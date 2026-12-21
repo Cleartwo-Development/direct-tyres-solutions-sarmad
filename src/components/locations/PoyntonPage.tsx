@@ -1,5 +1,7 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
-import { Baby, Briefcase, CheckCircle2, ChevronDown, Clock, Disc, Headphones, Home, KeyRound, MapPin, MessageCircle, Navigation, PhoneCall, ShieldCheck, Siren, Unlock, Wrench } from "lucide-react";
+import { Baby, Briefcase, CheckCircle2, ChevronDown, Clock, Disc, Home, KeyRound, MapPin, MessageCircle, Navigation, PhoneCall, ShieldCheck, Siren, Unlock, Wrench } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
 import HeroTeaserCard from "@/components/HeroTeaserCard";
 
@@ -13,9 +15,10 @@ export default function PoyntonPage() {
       {/* Text & Primary Action */}
       <div className="lg:col-span-7 flex flex-col space-y-6">
       <div className="inline-flex items-center gap-2 self-start px-3.5 py-1.5 rounded-full bg-primary/80 text-secondary shadow-sm">
-      <span className="inline-block w-2.5 h-2.5 rounded-full bg-secondary animate-pulse"></span>
+      <span className="inline-block w-2.5 h-2.5 rounded-full bg-secondary"></span>
       <span className="text-[11px] leading-[14px] tracking-[0.06em] font-bold tracking-wider uppercase text-white">Cheshire Response Unit • Poynton &amp; Bramhall</span>
       </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Poynton</DispatchBadge></div>
       <h1 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white font-black leading-none">
                 24/7 Mobile Tyre Fitting in <span className="text-secondary">Poynton</span>
               </h1>
@@ -23,19 +26,20 @@ export default function PoyntonPage() {
                 Don&apos;t let a morning flat tyre ruin the school run or your commute. Our fully equipped mobile workshops bring professional tyre fitting straight to your driveway in Poynton and Bramhall borders.
               </p>
       <div className="flex flex-wrap items-center gap-4 pt-2">
-      <a className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-secondary text-primary text-[14px] leading-[18px] tracking-[0.02em] font-semibold hover:bg-secondary-hover transition-all duration-200 shadow-md active:scale-95" href="tel:07955266077">
+      <a className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary text-primary text-[14px] leading-[18px] tracking-[0.02em] font-semibold hover:bg-secondary-hover transition-all duration-200 shadow-md active:scale-95" href="tel:07955266077">
       <PhoneCall className="h-[20px] w-[20px]" fill="currentColor" strokeWidth={0} />
       <span>Call 07955 266 077</span>
       </a>
-      <a className="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full bg-primary/80 text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold hover:bg-primary transition-all duration-200 shadow-sm active:scale-95" href="https://wa.me/447955266077">
+      <a className="inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-3 sm:py-4 rounded-full bg-primary/80 text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold hover:bg-primary transition-all duration-200 shadow-sm active:scale-95" href="https://wa.me/447955266077">
       <MessageCircle className="h-[20px] w-[20px] text-accent" />
       <span>WhatsApp Dispatch</span>
       </a>
       </div>
+      <HeroCaptions />
       {/* Trust Indicator Bar */}
       <div className="grid grid-cols-3 gap-3 pt-4 max-w-xl">
       <div className="p-3 rounded-xl bg-primary/60 backdrop-blur-md">
-      <div className="font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-secondary">25-40 min</div>
+      <div className="font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-secondary">20–30 min</div>
       <div className="text-[13px] leading-[18px] text-white/70">Typical driveway arrival</div>
       </div>
       <div className="p-3 rounded-xl bg-primary/60 backdrop-blur-md">
@@ -276,7 +280,7 @@ export default function PoyntonPage() {
                     Our technician arrives with the brand, premium or budget tyre you chose, completes wheel mounting, high-speed digital balancing, and new valve installation.
                   </p>
       </div>
-      <div className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-gray-400 uppercase tracking-wider">Average arrival: 25-40 mins</div>
+      <div className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-gray-400 uppercase tracking-wider">Average arrival: 20–30 mins</div>
       </div>
       {/* Step 3 */}
       <div className="p-6 rounded-2xl bg-primary/60 backdrop-blur-md flex flex-col justify-between space-y-6">
@@ -367,39 +371,7 @@ export default function PoyntonPage() {
       </div>
       </div>
       </section>
-      {/* FINAL CTA SECTION */}
-      <section className="w-full bg-primary/60 py-16 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-4xl mx-auto">
-      <div className="relative rounded-2xl bg-primary-dark/90 backdrop-blur-md p-8 sm:p-12 text-center shadow-xl overflow-hidden">
-      {/* Subtle Glow Accent */}
-      <div className="absolute -top-24 left-1/2 -translate-x-1/2 w-96 h-96 bg-secondary/10 rounded-full blur-3xl pointer-events-none"></div>
-      <div className="relative z-10 flex flex-col items-center space-y-6">
-      <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary/20 text-secondary text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider">
-      <Headphones className="h-4 w-4" />
-                  Fast Cheshire Dispatch
-                </span>
-      <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white font-black max-w-xl">
-                  Flat Tyre in Poynton? We&apos;ll Come to You
-                </h2>
-      <p className="text-[18px] leading-[28px] text-white/80 max-w-xl">
-                  No towing fees, no waiting rooms. Save your morning and get back on the road in minutes. Call our local team now.
-                </p>
-      <div className="flex flex-col sm:flex-row items-center gap-4 pt-2">
-      <a className="inline-flex items-center justify-center gap-3 px-9 py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold hover:bg-secondary-hover transition-all duration-200 shadow-md active:scale-95" href="tel:07955266077">
-      <PhoneCall className="h-5 w-5" fill="currentColor" strokeWidth={0} />
-      <span>Call 07955 266 077</span>
-      </a>
-      <a className="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full bg-primary/80 text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold hover:bg-primary transition-all duration-200 active:scale-95" href="https://wa.me/447955266077">
-      <span>Message on WhatsApp</span>
-      </a>
-      </div>
-      <p className="text-[13px] leading-[18px] text-white/60">
-                  Available 24/7 • Average 25-40 min arrival across Poynton, Bramhall &amp; A555 corridor
-                </p>
-      </div>
-      </div>
-      </div>
-      </section>
+
       </div>
       <LocationMap areaLabel="Poynton" />
     </main>

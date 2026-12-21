@@ -1,5 +1,8 @@
+import DispatchBadge from "@/components/conversion/DispatchBadge";
+import WhatsAppLink from "@/components/conversion/WhatsAppLink";
+import HeroCaptions from "@/components/conversion/HeroCaptions";
 import Image from "next/image";
-import { AlertTriangle, ArrowRight, CheckCircle2, ChevronDown, Clock, CreditCard, Gauge, KeyRound, PhoneCall, ShieldCheck, Wrench } from "lucide-react";
+import { AlertTriangle, ArrowRight, CheckCircle2, ChevronDown, Clock, Gauge, KeyRound, PhoneCall, ShieldCheck, Wrench } from "lucide-react";
 import LocationMapEmbed from "@/components/LocationMapEmbed";
 import HeroTeaserCard from "@/components/HeroTeaserCard";
 
@@ -12,9 +15,10 @@ export default function SwintonPage() {
       {/* Left Column: Copy & Core CTA */}
       <div className="lg:col-span-7 flex flex-col justify-center space-y-6">
       <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-accent/20 w-fit backdrop-blur-md">
-      <span className="inline-block w-2.5 h-2.5 rounded-full bg-secondary animate-pulse"></span>
+      <span className="inline-block w-2.5 h-2.5 rounded-full bg-secondary"></span>
       <span className="text-[14px] leading-[18px] tracking-[0.02em] font-semibold text-white tracking-wider uppercase">Rapid Mobile Response • Greater Manchester M27</span>
       </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Swinton</DispatchBadge></div>
       <h1 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold sm:text-[56px] sm:leading-[64px] sm:tracking-[-0.02em] sm:font-black font-black leading-[1.05] text-white">
                 24/7 Mobile Tyre Fitting in <span className="text-secondary">Swinton</span>
       </h1>
@@ -24,15 +28,17 @@ export default function SwintonPage() {
                 Direct driveway, kerbside, and roadside tyre replacement across Swinton, Pendlebury, the A580 East Lancs corridor, and A6. Zero garage queues.
               </p>
       <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
-      <a className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-secondary hover:bg-secondary-hover text-primary font-heading text-[20px] leading-[26px] font-bold font-extrabold tracking-wide shadow-lg shadow-[#ffd700]/10 transition-all transform active:scale-95 text-center" href="tel:07955266077">
+      <a className="inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary hover:bg-secondary-hover text-primary font-heading text-[16px] sm:text-[20px] leading-[26px] font-bold font-extrabold tracking-wide shadow-lg shadow-[#ffd700]/10 transition-all transform active:scale-95 text-center" href="tel:07955266077">
       <PhoneCall className="h-6 w-6" fill="currentColor" strokeWidth={0} />
       <span>Call 07955 266 077</span>
       </a>
+<WhatsAppLink className="inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full font-heading text-[16px] sm:text-[20px] leading-[26px] font-bold font-extrabold tracking-wide shadow-lg shadow-[#ffd700]/10 transition-all transform active:scale-95 text-center bg-[#25D366] text-white hover:brightness-95" />
       <div className="flex items-center gap-3 px-4 py-3 rounded-full bg-white/5 backdrop-blur-md">
       <Clock className="text-secondary h-5 w-5" />
       <span className="text-[14px] leading-[18px] tracking-[0.02em] font-semibold text-gray-300">Avg. 30–55 Min Arrival</span>
       </div>
       </div>
+      <HeroCaptions />
       <div className="pt-4 grid grid-cols-3 gap-4 max-w-lg">
       <div className="flex flex-col">
       <span className="font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-secondary font-bold">24 Hours</span>
@@ -379,35 +385,6 @@ export default function SwintonPage() {
       <a className="hover:text-secondary transition-colors" href="#">Eccles</a>
       <span className="text-gray-600">|</span>
       <a className="hover:text-secondary font-semibold transition-colors text-white" href="#">Mobile Tyre Fitting UK</a>
-      </div>
-      </div>
-      </section>
-      {/* SECTION 9: FINAL COMPACT CTA BANNER */}
-      <section className="w-full bg-primary text-white py-16 px-4 sm:px-8 xl:px-12 flex justify-center">
-      <div className="max-w-[960px] w-full p-8 sm:p-12 rounded-3xl bg-primary-dark shadow-2xl flex flex-col items-center text-center space-y-6 relative overflow-hidden">
-      {/* Standby status indicator */}
-      <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-emerald-500/10 backdrop-blur-md">
-      <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping"></span>
-      <span className="text-[14px] leading-[18px] tracking-[0.02em] font-semibold text-emerald-400 font-bold uppercase">
-                Van on Standby in M27 Swinton
-              </span>
-      </div>
-      <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold font-black text-white max-w-xl">
-              Need Immediate Mobile Tyre Assistance in Swinton?
-            </h2>
-      <p className="text-[15px] leading-[24px] text-gray-300 max-w-lg">
-              Speak directly to our emergency controllers now. We will dispatch the closest mobile tyre unit straight to your roadside location or home address.
-            </p>
-      <div className="pt-2 flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-10 py-5 rounded-full bg-secondary hover:bg-secondary-hover text-primary font-heading text-[20px] leading-[26px] font-bold font-black tracking-wide shadow-xl shadow-[#ffd700]/20 transition-all transform active:scale-95 text-center" href="tel:07955266077">
-      <PhoneCall className="h-6 w-6" fill="currentColor" strokeWidth={0} />
-      <span>Call 07955 266 077</span>
-      </a>
-      </div>
-      <div className="flex items-center gap-6 text-gray-400 text-[13px] leading-[18px] pt-2">
-      <span className="flex items-center gap-1.5"><Clock className="text-secondary h-[14px] w-[14px]" /> Open 24 Hours</span>
-      <span className="flex items-center gap-1.5"><CreditCard className="text-secondary h-[14px] w-[14px]" /> Pay On Completion</span>
-      <span className="flex items-center gap-1.5"><ShieldCheck className="text-secondary h-[14px] w-[14px]" /> Guaranteed Work</span>
       </div>
       </div>
       </section>

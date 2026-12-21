@@ -1,5 +1,7 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
-import { CheckCircle2, ChevronRight, Clock, Headphones, HelpCircle, List, MessageCircle, Navigation, PhoneCall, Route, Search, ShieldCheck, Truck, Warehouse, Wrench, Zap } from "lucide-react";
+import { ChevronRight, Clock, Headphones, HelpCircle, List, MessageCircle, Navigation, PhoneCall, Route, Search, ShieldCheck, Truck, Warehouse, Wrench, Zap } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
 import HeroTeaserCard from "@/components/HeroTeaserCard";
 
@@ -26,6 +28,7 @@ export default function NantwichPage() {
       {/* Centered Hero Pitch */}
       <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-16 text-center flex flex-col items-center">
       <span className="inline-block text-[14px] leading-[18px] tracking-[0.02em] font-semibold text-gray-400 tracking-widest uppercase mb-3">Cheshire Rapid Response Unit</span>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Nantwich</DispatchBadge></div>
       <h1 className="font-heading text-[36px] leading-[42px] tracking-[-0.01em] font-black md:text-[56px] md:leading-[64px] md:tracking-[-0.02em] md:font-black text-white mb-6 max-w-4xl">
               24/7 Mobile Tyre Fitting in <span className="text-secondary">Nantwich</span>
       </h1>
@@ -34,20 +37,21 @@ export default function NantwichPage() {
             </p>
       {/* High-Priority CTAs */}
       <div className="flex flex-wrap items-center justify-center gap-4 w-full sm:w-auto">
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold hover:brightness-110 active:scale-95 transition shadow-lg shadow-primary-container/20" href="tel:07955266077">
+      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold hover:brightness-110 active:scale-95 transition shadow-lg shadow-primary-container/20" href="tel:07955266077">
       <PhoneCall className="h-[20px] w-[20px]" fill="currentColor" strokeWidth={0} />
                 Call 07955 266 077
               </a>
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-accent text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold hover:bg-accent/90 active:scale-95 transition shadow-md" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
+      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-accent text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold hover:bg-accent/90 active:scale-95 transition shadow-md" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
       <MessageCircle className="h-[20px] w-[20px]" />
                 WhatsApp Dispatch
               </a>
       </div>
+      <HeroCaptions className="text-center" />
       {/* Quick Trust Badges */}
       <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-6 mt-12 w-full max-w-4xl pt-8 border-t-0">
       <div className="p-3 rounded-xl bg-primary/80 backdrop-blur-sm text-left">
       <p className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-gray-400 uppercase">Target Arrival</p>
-      <p className="font-heading text-[20px] leading-[26px] font-bold text-white">30–45 Mins</p>
+      <p className="font-heading text-[20px] leading-[26px] font-bold text-white">20–30 Mins</p>
       </div>
       <div className="p-3 rounded-xl bg-primary/80 backdrop-blur-sm text-left">
       <p className="text-[11px] leading-[14px] tracking-[0.06em] font-bold text-gray-400 uppercase">Service Window</p>
@@ -493,53 +497,7 @@ export default function NantwichPage() {
       </div>
       </div>
       </section>
-      {/* FINAL CTA: TWO-COLUMN FULL-WIDTH BOTTOM PANEL */}
-      <section className="w-full bg-primary-dark py-16">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div className="p-8 md:p-12 rounded-2xl bg-primary/80 shadow-2xl">
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-      {/* Left Column: Text & Reasons */}
-      <div className="lg:col-span-8">
-      <span className="inline-block px-3 py-1 rounded-full bg-secondary/20 text-secondary text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider mb-4">
-                    Immediate Assistance Standing By
-                  </span>
-      <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white mb-4">
-                    Stuck with a Flat in Nantwich or on the A51?
-                  </h2>
-      <p className="text-[18px] leading-[28px] text-gray-400 mb-6 max-w-2xl">
-                    Don&apos;t risk rim damage or roadside danger. Call our emergency Cheshire dispatch team right now for instant tyre replacement delivered directly to your vehicle.
-                  </p>
-      {/* Three Assurance Bullet Badges */}
-      <div className="flex flex-wrap gap-4 text-white">
-      <div className="flex items-center gap-2">
-      <CheckCircle2 className="text-secondary h-[18px] w-[18px]" />
-      <span className="text-[13px] leading-[18px]">30-45 Minute Rapid Target</span>
-      </div>
-      <div className="flex items-center gap-2">
-      <CheckCircle2 className="text-secondary h-[18px] w-[18px]" />
-      <span className="text-[13px] leading-[18px]">Calibrated Wheel Balancing</span>
-      </div>
-      <div className="flex items-center gap-2">
-      <CheckCircle2 className="text-secondary h-[18px] w-[18px]" />
-      <span className="text-[13px] leading-[18px]">Contactless Mobile Card Payments</span>
-      </div>
-      </div>
-      </div>
-      {/* Right Column: Priority Dispatch Buttons */}
-      <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-4 justify-center items-stretch">
-      <a className="inline-flex items-center justify-center gap-3 px-8 py-5 rounded-full bg-secondary text-primary font-heading text-[20px] leading-[26px] font-bold hover:brightness-110 active:scale-95 transition shadow-xl shadow-primary-container/20 text-center" href="tel:07955266077">
-      <PhoneCall className="h-[24px] w-[24px]" fill="currentColor" strokeWidth={0} />
-                    Call 07955 266 077
-                  </a>
-      <a className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-primary text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold hover:bg-primary transition text-center" href="https://wa.me/447955266077" rel="noopener noreferrer" target="_blank">
-      <MessageCircle className="text-gray-400 h-[20px] w-[20px]" />
-                    WhatsApp Live Dispatch
-                  </a>
-      </div>
-      </div>
-      </div>
-      </div>
-      </section>
+
       <LocationMap areaLabel="Nantwich" />
     </main>
   );

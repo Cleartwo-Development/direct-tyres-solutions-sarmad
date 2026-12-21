@@ -1,3 +1,5 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import { Car, CreditCard, Gavel, MapPin, MessageCircle, PhoneCall, Route, ShieldCheck, Star, Timer, TrafficCone, Truck } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
 import HeroTeaserCard from "@/components/HeroTeaserCard";
@@ -13,7 +15,7 @@ export default function AshtonUnderLynePage() {
       <div className="relative w-full max-w-[1280px] mx-auto px-4 md:px-8 pb-12 lg:pb-16 z-10">
       <div className="flex items-center gap-3 mb-4">
       <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold">
-      <span className="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
+      <span className="w-2 h-2 rounded-full bg-accent"></span>
                 24/7 Rapid Response Unit
               </span>
       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/80 backdrop-blur-md text-white text-[14px] leading-[18px] tracking-[0.02em] font-semibold">
@@ -21,6 +23,7 @@ export default function AshtonUnderLynePage() {
                 Ashton-under-Lyne &amp; Tameside
               </span>
       </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Ashton-under-Lyne</DispatchBadge></div>
       <h1 className="font-heading text-[36px] leading-[42px] tracking-[-0.01em] font-black md:text-[56px] md:leading-[64px] md:tracking-[-0.02em] md:font-black text-white max-w-4xl mb-4">
               24/7 Mobile Tyre Fitting in <span className="text-secondary">Ashton-under-Lyne</span>
             </h1>
@@ -28,15 +31,16 @@ export default function AshtonUnderLynePage() {
               Rapid mobile tyre replacement across Snipe Retail Park, Ashton Moss, Lord Sheldon Way &amp; Lord Street. Van dispatched to your roadside breakdown, driveway, or workplace within minutes.
             </p>
       <div className="flex flex-wrap items-center gap-4">
-      <a className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-secondary hover:bg-secondary-hover text-primary font-heading text-[20px] leading-[26px] font-bold shadow-xl transition-all duration-200 hover:scale-105 active:scale-95" href="tel:07955266077">
+      <a className="inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary hover:bg-secondary-hover text-primary font-heading text-[16px] sm:text-[20px] leading-[26px] font-bold shadow-xl transition-all duration-200 hover:scale-105 active:scale-95" href="tel:07955266077">
       <PhoneCall className="font-bold h-5 w-5" />
                 Call 07955 266 077
               </a>
-      <a className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-primary/90 hover:bg-primary-light text-white font-heading text-[20px] leading-[26px] font-bold backdrop-blur-md transition-all duration-200" href="https://wa.me/447955266077">
+      <a className="inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-primary/90 hover:bg-primary-light text-white font-heading text-[16px] sm:text-[20px] leading-[26px] font-bold backdrop-blur-md transition-all duration-200" href="https://wa.me/447955266077">
       <MessageCircle className="text-accent h-5 w-5" />
                 WhatsApp Dispatch
               </a>
       </div>
+      <HeroCaptions />
       </div>
       </section>
       <HeroTeaserCard />
@@ -49,7 +53,7 @@ export default function AshtonUnderLynePage() {
       <Timer className="h-6 w-6" />
       </div>
       <div>
-      <div className="font-heading text-[30px] leading-[38px] font-bold text-white">25-35 Min</div>
+      <div className="font-heading text-[30px] leading-[38px] font-bold text-white">20–30 Min</div>
       <div className="text-[13px] leading-[18px] text-slate-400">Avg Ashton Arrival Time</div>
       </div>
       </div>
@@ -76,7 +80,7 @@ export default function AshtonUnderLynePage() {
       <Star className="h-6 w-6" />
       </div>
       <div>
-      <div className="font-heading text-[30px] leading-[38px] font-bold text-white">4.9 / 5 Rating</div>
+      <div className="font-heading text-[30px] leading-[38px] font-bold text-white">4.8 / 5 Rating</div>
       <div className="text-[13px] leading-[18px] text-slate-400">1,400+ Verified Callouts</div>
       </div>
       </div>
@@ -329,7 +333,7 @@ export default function AshtonUnderLynePage() {
       <div className="bg-primary/80 p-6 rounded-2xl">
       <h3 className="font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-white mb-2">How quickly can your tyre van reach Ashton Moss?</h3>
       <p className="text-[15px] leading-[24px] text-slate-400">
-                  Our average arrival time in the Ashton-under-Lyne area, including Ashton Moss and Snipe Retail Park, is 25 to 35 minutes depending on traffic flow.
+                  Our average arrival time in the Ashton-under-Lyne area, including Ashton Moss and Snipe Retail Park, is 20 to 30 minutes depending on traffic flow.
                 </p>
       </div>
       <div className="bg-primary/80 p-6 rounded-2xl">
@@ -353,29 +357,7 @@ export default function AshtonUnderLynePage() {
       </div>
       </div>
       </section>
-      {/* 9. FINAL CTA FULL-WIDTH BAR */}
-      <section className="w-full bg-secondary py-12 px-4 md:px-8">
-      <div className="max-w-[1280px] mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
-      <div className="text-center md:text-left">
-      <h2 className="font-heading text-[28px] leading-[34px] tracking-[-0.01em] font-extrabold md:text-[40px] md:leading-[48px] md:tracking-[-0.02em] md:font-extrabold text-primary mb-2">
-                Stranded in Ashton-under-Lyne?
-              </h2>
-      <p className="text-[18px] leading-[28px] text-primary/90">
-                Our rapid response mobile tyre vans are operating in your area right now.
-              </p>
-      </div>
-      <div className="flex flex-wrap items-center justify-center gap-4">
-      <a className="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-primary-dark hover:bg-primary-dark text-white font-heading text-[20px] leading-[26px] font-bold shadow-xl transition-all" href="tel:07955266077">
-      <PhoneCall className="text-secondary h-5 w-5" />
-                Call 07955 266 077
-              </a>
-      <a className="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-white hover:bg-slate-100 text-primary font-heading text-[20px] leading-[26px] font-bold shadow-md transition-all" href="https://wa.me/447955266077">
-      <MessageCircle className="text-accent h-5 w-5" />
-                Get Instant WhatsApp Quote
-              </a>
-      </div>
-      </div>
-      </section>
+
       <LocationMap areaLabel="Ashton-under-Lyne" />
     </main>
   );

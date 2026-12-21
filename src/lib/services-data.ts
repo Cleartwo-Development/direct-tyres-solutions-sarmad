@@ -33,6 +33,8 @@ export type ServicePageData = {
   faqs: { q: string; a: string }[];
   ctaHeading: string;
   ctaText: string;
+  /** Optional highlighted safety notice shown straight after the hero. */
+  safetyNote?: string;
 };
 
 export const servicePages: Record<ServiceSlug, ServicePageData> = {
@@ -42,13 +44,13 @@ export const servicePages: Record<ServiceSlug, ServicePageData> = {
     metaTitle: "Tyre Puncture Repair Manchester | Direct Tyre Solutions",
     metaDescription:
       "Mobile tyre puncture repair in Manchester and nearby areas, 24/7. We come to you, repair the puncture on site and get you moving. Call now.",
-    badge: "30–45 min average response",
+    badge: "20–30 min average response",
     h1Line1: "Mobile Tyre Puncture",
     h1Line2: "Repair in Manchester",
     intro:
       "A puncture never happens when it suits you. If you have a puncture, Direct Tyre Solutions can send a fully equipped mobile van to your home, workplace or the roadside, day or night. We repair the tyre where you are, so there is no tow, no waiting room and no limping to a garage on a spare wheel.",
     topLine:
-      "We are a family business that has been on the road since 1996, and our average response time is 30 to 45 minutes. Call 07955 266 077 or message us on WhatsApp and we will get a technician on the way.",
+      "We are a family business that has been on the road since 1996, and our average response time is 20 to 30 minutes. Call 07955 266 077 or message us on WhatsApp and we will get a technician on the way.",
     blocks: [
       {
         heading: "Car Tyre Puncture Repair, Done Where You Are",
@@ -78,11 +80,11 @@ export const servicePages: Record<ServiceSlug, ServicePageData> = {
       "We cover Manchester, Salford, Stockport, Oldham, Bolton, Bury, Trafford and Wigan, as well as parts of Cheshire, Lancashire and West Yorkshire. Not sure if we reach you? Check our [areas we cover](/areas-we-cover) page or call us with your postcode and we will confirm.",
     ],
     whyList: [
-      "Average response time of 30 to 45 minutes",
+      "Average response time of 20 to 30 minutes",
       "Fully insured and certified technicians",
       "Available 24 hours a day, every day",
       "All major cards accepted",
-      "Rated 4.9 from over 500 reviews",
+      "Rated 4.8 from 244 Google reviews",
       "100% satisfaction guarantee. If you are not happy, we will make it right.",
     ],
     faqs: [
@@ -163,10 +165,10 @@ export const servicePages: Record<ServiceSlug, ServicePageData> = {
     whyList: [
       "We come to you, so you save the trip to a garage",
       "Premium tyre brands at competitive prices",
-      "Average response time of 30 to 45 minutes",
+      "Average response time of 20 to 30 minutes",
       "Fully insured and certified technicians",
       "All major cards accepted",
-      "Rated 4.9 from over 500 reviews",
+      "Rated 4.8 from 244 Google reviews",
       "100% satisfaction guarantee. If you are not happy, we will make it right.",
     ],
     faqs: [
@@ -198,14 +200,14 @@ export const servicePages: Record<ServiceSlug, ServicePageData> = {
     shortLabel: "Emergency Fitting",
     metaTitle: "24 Hour Mobile Tyre Fitting Manchester | Direct Tyre Solutions",
     metaDescription:
-      "24 hour emergency mobile tyre fitting in Manchester. Flat tyre or blowout? We come to you day or night, with a 30 to 45 minute average response. Call now.",
+      "24 hour emergency mobile tyre fitting in Manchester. Flat tyre or blowout? We come to you day or night, with a 20 to 30 minute average response. Call now.",
     badge: "Open 24 hours, every day",
     h1Line1: "24 Hour Emergency Mobile",
     h1Line2: "Tyre Fitting in Manchester",
     intro:
       "A flat tyre at 2am is nobody's idea of fun. When it happens, you need someone who will answer the phone and actually turn up. Direct Tyre Solutions provides emergency mobile tyre fitting around the clock, and we come to wherever you are stuck, whether that is your driveway, your workplace or the side of the road.",
     topLine:
-      "Our average response time is 30 to 45 minutes. Call 07955 266 077 or message us on WhatsApp and we will get a van moving.",
+      "Our average response time is 20 to 30 minutes. Call 07955 266 077 or message us on WhatsApp and we will get a van moving.",
     blocks: [
       {
         heading: "Emergency Tyre Call Out, Day or Night",
@@ -234,7 +236,7 @@ export const servicePages: Record<ServiceSlug, ServicePageData> = {
       {
         heading: "Experienced Technicians You Can Trust",
         paragraphs: [
-          "When something goes wrong with your tyres, you want experienced hands. Our technicians are certified, fully insured and experienced. We are rated 4.9 from over 500 reviews, and we back every job with a 100% satisfaction guarantee. If you are not happy, we will make it right.",
+          "When something goes wrong with your tyres, you want experienced hands. Our technicians are certified, fully insured and experienced. We are rated 4.8 from 244 Google reviews, and we back every job with a 100% satisfaction guarantee. If you are not happy, we will make it right.",
         ],
       },
     ],
@@ -244,7 +246,7 @@ export const servicePages: Record<ServiceSlug, ServicePageData> = {
       "Message us on WhatsApp if you prefer",
       "Describe the problem and tell us what car you drive",
       "We give you an honest price and confirm your arrival time before we send a van",
-      "A van is on its way, with an average response of 30 to 45 minutes",
+      "A van is on its way, with an average response of 20 to 30 minutes",
     ],
     areasHeading: "24 Hour Mobile Tyre Fitting Manchester",
     areasParagraphs: [
@@ -252,7 +254,7 @@ export const servicePages: Record<ServiceSlug, ServicePageData> = {
     ],
     whyList: [
       "Open 24 hours a day, every day",
-      "Average response time of 30 to 45 minutes",
+      "Average response time of 20 to 30 minutes",
       "We come to you, wherever you are",
       "Fully insured and certified technicians",
       "All major cards accepted",
@@ -265,7 +267,7 @@ export const servicePages: Record<ServiceSlug, ServicePageData> = {
       },
       {
         q: "How quickly can you get to me?",
-        a: "Our average response time is 30 to 45 minutes. When you call, we will confirm an arrival time for your exact location.",
+        a: "Our average response time is 20 to 30 minutes. When you call, we will confirm an arrival time for your exact location.",
       },
       {
         q: "Can you fit a tyre at the roadside?",
@@ -280,7 +282,13 @@ export const servicePages: Record<ServiceSlug, ServicePageData> = {
         a: "Call us and we will give you an honest price before we send a van.",
       },
       { q: "Can I pay by card?", a: "Yes. We accept all major cards." },
+      {
+        q: "What should I do if I get a flat tyre on a motorway?",
+        a: "Get to safety first. If you are in a live lane, call 999 before anything else. Once you are somewhere safe, call 07955 266 077 and we will get a van moving.",
+      },
     ],
+    safetyNote:
+      "On a motorway? Get to safety and call 999 first if you are in a live lane.",
     ctaHeading: "Tyre Emergency? Call Us Now",
     ctaText:
       "For emergency mobile tyre fitting in Manchester and beyond, call 07955 266 077 or message us on WhatsApp. We are ready 24/7.",
@@ -354,10 +362,10 @@ export const servicePages: Record<ServiceSlug, ServicePageData> = {
     whyList: [
       "Safe removal without damage to your wheel",
       "We come to you, wherever you are",
-      "Average response time of 30 to 45 minutes",
+      "Average response time of 20 to 30 minutes",
       "Fully insured and certified technicians",
       "Available 24 hours a day, every day",
-      "Rated 4.9 from over 500 reviews",
+      "Rated 4.8 from 244 Google reviews",
       "100% satisfaction guarantee. If you are not happy, we will make it right.",
     ],
     faqs: [

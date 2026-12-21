@@ -1,19 +1,9 @@
+import DispatchBadge from "@/components/conversion/DispatchBadge";
+import WhatsAppLink from "@/components/conversion/WhatsAppLink";
+import HeroCaptions from "@/components/conversion/HeroCaptions";
 import Image from "next/image";
 import Link from "next/link";
-import {
-  Star,
-  PhoneCall,
-  MapPin,
-  CheckCircle2,
-  ShieldCheck,
-  ChevronDown,
-  BadgeCheck,
-  Disc,
-  Gauge,
-  Wrench,
-  Unlock,
-  Mountain,
-} from "lucide-react";
+import { Star, PhoneCall, MapPin, CheckCircle2, ShieldCheck, ChevronDown, BadgeCheck, Disc, Gauge, Wrench, Unlock } from "lucide-react";
 import LocationMapEmbed from "@/components/LocationMapEmbed";
 import HeroTeaserCard from "@/components/HeroTeaserCard";
 
@@ -40,34 +30,37 @@ export default function UppermillPage() {
                   <Star key={i} className="h-4 w-4" fill="currentColor" strokeWidth={0} />
                 ))}
               </div>
-              <span className="text-sm font-bold text-white">4.9 / 5.0</span>
+              <span className="text-sm font-bold text-white">4.8 / 5.0</span>
               <span className="text-sm text-gray-300 hidden sm:inline">(380+ Saddleworth Motorists)</span>
             </div>
           </div>
+          <div className="mb-4 flex"><DispatchBadge>Fitters on call now in Uppermill</DispatchBadge></div>
           <h1 className="font-heading uppercase text-[36px] leading-[44px] md:text-[56px] md:leading-[64px] tracking-[-0.02em] md:tracking-[-0.03em] font-extrabold text-white max-w-4xl mb-4">
             24/7 Mobile Tyre Fitting in <span className="text-secondary">Uppermill</span>
           </h1>
           <p className="text-lg text-gray-300 max-w-2xl mb-8 leading-relaxed">
-            Your dedicated village roadside &amp; home tyre replacement service — rapid dispatch across Uppermill in 25–40 minutes.
+            Your dedicated village roadside &amp; home tyre replacement service — rapid dispatch across Uppermill in 20–30 minutes.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto">
             <a
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-lg bg-secondary text-primary hover:bg-secondary-hover shadow-md transition-all active:scale-95"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 rounded-lg bg-secondary text-primary hover:bg-secondary-hover shadow-md transition-all active:scale-95"
               href="tel:07955266077"
             >
-              <PhoneCall className="h-[22px] w-[22px] text-secondary" />
+              <PhoneCall className="h-[22px] w-[22px] text-primary" />
               <span className="text-lg font-bold">Call Now: 07955 266 077</span>
             </a>
+<WhatsAppLink className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 rounded-lg shadow-md transition-all active:scale-95 bg-[#25D366] text-white hover:brightness-95" />
             <Link
-              className="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-lg bg-white text-primary-dark hover:bg-primary shadow-sm font-semibold transition-all"
-              href="/#contact"
+              className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-lg bg-white text-primary-dark hover:bg-primary shadow-sm font-semibold transition-all"
+              href="#contact"
             >
               Get Instant Quote
             </Link>
           </div>
+          <HeroCaptions className="text-center" />
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 mt-12 pt-8 max-w-3xl w-full">
             {[
-              ["25-40 min", "Average Arrival"],
+              ["20–30 min", "Average Arrival"],
               ["OL3 Base", "Local Dispatch"],
               ["Zero Towing", "Mobile Workshop"],
               ["All Brands", "Budget to Premium"],
@@ -191,8 +184,8 @@ export default function UppermillPage() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
-              { n: "1", title: "Call or Send Reg", body: "Dial 07955 266 077 with your vehicle registration or tyre specs (e.g. 225/45 R17) and your pinpoint location in Uppermill.", bg: "bg-primary text-white" },
-              { n: "2", title: "Van Dispatched (25-40m)", body: "Our fully fitted mobile unit heads along High Street or the surrounding lanes, equipped with exact OEM or budget tyre options.", bg: "bg-secondary text-white" },
+              { n: "1", title: "Call or Send Reg", body: "Dial 07955 266 077 with your vehicle registration or tyre specs (e.g. 225/45 R17) and your pinpoint location in Uppermill.", bg: "bg-secondary-hover text-white" },
+              { n: "2", title: "Van Dispatched (20–30m)", body: "Our fully fitted mobile unit heads along High Street or the surrounding lanes, equipped with exact OEM or budget tyre options.", bg: "bg-secondary text-white" },
               { n: "3", title: "Fitted & Safe Journey", body: "We mount, digital-balance, and torque-test your wheel to manufacturer spec. Pay seamlessly via contactless card reader on completion.", bg: "bg-primary-dark text-white" },
             ].map((s) => (
               <div key={s.n} className="bg-primary/60 border border-white/10 rounded-xl p-8 shadow-sm flex flex-col items-start">
@@ -316,7 +309,7 @@ export default function UppermillPage() {
           <div className="flex flex-col gap-3">
             {[
               { q: "Can your vans safely work on narrow, steep Uppermill streets?", a: "Yes. Our mobile workshop units are built on compact-wheelbase chassis tailored specifically for historic Pennine villages like Uppermill. Whether you are parked along Church Road, narrow residential alleys off Court Street, or in a tight village car park, our equipment operates completely self-contained from the vehicle without blocking pedestrian lanes." },
-              { q: "Are you available on Sundays, bank holidays, and late evenings?", a: "Absolutely. We provide genuine 24-hour, 7-day-a-week mobile coverage across Uppermill and Greater Saddleworth. If you return to your parked car on a Sunday afternoon after exploring the canal only to find a flat, our on-call fitter can be with you in 25–40 minutes." },
+              { q: "Are you available on Sundays, bank holidays, and late evenings?", a: "Absolutely. We provide genuine 24-hour, 7-day-a-week mobile coverage across Uppermill and Greater Saddleworth. If you return to your parked car on a Sunday afternoon after exploring the canal only to find a flat, our on-call fitter can be with you in 20–30 minutes." },
               { q: "Can you repair my puncture instead of replacing the entire tyre?", a: "We always inspect for repairability first. If the foreign object (screw or nail) is located within the central 60-70% tread band and the tyre hasn't sustained internal sidewall degradation from being driven flat, we will perform a permanent British Standard BS AU 159 vulcanized repair on-site to save you money." },
               { q: "What payment options do you accept on the roadside?", a: "All our vans carry secure cellular card terminals. You can pay with Visa, Mastercard, Maestro, American Express, Apple Pay, or Google Pay once your tyre has been fully installed, balanced, and safety checked." },
             ].map((faq) => (
@@ -347,7 +340,7 @@ export default function UppermillPage() {
               <div className="space-y-2">
                 {[
                   ["Uppermill Village Centre:", "20–30 mins response"],
-                  ["Church Road & Moorgate:", "25–35 mins response"],
+                  ["Church Road & Moorgate:", "20–30 mins response"],
                   ["Saddleworth Canal Basin:", "20–30 mins response"],
                 ].map(([label, val]) => (
                   <div key={label} className="flex items-center gap-2 text-sm text-white">
@@ -359,38 +352,6 @@ export default function UppermillPage() {
             </div>
             <div className="lg:col-span-7">
               <LocationMapEmbed areaLabel="Uppermill" className="h-80 md:h-96" />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 10. CLOSING CTA */}
-      <section className="bg-secondary py-16 md:py-20 relative overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 md:px-6 lg:px-8 relative z-10 text-center">
-          <div className="bg-primary-dark text-white rounded-3xl p-8 md:p-12 shadow-2xl">
-            <span className="text-secondary text-[11px] font-bold uppercase tracking-[0.06em] flex items-center justify-center gap-2 mb-2">
-              <Mountain className="h-4 w-4" /> Immediate Village Assistance
-            </span>
-            <h2 className="font-heading text-[40px] leading-[48px] md:text-[56px] md:leading-[64px] font-bold tracking-tight text-white max-w-3xl mx-auto">
-              Stuck with a tyre in Uppermill? <span className="text-secondary">We&rsquo;re on our way.</span>
-            </h2>
-            <p className="text-lg text-white max-w-2xl mx-auto mt-4 mb-8">
-              Speak directly with our local technician. Quick dispatch, upfront prices, and zero recovery fees.
-            </p>
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <a
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-12 py-4 rounded-lg bg-secondary text-primary hover:bg-secondary-hover text-lg font-bold shadow-lg transition-all"
-                href="tel:07955266077"
-              >
-                <PhoneCall className="h-6 w-6 text-secondary" />
-                <span>Call 07955 266 077 Now</span>
-              </a>
-              <Link
-                className="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-lg bg-white/10 hover:bg-white/20 text-white font-semibold transition-colors"
-                href="/#contact"
-              >
-                Request Online Callback
-              </Link>
             </div>
           </div>
         </div>

@@ -1,3 +1,6 @@
+import DispatchBadge from "@/components/conversion/DispatchBadge";
+import WhatsAppLink from "@/components/conversion/WhatsAppLink";
+import HeroCaptions from "@/components/conversion/HeroCaptions";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -21,7 +24,7 @@ const services = [
     icon: Disc,
     title: "Mobile Tyre Fitting in Shaw",
     body: "Complete on-location fitting for worn, slit, or blown tyres. We install fresh rubber, replace the valve stems, and inspect your bead seals on your driveway or kerbside.",
-    footer: "20–35 min dispatch",
+    footer: "20–30 min dispatch",
   },
   {
     icon: Gauge,
@@ -57,13 +60,14 @@ export default function ShawPage() {
                   <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-secondary" />
                 </span>
                 <span className="text-[11px] font-bold uppercase tracking-[0.06em] text-secondary-hover">Shaw &amp; Crompton Rapid Dispatch</span>
-                <span className="text-gray-300 text-[11px] font-bold">• 20–35 Min Window</span>
+                <span className="text-gray-300 text-[11px] font-bold">• 20–30 Min Window</span>
               </div>
+              <div className="mb-4 flex"><DispatchBadge>Fitters on call now in Shaw</DispatchBadge></div>
               <h1 className="font-heading uppercase text-[40px] leading-[48px] md:text-[56px] md:leading-[64px] tracking-[-0.02em] md:tracking-[-0.03em] text-white font-extrabold mb-4">
                 24/7 Mobile Tyre Fitting in <span className="text-secondary underline decoration-secondary decoration-4 underline-offset-8">Shaw</span>
               </h1>
               <p className="text-lg text-gray-300 max-w-xl mb-6 leading-relaxed">
-                Local emergency tyre fitting dispatched to your doorstep or roadside in Shaw within 20–35 minutes. Zero callout charge surprises, fully mobile workshop units on call 24 hours a day.
+                Local emergency tyre fitting dispatched to your doorstep or roadside in Shaw within 20–30 minutes. Zero callout charge surprises, fully mobile workshop units on call 24 hours a day.
               </p>
               <div className="flex items-center gap-2 mb-8 p-2 px-3 rounded-full bg-primary/60 border border-white/10 shadow-sm">
                 <div className="flex items-center text-secondary">
@@ -71,24 +75,26 @@ export default function ShawPage() {
                     <Star key={i} className="h-5 w-5" fill="currentColor" strokeWidth={0} />
                   ))}
                 </div>
-                <span className="text-sm font-bold text-white ml-1">4.9 / 5.0</span>
+                <span className="text-sm font-bold text-white ml-1">4.8 / 5.0</span>
                 <span className="text-sm text-gray-300">Shaw Driver Verified</span>
               </div>
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full sm:w-auto">
                 <a
-                  className="inline-flex items-center justify-center gap-2 px-8 py-3 rounded-lg bg-secondary text-primary hover:bg-secondary-hover text-lg font-semibold transition-transform active:scale-95 shadow-md"
+                  className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 rounded-lg bg-secondary text-primary hover:bg-secondary-hover text-base sm:text-lg font-semibold transition-transform active:scale-95 shadow-md"
                   href="tel:07955266077"
                 >
                   <PhoneCall className="h-[22px] w-[22px]" />
                   <span>Call 07955 266 077</span>
                 </a>
+<WhatsAppLink className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 rounded-lg text-base sm:text-lg font-semibold transition-transform active:scale-95 shadow-md bg-[#25D366] text-white hover:brightness-95" />
                 <Link
-                  className="inline-flex items-center justify-center px-8 py-3 rounded-lg bg-primary text-white hover:bg-primary-dark text-lg font-semibold transition-colors shadow-sm"
-                  href="/#contact"
+                  className="inline-flex items-center justify-center px-6 sm:px-8 py-3 rounded-lg bg-primary text-white hover:bg-primary-dark text-base sm:text-lg font-semibold transition-colors shadow-sm"
+                  href="#contact"
                 >
                   Get a Free Quote
                 </Link>
               </div>
+              <HeroCaptions />
               <div className="flex flex-wrap items-center gap-x-6 gap-y-2 mt-6 pt-4 text-gray-300 text-[11px] font-bold uppercase tracking-[0.06em]">
                 <span className="flex items-center gap-1">
                   <CheckCircle2 className="h-4 w-4 text-secondary" /> No Hidden Callout
@@ -197,7 +203,7 @@ export default function ShawPage() {
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-secondary-hover text-[11px] font-bold uppercase tracking-[0.06em]">Fast Roadside Recovery</span>
             <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-bold text-white mt-1">3 Simple Steps to Get Rolling</h2>
-            <p className="text-base text-gray-300 mt-2">From your call to a fully fitted replacement: guaranteed 20–35 minute response anywhere in Shaw.</p>
+            <p className="text-base text-gray-300 mt-2">From your call to a fully fitted replacement: guaranteed 20–30 minute response anywhere in Shaw.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
@@ -208,7 +214,7 @@ export default function ShawPage() {
               },
               {
                 n: "02",
-                title: "Van Dispatched (20–35 Mins)",
+                title: "Van Dispatched (20–30 Mins)",
                 body: "We lock in an exact fixed quote with no hidden callout fees. Our stocked van is instantly routed via GPS directly to your roadside or driveway.",
               },
               {
@@ -245,7 +251,7 @@ export default function ShawPage() {
                 <div className="p-4 rounded-xl bg-secondary text-primary flex flex-col justify-between">
                   <span className="text-[11px] font-bold uppercase text-secondary">Primary Hub</span>
                   <span className="text-lg font-semibold">Shaw</span>
-                  <span className="text-sm mt-1 text-white/80">20–35 min</span>
+                  <span className="text-sm mt-1 text-white/80">20–30 min</span>
                 </div>
                 <Link
                   className="p-4 rounded-xl bg-white/5 hover:bg-secondary transition-all flex flex-col justify-between"
@@ -263,7 +269,7 @@ export default function ShawPage() {
                 <div className="p-4 rounded-xl bg-white/5 flex flex-col justify-between">
                   <span className="text-[11px] font-bold uppercase text-secondary">Hills / Moors</span>
                   <span className="text-lg font-semibold text-white">Saddleworth</span>
-                  <span className="text-sm text-gray-400 mt-1">25–35 min</span>
+                  <span className="text-sm text-gray-400 mt-1">20–30 min</span>
                 </div>
                 <div className="p-4 rounded-xl bg-white/5 flex flex-col justify-between">
                   <span className="text-[11px] font-bold uppercase text-secondary">Rochdale Border</span>
@@ -390,7 +396,7 @@ export default function ShawPage() {
                 q: "How fast can a technician arrive in Shaw?",
                 a: (
                   <>
-                    Our active patrol vehicles cover the OL2 district continuously. Under standard traffic conditions, we arrive at your location in Shaw or Crompton within <strong className="text-white">20 to 35 minutes</strong> of your emergency call.
+                    Our active patrol vehicles cover the OL2 district continuously. Under standard traffic conditions, we arrive at your location in Shaw or Crompton within <strong className="text-white">20 to 30 minutes</strong> of your emergency call.
                   </>
                 ),
               },
@@ -454,34 +460,6 @@ export default function ShawPage() {
             </div>
             <div className="lg:col-span-8 relative">
               <LocationMapEmbed areaLabel="Shaw" className="h-80 sm:h-96" />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 10. CLOSING CTA */}
-      <section className="w-full bg-secondary py-12 lg:py-18">
-        <div className="max-w-7xl mx-auto px-4 md:px-6 lg:px-8">
-          <div className="rounded-3xl bg-primary-dark text-white p-8 lg:p-12 shadow-xl flex flex-col lg:flex-row items-center justify-between gap-8 text-center lg:text-left relative overflow-hidden">
-            <div className="absolute -left-12 -bottom-12 w-64 h-64 rounded-full bg-white/10 blur-2xl pointer-events-none" />
-            <div className="max-w-2xl relative z-10">
-              <span className="text-[11px] font-bold uppercase tracking-[0.06em] text-secondary-hover">Immediate Roadside Dispatch</span>
-              <h2 className="font-heading text-[40px] leading-[48px] md:text-[56px] md:leading-[64px] tracking-[-0.02em] md:tracking-[-0.03em] font-extrabold text-white mt-1">
-                Stuck with a tyre in Shaw? We&rsquo;re on our way.
-              </h2>
-              <p className="text-lg text-white/90 mt-2 leading-relaxed">
-                Speak directly with our local dispatcher. No queues, no automated bots. A fully equipped van can be at your side in 20–35 minutes.
-              </p>
-            </div>
-            <div className="flex flex-col sm:flex-row lg:flex-col items-center gap-3 w-full lg:w-auto relative z-10 shrink-0">
-              <a
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-12 py-4 rounded-xl bg-primary text-white hover:bg-primary-dark text-[22px] font-bold transition-transform active:scale-95 shadow-lg"
-                href="tel:07955266077"
-              >
-                <PhoneCall className="h-6 w-6 text-secondary" />
-                <span>07955 266 077</span>
-              </a>
-              <div className="text-[11px] font-bold uppercase tracking-[0.06em] text-secondary-hover">Available 24 Hours • 7 Days A Week</div>
             </div>
           </div>
         </div>

@@ -1,5 +1,7 @@
+import DispatchBadge from "@/components/conversion/DispatchBadge";
+import WhatsAppLink from "@/components/conversion/WhatsAppLink";
+import HeroCaptions from "@/components/conversion/HeroCaptions";
 import Image from "next/image";
-import Link from "next/link";
 import {
   Star,
   PhoneCall,
@@ -25,25 +27,25 @@ export default function LongsightPage() {
             </div>
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary text-white">
               <Star className="h-[18px] w-[18px] text-secondary" fill="currentColor" strokeWidth={0} />
-              <span className="text-sm font-bold">4.9</span>
-              <span className="text-xs text-secondary-hover">500+ Local Reviews</span>
+              <span className="text-sm font-bold">4.8</span>
+              <span className="text-xs text-secondary-hover">244 Google Reviews</span>
             </div>
           </div>
+          <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Longsight</DispatchBadge></div>
           <h1 className="font-heading uppercase text-[28px] leading-[36px] md:text-[56px] md:leading-[64px] font-extrabold text-white max-w-4xl tracking-tight mb-2">
             24/7 Mobile Tyre Fitting in <span className="text-secondary">Longsight</span>
           </h1>
           <p className="text-lg text-gray-300 max-w-2xl mb-6 leading-relaxed">
-            Rapid on-demand mobile tyre fitting to your doorstep or roadside in Longsight within 20–35 minutes. No tow trucks, no garage queues.
+            Rapid on-demand mobile tyre fitting to your doorstep or roadside in Longsight within 20–30 minutes. No tow trucks, no garage queues.
           </p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full max-w-md mb-8">
-            <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-6 py-3.5 rounded-xl bg-secondary text-primary font-bold shadow-lg hover:bg-secondary-hover active:scale-98 transition-all" href="tel:07955266077">
-              <PhoneCall className="h-5 w-5 text-secondary" />
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full max-w-xl mb-8">
+            <a className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-6 py-3 sm:py-3.5 rounded-xl bg-secondary text-primary font-bold shadow-lg hover:bg-secondary-hover active:scale-98 transition-all" href="tel:07955266077">
+              <PhoneCall className="h-5 w-5 text-primary" />
               Call Now: 07955 266 077
             </a>
-            <Link className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-white/10 text-white font-semibold shadow-md hover:bg-white/10 transition-all" href="/#contact">
-              Get a Quote
-            </Link>
+            <WhatsAppLink className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 sm:py-3.5 rounded-xl bg-white/10 text-white font-semibold shadow-md hover:bg-white/10 transition-all" />
           </div>
+          <HeroCaptions className="text-center" />
           <div className="w-full relative rounded-2xl overflow-hidden shadow-xl bg-primary max-h-[340px] md:max-h-[420px] h-[340px] md:h-[420px]">
             <Image
               src="/hero-section-images-936x527.webp"
@@ -91,7 +93,7 @@ export default function LongsightPage() {
               </p>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-1">
                 {[
-                  ["20-35m", "Rapid Local Dispatch"],
+                  ["20–30m", "Rapid Local Dispatch"],
                   ["24/7/365", "Night & Day Readiness"],
                   ["100%", "Roadside Fitted & Balanced"],
                 ].map(([v, l]) => (
@@ -175,8 +177,8 @@ export default function LongsightPage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
               { n: "1", bg: "bg-secondary/15 text-secondary-hover", title: "Share Size & Postcode", body: "Call our team or confirm your tyre dimensions (e.g. 205/55 R16) and pinpoint your Longsight roadside or home location.", note: "Live GPS Lookup" },
-              { n: "2", bg: "bg-secondary text-white", title: "Technician En Route", body: "Our nearest response van is routed immediately with your exact tyre match. Guaranteed arrival window: 20–35 minutes in Longsight.", note: "20–35 Min Target" },
-              { n: "3", bg: "bg-primary text-white", title: "Fitted & Driven Away", body: "We mount, digitally balance, check torque to manufacturer specs, and you inspect before paying by card or contactless at the vehicle.", note: "Mobile Card Terminal" },
+              { n: "2", bg: "bg-secondary text-white", title: "Technician En Route", body: "Our nearest response van is routed immediately with your exact tyre match. Guaranteed arrival window: 20–30 minutes in Longsight.", note: "20–30 Min Target" },
+              { n: "3", bg: "bg-secondary-hover text-white", title: "Fitted & Driven Away", body: "We mount, digitally balance, check torque to manufacturer specs, and you inspect before paying by card or contactless at the vehicle.", note: "Mobile Card Terminal" },
             ].map((s) => (
               <div key={s.n} className="p-6 rounded-2xl bg-primary/60 border border-white/10 shadow-md flex flex-col">
                 <div className={`w-12 h-12 rounded-xl ${s.bg} flex items-center justify-center font-bold mb-3`}>{s.n}</div>
@@ -264,7 +266,7 @@ export default function LongsightPage() {
                 <a className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-secondary text-primary font-bold shadow-lg hover:bg-secondary-hover transition-all" href="tel:07955266077">
                   <PhoneCall className="h-5 w-5" /> Instant Price: 07955 266 077
                 </a>
-                <div className="text-center text-[11px] text-secondary-hover uppercase">Fast dispatch ETA: 20-35 mins</div>
+                <div className="text-center text-[11px] text-secondary-hover uppercase">Fast dispatch ETA: 20–30 mins</div>
               </div>
             </div>
           </div>
@@ -280,7 +282,7 @@ export default function LongsightPage() {
           </div>
           <div className="flex flex-col gap-3">
             {[
-              { q: "Can you attend breakdowns during peak Stockport Road traffic?", a: "Yes. Our service vans are stationed directly within South Manchester to bypass bottlenecks on the A6 and Hyde Road. Because our technicians know the residential side roads behind Longsight Market and Kirkmanshulme, we maintain an average arrival window of 20 to 35 minutes even during rush hour periods." },
+              { q: "Can you attend breakdowns during peak Stockport Road traffic?", a: "Yes. Our service vans are stationed directly within South Manchester to bypass bottlenecks on the A6 and Hyde Road. Because our technicians know the residential side roads behind Longsight Market and Kirkmanshulme, we maintain an average arrival window of 20 to 30 minutes even during rush hour periods." },
               { q: "Is it safe to fit tyres on narrow Longsight Victorian terraced streets?", a: "Absolutely. Our Mercedes Sprinter vans carry high-visibility reflective LED safety lighting and compact commercial jacking systems designed specifically for tight British on-street parking. We set up an active safe exclusion perimeter so passing traffic is alerted while the work proceeds without blocking neighbour access." },
               { q: "Do you accept both card and cash payments roadside?", a: "Yes. Every mobile van is outfitted with an encrypted cellular card terminal accepting all major Visa, Mastercard, Apple Pay, and Google Pay transactions right at your car door. Verified cash payment upon completion is also accepted for driver convenience." },
               { q: "What tyre brands and sizes do you stock for immediate dispatch?", a: "Our local distribution hub stocks over 5,000 tyres spanning premium manufacturers (Michelin, Continental, Pirelli, Goodyear, Bridgestone), reliable mid-range options (Hankook, Kumho), and budget-friendly road-legal options." },
@@ -315,35 +317,6 @@ export default function LongsightPage() {
             </div>
             <div className="lg:col-span-7">
               <LocationMapEmbed areaLabel="Longsight" className="h-80 sm:h-96" />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 10. CLOSING CTA */}
-      <section className="w-full bg-secondary py-16 md:py-20 relative overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 md:px-6 lg:px-8 relative z-10 text-center">
-          <div className="bg-primary text-white rounded-3xl p-8 md:p-12 shadow-2xl">
-            <h2 className="font-heading text-[30px] leading-[38px] sm:text-[40px] sm:leading-[48px] font-bold tracking-tight max-w-3xl mx-auto mb-2">
-              Stuck with a tyre in Longsight? We&rsquo;re on our way.
-            </h2>
-            <p className="text-lg text-white max-w-2xl mx-auto mb-8">
-              Speak directly with a local dispatch controller. We locate your exact position and send the closest mobile fitting unit immediately.
-            </p>
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <a
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-12 py-4 rounded-xl bg-secondary hover:bg-secondary-hover text-primary text-lg font-bold shadow-2xl transition-all"
-                href="tel:07955266077"
-              >
-                <PhoneCall className="h-6 w-6 text-secondary" />
-                <span>Call Now: 07955 266 077</span>
-              </a>
-              <Link
-                className="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold transition-colors"
-                href="/#contact"
-              >
-                Request Online Callback
-              </Link>
             </div>
           </div>
         </div>

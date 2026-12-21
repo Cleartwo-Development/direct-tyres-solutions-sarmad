@@ -1,5 +1,7 @@
+import HeroCaptions from "@/components/conversion/HeroCaptions";
+import DispatchBadge from "@/components/conversion/DispatchBadge";
 import Image from "next/image";
-import { AlertTriangle, Building2, CheckCircle2, Clock, MapPin, MessageCircle, PhoneCall, Route, Zap } from "lucide-react";
+import { AlertTriangle, Building2, CheckCircle2, Clock, MapPin, MessageCircle, PhoneCall, Route } from "lucide-react";
 import LocationMap from "@/components/LocationMap";
 import HeroTeaserCard from "@/components/HeroTeaserCard";
 
@@ -15,6 +17,7 @@ export default function LittleboroughPage() {
       <MapPin className="h-[14px] w-[14px]" />
               Littleborough &amp; South Pennines • 24/7 Rapid Response
             </div>
+      <div className="mb-4 flex justify-center"><DispatchBadge>Fitters on call now in Littleborough</DispatchBadge></div>
       <h1 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold md:text-[56px] md:leading-[64px] md:tracking-[-0.02em] md:font-black text-white mb-space-md max-w-4xl drop-shadow-md">
               24/7 Mobile Tyre Fitting in <span className="text-secondary">Littleborough</span>
             </h1>
@@ -22,15 +25,16 @@ export default function LittleboroughPage() {
               Immediate Pennine roadside tyre replacement across the A58, A6033, and M62 corridors. Avoid costly recovery flatbeds—our fully-equipped mobile workshops replace and balance tyres on-site within 30–50 minutes.
             </p>
       <div className="flex flex-col sm:flex-row items-center gap-space-md w-full justify-center">
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-space-sm px-8 py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase hover:bg-secondary-hover active:scale-95 transition-all shadow-xl" href="tel:07955266077">
+      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-space-sm px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-secondary text-primary font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold uppercase hover:bg-secondary-hover active:scale-95 transition-all shadow-xl" href="tel:07955266077">
       <PhoneCall className="font-bold h-5 w-5" />
                 Call 24/7 Dispatch 07955 266 077
               </a>
-      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-space-sm px-8 py-4 rounded-full bg-primary/80 text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold hover:bg-primary active:scale-95 transition-all backdrop-blur-md shadow-md" href="https://wa.me/447955266077">
+      <a className="w-full sm:w-auto inline-flex items-center justify-center gap-space-sm px-6 sm:px-8 py-3 sm:py-4 rounded-full bg-primary/80 text-white font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold hover:bg-primary active:scale-95 transition-all backdrop-blur-md shadow-md" href="https://wa.me/447955266077">
       <MessageCircle className="text-accent h-5 w-5" />
                 WhatsApp Us
               </a>
       </div>
+      <HeroCaptions className="text-center" />
       </div>
       </section>
       <HeroTeaserCard />
@@ -279,7 +283,7 @@ export default function LittleboroughPage() {
       <CheckCircle2 className="text-accent h-5 w-5 mt-0.5" />
       <div>
       <h3 className="font-heading text-[16px] leading-[22px] tracking-[0.01em] font-bold text-white">How quickly can you reach Blackstone Edge or the A58?</h3>
-      <p className="text-[15px] leading-[24px] text-gray-300 mt-1">Our average emergency Pennine response is 30 to 45 minutes depending on weather conditions. We have dedicated vans operating around Rochdale and the M62 corridor 24 hours a day.</p>
+      <p className="text-[15px] leading-[24px] text-gray-300 mt-1">Our average emergency Pennine response is 20 to 30 minutes depending on weather conditions. We have dedicated vans operating around Rochdale and the M62 corridor 24 hours a day.</p>
       </div>
       </div>
       </div>
@@ -339,27 +343,7 @@ export default function LittleboroughPage() {
       </div>
       </div>
       </section>
-      {/* 9. FINAL CTA (PROMINENT GOLD BUTTON) */}
-      <section className="w-full py-20 bg-primary-dark text-center">
-      <div className="max-w-3xl mx-auto px-margin-mobile md:px-margin flex flex-col items-center">
-      <span className="inline-flex items-center gap-1 text-secondary text-[11px] leading-[14px] tracking-[0.06em] font-bold uppercase tracking-wider mb-2 font-bold">
-      <Zap className="h-4 w-4" /> Live Dispatch On Standby
-            </span>
-      <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-extrabold text-white mb-space-md">
-              Stranded in Littleborough?
-            </h2>
-      <p className="text-[18px] leading-[28px] text-gray-300 max-w-xl mb-space-lg">
-              Don’t wait hours in cold Pennine weather for a recovery trailer. Call our mobile fitting unit right now for instant dispatch to your exact location.
-            </p>
-      <a className="inline-flex items-center gap-space-sm px-10 py-5 rounded-full bg-secondary text-primary font-heading text-[20px] leading-[26px] font-bold hover:bg-secondary-hover active:scale-95 transition-all shadow-2xl" href="tel:07955266077">
-      <PhoneCall className="font-bold h-5 w-5" />
-              Call 07955 266 077
-            </a>
-      <p className="text-[13px] leading-[18px] text-gray-400 mt-space-md">
-              24/7 Pennine response note: All weather tyres and run-flats in stock.
-            </p>
-      </div>
-      </section>
+
       <LocationMap areaLabel="Littleborough" />
     </main>
   );

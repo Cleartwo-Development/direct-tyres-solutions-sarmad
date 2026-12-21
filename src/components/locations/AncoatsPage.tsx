@@ -1,3 +1,6 @@
+import DispatchBadge from "@/components/conversion/DispatchBadge";
+import WhatsAppLink from "@/components/conversion/WhatsAppLink";
+import HeroCaptions from "@/components/conversion/HeroCaptions";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -42,7 +45,7 @@ export default function AncoatsPage() {
                 </span>
                 <span className="text-[11px] font-bold uppercase tracking-[0.06em] text-secondary-hover">Vans Mobile Near Cutting Room Square</span>
                 <span className="text-[11px] text-gray-400">|</span>
-                <span className="text-[11px] font-bold text-white">20–35 Min ETA</span>
+                <span className="text-[11px] font-bold text-white">20–30 Min ETA</span>
               </div>
               <div className="flex items-center gap-2 mb-3 bg-primary/60 border border-white/10 px-3 py-1 rounded-full shadow-sm">
                 <div className="flex text-secondary-hover">
@@ -50,37 +53,40 @@ export default function AncoatsPage() {
                     <Star key={i} className="h-[18px] w-[18px]" fill="currentColor" strokeWidth={0} />
                   ))}
                 </div>
-                <span className="text-sm font-bold text-white">4.9 / 5.0</span>
+                <span className="text-sm font-bold text-white">4.8 / 5.0</span>
                 <span className="text-sm text-gray-300">(420+ Ancoats Callouts)</span>
               </div>
+              <div className="mb-4 flex"><DispatchBadge>Fitters on call now in Ancoats</DispatchBadge></div>
               <h1 className="font-heading uppercase text-[40px] leading-[48px] md:text-[56px] md:leading-[64px] tracking-[-0.02em] md:tracking-[-0.03em] text-white mb-4">
                 24/7 Mobile Tyre Fitting in <span className="text-secondary underline decoration-secondary decoration-4 underline-offset-8">Ancoats</span>.
               </h1>
               <p className="text-lg text-gray-300 max-w-2xl mb-8">
-                On-demand roadside and curbside tyre replacement for Ancoats apartment residents and businesses — 20–35 minute arrival.
+                On-demand roadside and curbside tyre replacement for Ancoats apartment residents and businesses — 20–30 minute arrival.
               </p>
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full sm:w-auto">
                 <a
-                  className="inline-flex items-center justify-center gap-2 px-8 py-3 rounded-lg bg-secondary text-primary hover:bg-secondary-hover transition-all shadow-md text-sm font-semibold"
+                  className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 rounded-lg bg-secondary text-primary hover:bg-secondary-hover transition-all shadow-md text-sm font-semibold"
                   href="tel:07955266077"
                 >
                   <PhoneCall className="h-5 w-5" />
                   <span>Call Now: 07955 266 077</span>
                 </a>
+<WhatsAppLink className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 rounded-lg transition-all shadow-md text-sm font-semibold bg-[#25D366] text-white hover:brightness-95" />
                 <Link
-                  className="inline-flex items-center justify-center px-8 py-3 rounded-lg bg-white text-primary hover:bg-white/10 transition-colors shadow-sm text-sm font-semibold"
-                  href="/#contact"
+                  className="inline-flex items-center justify-center px-6 sm:px-8 py-3 rounded-lg bg-white text-primary hover:bg-white/10 transition-colors shadow-sm text-sm font-semibold"
+                  href="#contact"
                 >
                   Get Instant Quote
                 </Link>
               </div>
+              <HeroCaptions />
               <div className="grid grid-cols-3 gap-4 mt-8 w-full bg-primary p-4 rounded-xl">
                 <div>
                   <div className="text-lg font-semibold text-white">Zero Driveway</div>
                   <div className="text-sm text-gray-300">Fitted at curbside &amp; bays</div>
                 </div>
                 <div>
-                  <div className="text-lg font-semibold text-white">20–35m</div>
+                  <div className="text-lg font-semibold text-white">20–30m</div>
                   <div className="text-sm text-gray-300">Average urban dispatch</div>
                 </div>
                 <div>
@@ -209,12 +215,12 @@ export default function AncoatsPage() {
         <div className="max-w-7xl mx-auto px-4 md:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-8">
             <span className="text-secondary-hover text-[11px] font-bold uppercase tracking-[0.06em]">Frictionless Process</span>
-            <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-bold text-white mt-1">How It Works: Rapid 20–35 Min Ancoats Arrival</h2>
+            <h2 className="font-heading text-[40px] leading-[48px] tracking-[-0.02em] font-bold text-white mt-1">How It Works: Rapid 20–30 Min Ancoats Arrival</h2>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
               { n: "01", title: "Call or Share Location", body: <>Dial <strong>07955 266 077</strong> or book online. Give us your vehicle registration, tyre size (e.g. 225/45 R18), and precise Ancoats location.</> },
-              { n: "02", title: "Express Urban Dispatch", body: <>Our nearest mobile service van navigates straight to your car via Great Ancoats St or Redhill St with an average <strong>20–35 min arrival window</strong>.</> },
+              { n: "02", title: "Express Urban Dispatch", body: <>Our nearest mobile service van navigates straight to your car via Great Ancoats St or Redhill St with an average <strong>20–30 min arrival window</strong>.</> },
               { n: "03", title: "On-Site Fit & Drive Away", body: "The technician mounts, precision balances, tests tyre pressure, and safely disposes of your old casing. Pay by contactless card at your car." },
             ].map((step) => (
               <div key={step.n} className="bg-primary/60 border border-white/10 p-6 rounded-xl shadow-sm">
@@ -395,7 +401,7 @@ export default function AncoatsPage() {
                   <span className="text-[11px] uppercase">Rapid Response Radius</span>
                 </div>
                 <h3 className="font-heading text-[30px] leading-[38px] font-bold text-white">
-                  20–35 Minute Service Perimeter Around Ancoats
+                  20–30 Minute Service Perimeter Around Ancoats
                 </h3>
                 <p className="text-base text-gray-300">
                   Centred right on Cutting Room Square and Great Ancoats Street, our technicians patrol the immediate ring roads. We maintain constant line-of-sight dispatch to New Islington Marina, Northern Quarter corridors, and the Ashton Canal fringe.
@@ -416,43 +422,6 @@ export default function AncoatsPage() {
               <div className="lg:col-span-7">
                 <LocationMapEmbed areaLabel="Ancoats" />
               </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 10. CLOSING CTA */}
-      <section className="w-full bg-secondary py-16 relative overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 md:px-6 lg:px-8 relative z-10 text-center">
-          <div className="bg-primary-dark text-white rounded-3xl p-8 md:p-12 shadow-2xl">
-            <div className="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-secondary/20 text-secondary-hover mb-4">
-              <span className="text-[11px] font-bold uppercase tracking-[0.06em]">24/7 Mobile Service Active Right Now</span>
-            </div>
-            <h2 className="font-heading text-[40px] leading-[48px] md:text-[56px] md:leading-[64px] tracking-[-0.02em] md:tracking-[-0.03em] text-white mb-4 max-w-3xl mx-auto">
-              Stuck with a tyre in Ancoats? We&rsquo;re on our way.
-            </h2>
-            <p className="text-lg text-white max-w-xl mx-auto mb-8">
-              Don&rsquo;t damage your alloy wheels by limping down Great Ancoats Street. Call our emergency response desk now for guaranteed 20–35 minute curbside fitting.
-            </p>
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-4 max-w-md mx-auto">
-              <a
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-lg bg-secondary text-primary hover:bg-secondary-hover transition-all shadow-lg text-lg font-semibold"
-                href="tel:07955266077"
-              >
-                <PhoneCall className="h-6 w-6 text-secondary" />
-                <span>Call 07955 266 077</span>
-              </a>
-              <Link
-                className="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-lg bg-white/10 text-white hover:bg-white/20 transition-colors text-sm font-semibold"
-                href="/#contact"
-              >
-                Book Online Fit
-              </Link>
-            </div>
-            <div className="mt-8 flex flex-wrap items-center justify-center gap-6 text-gray-400 text-sm">
-              <span className="flex items-center gap-1"><CheckCircle2 className="h-4 w-4 text-secondary" /> Contactless Card Payment Accepted</span>
-              <span className="flex items-center gap-1"><CheckCircle2 className="h-4 w-4 text-secondary" /> Average response: 26 mins today</span>
-              <span className="flex items-center gap-1"><CheckCircle2 className="h-4 w-4 text-secondary" /> Fully Insured ATA Technicians</span>
             </div>
           </div>
         </div>
